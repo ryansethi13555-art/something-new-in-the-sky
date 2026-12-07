@@ -1,0 +1,63 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T20:19:25 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T20:19:25	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B2.7536427349%2B46.2015584115&-c.rs=120&-out.max=100&-out.add=_r&-source=J%2FMNRAS%2F516%2F2080	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=002.753643+46.201558,rs=120.	
+#Constraint -source=J/MNRAS/516/2080
+
+#RESOURCE=yCat_75162080
+#Name: J/MNRAS/516/2080
+#Title: Variability of {delta} Scuti stars with TESS LC (Barac+, 2022)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/516/2080	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/516/2080	    IVOID of underlying data collection
+#INFO	creator=Barac N.	    First author or institution
+#INFO	cites=bibcode:2022MNRAS.516.2080B	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/516/2080	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bg-g4-210	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-08-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	J_MNRAS_516_2080_table1:
+#Name: J/MNRAS/516/2080/table1
+#Title: Compilation of 62 stars identified as non-{delta} Sct stars
+#Column	_r	(F6.2)	Distance from center (002.75364+46.20156)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	HD	(I6)	? HD designation number as HD NNNNNN (HD)	[ucd=meta.id.assoc]
+#Column	Name	(A9)	Star name (Name)	[ucd=meta.id]
+#Column	TIC	(I9)	TIC number identifier (TIC)	[ucd=meta.id;meta.main]
+#Column	r_Name	(I1)	[0/1]? Flag indicates reference (R2000) (1)	[ucd=meta.ref;pos.frame]
+#Column	R2000/C2013	(a11)	Display R2000 or C2013 catalogs data	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+#Table	J_MNRAS_516_2080_table2:
+#Name: J/MNRAS/516/2080/table2
+#Title: Properties of {delta} Sct stars in our sample
+#Column	_r	(F6.2)	Distance from center (002.75364+46.20156)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	HD	(I6)	? HD designation number as HD NNNNNN (HD)	[ucd=meta.id.assoc]
+#Column	Name	(a11)	Star name (Name)	[ucd=meta.id]
+#Column	TIC	(I9)	TIC number identifier (TIC)	[ucd=meta.id;meta.main]
+#Column	r_Name	(I1)	[0/1]? Flag indicates reference (R2000) (1)	[ucd=meta.ref;pos.frame]
+#Column	fcat	(F5.2)	? Published dominant frequency from previous references (fcat)	[ucd=em.freq;src.var]
+#Column	f1	(F5.2)	Frequency of the dominant frequency measured with our TESS light curves (f1)	[ucd=em.freq;src.var]
+#Column	a1	(F5.2)	Amplitude of the dominant frequency measured with our TESS light curves (a1)	[ucd=src.var.amplitude]
+#Column	Dist	(F7.2)	? Star distance based on values from GaiaDR3 (Gaia Collaboration Cat. I/355) and computed as explianed in section 4 P-L relation (dist)	[ucd=pos.distance]
+#Column	e_Dist	(F6.2)	? Mean uncertainty of Dist (e_dist)	[ucd=stat.error]
+#Column	AV	(F5.2)	Interstellar dust extinction calculated by fitting the star SED (AV) (2)	[ucd=phys.absorption;meta.modelled]
+#Column	e_AV	(F5.2)	Mean uncertainty of AV (e_AV)	[ucd=stat.error]
+#Column	VMag	(F5.2)	Absolute V-band magnitude related to period, distance, parallax and AV values as equations 1, 3 and 4 of the section 4 P-L relation show (MV)	[ucd=phys.magAbs;em.opt.V;meta.modelled]
+#Column	e_VMag	(F5.2)	Mean uncertainty of VMag (e_MV)	[ucd=stat.error]
+#Column	R2000/C2013	(a11)	Display R2000 or C2013 catalogs data	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]

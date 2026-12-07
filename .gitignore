@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.part
+
+# Matching fresh copies are identified by the verified hash.
+observations/recheck/*_tp.fits
+
+# Local tooling logs and non scientific HTTP responses.
+results/python-dependencies.log
+results/*_run.log
+results/recheck/*headers.txt
+results/recheck/*_run.log
+results/catalogues/*/vsx_www.aavso.org.json
+results/kostov_vizier.cds.unistra.fr.tsv
+results/kostov_vizier.u-strasbg.fr.tsv

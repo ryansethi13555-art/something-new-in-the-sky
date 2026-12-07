@@ -1,0 +1,22 @@
+[
+  {
+    "file": "observations/extension/tic177134594_s0017_lc.fits",
+    "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0017/target/0000/0001/7713/4594/hlsp_tess-spoc_tess_phot_0000000177134594-s0017_tess_v1_lc.fits"
+  },
+  {
+    "file": "observations/extension/tic177134594_s0057_lc.fits",
+    "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0057/target/0000/0001/7713/4594/hlsp_tess-spoc_tess_phot_0000000177134594-s0057_tess_v1_lc.fits"
+  },
+  {
+    "file": "results/catalogues/177134594/supplemental_0.txt",
+    "url": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J%2FApJS%2F276%2F57&-out.all=1&-out.max=1000&TIC=177134594"
+  },
+  {
+    "file": "results/catalogues/177134594/supplemental_1.txt",
+    "url": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J%2FApJS%2F268%2F4&-out.all=1&-out.max=1000&TIC=177134594"
+  },
+  {
+    "file": "results/catalogues/177134594/supplemental_2.txt",
+    "url": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J%2FA%2BA%2F686%2FA174&-out.all=1&-out.max=1000&TIC=177134594"
+  }
+]

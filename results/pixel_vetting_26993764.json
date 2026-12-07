@@ -1,0 +1,280 @@
+{
+  "tp_file": "observations/vetting/tic26993764_s0084_tp.fits",
+  "tp_sha256": "4566c82242c6abbc2f84d318f52278595609fbab28fde84fecfc48982334682f",
+  "stars_in_table_order": [
+    26993764,
+    26993740,
+    26993756
+  ],
+  "star_pixel_coordinates": [
+    [
+      5.490412085107137,
+      5.388211340776488
+    ],
+    [
+      5.800210019712075,
+      8.057049270927873
+    ],
+    [
+      6.441649080393865,
+      5.9784418872511935
+    ]
+  ],
+  "peak_loss_pixel": [
+    6,
+    8
+  ],
+  "star_distance_to_peak_in_pixels": [
+    2.6610373622806214,
+    0.20777549310939242,
+    2.0692392595911335
+  ],
+  "median_eclipse_loss_at_star_pixels": [
+    2.205078169963599,
+    205.45544428154562,
+    7.40917955556688
+  ],
+  "events": [
+    {
+      "time": 3584.684116749475,
+      "cadences_in_before_after": [
+        21,
+        13,
+        38
+      ],
+      "brightest_loss_pixel": [
+        6,
+        8
+      ],
+      "loss_at_star_pixels": [
+        3.288350713195541,
+        207.0832378189025,
+        20.040212133098066
+      ]
+    },
+    {
+      "time": 3586.5680343412237,
+      "cadences_in_before_after": [
+        21,
+        38,
+        38
+      ],
+      "brightest_loss_pixel": [
+        6,
+        8
+      ],
+      "loss_at_star_pixels": [
+        2.3381348087568767,
+        205.45544428154562,
+        1.945312432368155
+      ]
+    },
+    {
+      "time": 3588.4519519329724,
+      "cadences_in_before_after": [
+        21,
+        38,
+        38
+      ],
+      "brightest_loss_pixel": [
+        6,
+        8
+      ],
+      "loss_at_star_pixels": [
+        8.119384933112997,
+        209.12145970247047,
+        12.33642570428492
+      ]
+    },
+    {
+      "time": 3590.335869524721,
+      "cadences_in_before_after": [
+        20,
+        38,
+        36
+      ],
+      "brightest_loss_pixel": [
+        6,
+        8
+      ],
+      "loss_at_star_pixels": [
+        -7.204833732024781,
+        205.49987758254292,
+        28.241942984231173
+      ]
+    },
+    {
+      "time": 3592.2197871164703,
+      "cadences_in_before_after": [
+        20,
+        39,
+        39
+      ],
+      "brightest_loss_pixel": [
+        6,
+        8
+      ],
+      "loss_at_star_pixels": [
+        0.6210939355723895,
+        210.6867062653555,
+        7.40917955556688
+      ]
+    },
+    {
+      "time": 3594.103704708219,
+      "cadences_in_before_after": [
+        20,
+        38,
+        38
+      ],
+      "brightest_loss_pixel": [
+        6,
+        8
+      ],
+      "loss_at_star_pixels": [
+        2.5556207477711723,
+        208.5685015879185,
+        3.8184247183426123
+      ]
+    },
+    {
+      "time": 3597.8715398917166,
+      "cadences_in_before_after": [
+        21,
+        38,
+        38
+      ],
+      "brightest_loss_pixel": [
+        6,
+        8
+      ],
+      "loss_at_star_pixels": [
+        6.778076218040042,
+        206.33618140528074,
+        -1.6540524393767555
+      ]
+    },
+    {
+      "time": 3599.7554574834653,
+      "cadences_in_before_after": [
+        21,
+        38,
+        38
+      ],
+      "brightest_loss_pixel": [
+        6,
+        8
+      ],
+      "loss_at_star_pixels": [
+        -6.0507813831191015,
+        203.25134271512252,
+        12.791992204569397
+      ]
+    },
+    {
+      "time": 3601.639375075214,
+      "cadences_in_before_after": [
+        20,
+        38,
+        38
+      ],
+      "brightest_loss_pixel": [
+        6,
+        8
+      ],
+      "loss_at_star_pixels": [
+        -0.7772117878212157,
+        203.56763492091522,
+        12.033779017246161
+      ]
+    },
+    {
+      "time": 3603.523292666963,
+      "cadences_in_before_after": [
+        20,
+        38,
+        38
+      ],
+      "brightest_loss_pixel": [
+        6,
+        8
+      ],
+      "loss_at_star_pixels": [
+        1.7891282810942357,
+        200.79227997763155,
+        9.531721831044706
+      ]
+    },
+    {
+      "time": 3605.407210258712,
+      "cadences_in_before_after": [
+        20,
+        39,
+        39
+      ],
+      "brightest_loss_pixel": [
+        6,
+        8
+      ],
+      "loss_at_star_pixels": [
+        2.205078169963599,
+        203.7919309849094,
+        1.8869626186351525
+      ]
+    },
+    {
+      "time": 3607.2911278504607,
+      "cadences_in_before_after": [
+        20,
+        38,
+        38
+      ],
+      "brightest_loss_pixel": [
+        6,
+        8
+      ],
+      "loss_at_star_pixels": [
+        1.0504850711295148,
+        205.353400184478,
+        3.989647300242723
+      ]
+    },
+    {
+      "time": 3609.1750454422095,
+      "cadences_in_before_after": [
+        20,
+        38,
+        38
+      ],
+      "brightest_loss_pixel": [
+        6,
+        8
+      ],
+      "loss_at_star_pixels": [
+        4.596772261470505,
+        205.41913410703864,
+        -1.3342310342504788
+      ]
+    }
+  ],
+  "fits_checksum_status": {
+    "PRIMARY": 1,
+    "PIXELS": 0,
+    "APERTURE": 0,
+    "TARGET COSMIC RAY": 2
+  },
+  "control_phase_shifts": {
+    "0.25": {
+      "pixel_6_8_electrons_per_second": 1.9374783118855703,
+      "event_count": 11
+    },
+    "0.4": {
+      "pixel_6_8_electrons_per_second": 0.41333261207114447,
+      "event_count": 12
+    },
+    "0.7": {
+      "pixel_6_8_electrons_per_second": -2.604417858232978,
+      "event_count": 12
+    }
+  }
+}

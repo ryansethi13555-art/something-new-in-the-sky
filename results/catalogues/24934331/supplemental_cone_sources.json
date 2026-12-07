@@ -1,0 +1,14 @@
+[
+  {
+    "file": "results/catalogues/24934331/gao.txt",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B350.4008312625%2B48.8394565174&-c.rs=120&-out.max=100&-out.add=_r&-out.all=1&-source=J%2FApJS%2F276%2F57"
+  },
+  {
+    "file": "results/catalogues/24934331/svc.txt",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B350.4008312625%2B48.8394565174&-c.rs=120&-out.max=100&-out.add=_r&-out.all=1&-source=J%2FApJS%2F268%2F4"
+  },
+  {
+    "file": "results/catalogues/24934331/cycle4.txt",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B350.4008312625%2B48.8394565174&-c.rs=120&-out.max=100&-out.add=_r&-out.all=1&-source=J%2FA%2BA%2F686%2FA174"
+  }
+]

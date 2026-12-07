@@ -1,0 +1,56 @@
+<!DOCTYPE HTML>
+
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <title>  TIC 24934331 details  </title>
+    <link rel="stylesheet" href="/static/catalog/styles.css">
+    
+</head>
+
+<body>
+
+
+    <div class="container">
+        <div class="banner">
+            <div class="logo">
+                <img src="/static/catalog/logo.png">
+            </div>
+            <div class="banner-title">
+                Live version of the TESS EB catalog
+            </div>
+            <div class="banner-buttons">
+                
+                    <button onclick="location.href='/'">Home</button>
+                    <button onclick="location.href='search'">Search</button>
+                    <button onclick="location.href='/accounts/login'">Login</button>
+                
+            </div>
+        </div>
+    </div>
+    <br>
+
+
+
+
+
+
+
+<div align="center" style="font-size: 150%; font-weight: bold;"> TIC 24934331 </div>
+
+<br>
+
+
+
+    This TESS ID is not in the catalog.
+    
+
+
+
+
+
+</body>
+</html>

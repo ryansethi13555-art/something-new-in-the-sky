@@ -1,0 +1,41 @@
+[
+  {
+    "TICID": 176973532,
+    "SECTOR": 84,
+    "CAMERA": 2,
+    "CCD": 3,
+    "file": "observations/cadence_controls/tic176973532_s0084_lc.fits",
+    "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0084/target/0000/0001/7697/3532/hlsp_tess-spoc_tess_phot_0000000176973532-s0084_tess_v1_lc.fits",
+    "sha256": "f786423a33cbf66a93d111eb043d119590fba46bdeaa87607216a1c041304c50",
+    "published_period_days": 0.052471,
+    "recovered_period_days": 0.05246702450038451,
+    "peak_power": 0.9352844013410371,
+    "fractional_period_error": 7.576565370359667e-05
+  },
+  {
+    "TICID": 177244606,
+    "SECTOR": 84,
+    "CAMERA": 2,
+    "CCD": 1,
+    "file": "observations/cadence_controls/tic177244606_s0084_lc.fits",
+    "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0084/target/0000/0001/7724/4606/hlsp_tess-spoc_tess_phot_0000000177244606-s0084_tess_v1_lc.fits",
+    "sha256": "b735933e340b63ef2c9fabeae0687f193c88f013a71dc45da9c02207e3930b63",
+    "published_period_days": 0.05915,
+    "recovered_period_days": 0.059157620117166486,
+    "peak_power": 0.28956713110469506,
+    "fractional_period_error": 0.00012882700196925612
+  },
+  {
+    "TICID": 440004999,
+    "SECTOR": 84,
+    "CAMERA": 2,
+    "CCD": 4,
+    "file": "observations/cadence_controls/tic440004999_s0084_lc.fits",
+    "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0084/target/0000/0004/4000/4999/hlsp_tess-spoc_tess_phot_0000000440004999-s0084_tess_v1_lc.fits",
+    "sha256": "d29cdab9c3340fc7d3e42ca7a01e775ccba42e03ff39caa7d7ecd36b6de55c77",
+    "published_period_days": 0.056352,
+    "recovered_period_days": 0.05636284062395023,
+    "peak_power": 0.2529766827783269,
+    "fractional_period_error": 0.0001923733665216698
+  }
+]

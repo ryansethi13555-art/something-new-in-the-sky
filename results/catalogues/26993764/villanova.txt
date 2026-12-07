@@ -1,0 +1,179 @@
+<!DOCTYPE HTML>
+
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <title>  TIC 26993764 details  </title>
+    <link rel="stylesheet" href="/static/catalog/styles.css">
+    
+</head>
+
+<body>
+
+
+    <div class="container">
+        <div class="banner">
+            <div class="logo">
+                <img src="/static/catalog/logo.png">
+            </div>
+            <div class="banner-title">
+                Live version of the TESS EB catalog
+            </div>
+            <div class="banner-buttons">
+                
+                    <button onclick="location.href='/'">Home</button>
+                    <button onclick="location.href='search'">Search</button>
+                    <button onclick="location.href='/accounts/login'">Login</button>
+                
+            </div>
+        </div>
+    </div>
+    <br>
+
+
+
+
+
+
+
+<div align="center" style="font-size: 150%; font-weight: bold;"> TIC 26993764 </div>
+
+<br>
+
+
+
+
+
+    <table class="details-table">
+        <thead>
+            <th><div class="tooltip">&alpha; [<sup>o</sup>]<span class="tooltiptext">Right ascension</span></div></th>
+            <th><div class="tooltip">&delta; [<sup>o</sup>]<span class="tooltiptext">Declination</span></div></th>
+            <th><div class="tooltip">&lambda; [<sup>o</sup>]<span class="tooltiptext">Galactic longitude</span></div></th>
+            <th><div class="tooltip">&beta; [<sup>o</sup>]<span class="tooltiptext">Galactic latitude</span></div></th>
+            <th><div class="tooltip">Tmag<span class="tooltiptext">TESS magnitude</span></div></th>
+            <th><div class="tooltip">Teff [K]<span class="tooltiptext">Effective temperature</span></div></th>
+            <th><div class="tooltip">log(g) [dex]<span class="tooltiptext">Surface gravity</span></div></th>
+            <th><div class="tooltip">abun [dex]<span class="tooltiptext">Metal abundance</span></div></th>
+            <th><div class="tooltip">PM(&alpha;) [mas]<span class="tooltiptext">Proper motion in R.A.</span></div></th>
+            <th><div class="tooltip">PM(&delta;) [mas]<span class="tooltiptext">Proper motion in Dec.</span></div></th>
+            <th><div class="tooltip">Sectors<span class="tooltiptext">TESS sectors the target was observed in</span></div></th>
+            <th><div class="tooltip">Provenances<span class="tooltiptext">Available mission and HLSP provenances</span></div></th>
+            <th><div class="tooltip">Syndicated data<span class="tooltiptext">All provenances in a single fits file</span></div></th>
+            
+        </thead>
+            <tr>
+                <td> 356.236178 </td>
+                <td> 50.111038 </td>
+                <td> 112.146557 </td>
+                <td> -11.363098 </td>
+                <td> 9.24543 </td>
+                <td> 5686.0 </td>
+                <td> 4.14604 </td>
+                <td> None </td>
+                <td> 8.8337 </td>
+                <td> 19.0938 </td>
+                <td> 17, 24, 57, 84 </td>
+                <td>
+                    
+                        <a href="0026993764.QLP">QLP</a>, 
+                    
+                        <a href="0026993764.SPOC">SPOC</a>, 
+                    
+                        <a href="0026993764.TESS-SPOC">TESS-SPOC</a>
+                    
+                </td>
+                <td>
+                    
+                        <a href="static/catalog/lc_data/tic0026993764.fits">FITS</a>
+                    
+                </td>
+                
+                </tr>
+    </table>
+
+    <br>
+
+    
+
+    <table class="details-table">
+        <thead>
+            <th><div class="tooltip">Signal<span class="tooltiptext">TIC signal ID</span></div></th>
+            <th><div class="tooltip">In catalog?<span class="tooltiptext">Is this signal in the EB catalog?</span></div></th>
+            <th><div class="tooltip">t<sub>0</sub> [days]<span class="tooltiptext">Time of superior conjunction</span></div></th>
+            <th><div class="tooltip">&sigma;<sub>t0</sub> [days]<span class="tooltiptext">Uncertainty of t0</span></div></th>
+            <th><div class="tooltip">P [days]<span class="tooltiptext">Orbital period in days</span></div></th>
+            <th><div class="tooltip">&sigma;<sub>P</sub> [days]<span class="tooltiptext">Orbital period in days</span></div></th>
+            <th><div class="tooltip">Morphology<span class="tooltiptext">EB morphology coefficient</span></div></th>
+            <th><div class="tooltip">Last modified<span class="tooltiptext">Last modification date</span></div></th>
+        </thead>
+        
+            <tr>
+                <td> <a href="0026993764.01">1</a> </td>
+                <td> True </td>
+                <td> 1764.5932229099105 </td>
+                <td> 0.0015531226706571 </td>
+                <td> 1.8842931037465416 </td>
+                <td> 0.000147297562649 </td>
+                <td> 0.394 </td>
+                <td> Feb. 26, 2025, 6:05 a.m. </td>
+            </tr>
+        
+    </table>
+
+    <br>
+
+    <table class="details-table">
+        <thead>
+            <th><div class="tooltip">w<sub>p,pf</sub><span class="tooltiptext">Polyfit width of the primary eclipse</span></div></th>
+            <th><div class="tooltip">w<sub>s,pf</sub><span class="tooltiptext">Polyfit width of the secondary eclipse</span></div></th>
+            <th><div class="tooltip">d<sub>p,pf</sub><span class="tooltiptext">Polyfit depth of the primary eclipse</span></div></th>
+            <th><div class="tooltip">d<sub>s,pf</sub><span class="tooltiptext">Polyfit depth of the secondary eclipse</span></div></th>
+            <th><div class="tooltip">&phi;<sub>p,pf</sub><span class="tooltiptext">Polyfit phase of the primary eclipse</span></div></th>
+            <th><div class="tooltip">&phi;<sub>s,pf</sub><span class="tooltiptext">Polyfit phase of the secondary eclipse</span></div></th>
+            <th><div class="tooltip">w<sub>p,2g</sub><span class="tooltiptext">2-gaussian width of the primary eclipse</span></div></th>
+            <th><div class="tooltip">w<sub>s,2g</sub><span class="tooltiptext">2-gaussian width of the secondary eclipse</span></div></th>
+            <th><div class="tooltip">d<sub>p,2g</sub><span class="tooltiptext">2-gaussian depth of the primary eclipse</span></div></th>
+            <th><div class="tooltip">d<sub>s,2g</sub><span class="tooltiptext">2-gaussian depth of the secondary eclipse</span></div></th>
+            <th><div class="tooltip">&phi;<sub>p,2g</sub><span class="tooltiptext">2-gaussian phase of the primary eclipse</span></div></th>
+            <th><div class="tooltip">&phi;<sub>s,2g</sub><span class="tooltiptext">2-gaussian phase of the secondary eclipse</span></div></th>
+        </thead>
+        
+            <tr>
+                <td> 0.052 </td>
+                <td>  </td>
+                <td> 0.004 </td>
+                <td>  </td>
+                <td> 0.999 </td>
+                <td>  </td>
+                <td> 0.067 </td>
+                <td>  </td>
+                <td> 0.005 </td>
+                <td>  </td>
+                <td> 1.000 </td>
+                <td>  </td>
+            </tr>
+        
+    </table>
+
+    
+
+    <div align="center">
+        
+            <img src="static/catalog/lc_figs/tic0026993764.TESS-SPOC.zlc.png" alt="Zoomed-in timeseries plot" width="66%">
+            <img src="static/catalog/lc_figs/tic0026993764.01.TESS-SPOC.ph.png?v=1741385677" alt="Phase plot" width="33%">
+            <img src="static/catalog/lc_figs/tic0026993764.TESS-SPOC.lc.png" alt="Timeseries plot" width="66%">
+            <img src="static/catalog/spd_figs/tic0026993764.TESS-SPOC.spd.png" alt="Spectral power density plot" width="33%">
+        
+    </div>
+
+    
+
+
+
+
+
+</body>
+</html>

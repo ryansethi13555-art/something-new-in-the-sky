@@ -1,0 +1,57 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T20:16:05 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T20:16:05	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F490%2F4040&-c=%2B2.7536427349%2B46.2015584115&-c.rs=120&-out.max=100&-out.add=_r	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=002.753643+46.201558,rs=120.	
+#Constraint -out.add=_r
+
+#RESOURCE=yCat_74904040
+#Name: J/MNRAS/490/4040
+#Title: {delta} Scuti and {gamma} Doradus stars in TESS (Antoci+, 2019)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/490/4040	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/490/4040	    IVOID of underlying data collection
+#INFO	creator=Antoci V.	    First author or institution
+#INFO	cites=bibcode:2019MNRAS.490.4040A	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/490/4040	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.74904040	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-08-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	J_MNRAS_490_4040_tablea1:
+#Name: J/MNRAS/490/4040/tablea1
+#Title: Stellar parameters for the TESS {delta} Sct and {gamma} Dor pulsators observed at 2-min cadence during the first two pointings in the ecliptic Southern hemisphere
+#Column	_r	(F6.2)	Distance from center (002.75364+46.20156)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	TIC	(I9)	[9632550/469933721] TESS Input Catalog (TIC) number	[ucd=meta.id;meta.main]
+#Column	TESSmag	(F5.2)	TESS magnitude	[ucd=phot.mag;em.opt]
+#Column	Name	(a23)	Star name	[ucd=meta.id]
+#Column	Teffsp	(I4)	? Spectroscopic effective temperature	[ucd=phys.temperature.effective]
+#Column	r_Teffsp	(I2)	? Reference for Teffsp in refs.dat file	[ucd=meta.ref;pos.frame]
+#Column	e_Teffsp	(I3)	? Error on Teffsp	[ucd=stat.error]
+#Column	Teffph	(I5)	? Photometric effective temperature	[ucd=phys.temperature.effective]
+#Column	r_Teffph	(I2)	? Reference for Teffph in refs.dat file	[ucd=meta.ref;pos.frame]
+#Column	e_Teffph	(I3)	? Error on Teffph	[ucd=stat.error]
+#Column	loggsp	(F5.2)	? Spectroscopic surface gravity	[ucd=phys.gravity]
+#Column	r_loggsp	(I2)	? Reference for loggsp in refs.dat file	[ucd=meta.ref;pos.frame]
+#Column	e_loggsp	(F5.2)	? Error on loggsp	[ucd=stat.error]
+#Column	loggph	(F6.3)	? Photometric surface gravity	[ucd=phys.gravity]
+#Column	r_loggph	(I2)	? Reference for loggph in refs.dat file	[ucd=meta.ref;pos.frame]
+#Column	e_loggph	(F5.2)	? Error on loggph	[ucd=stat.error]
+#Column	vsini	(F5.1)	? Projected rotational velocity	[ucd=phys.veloc.rotat]
+#Column	r_vsini	(I2)	? Reference for vsini in refs.dat file	[ucd=meta.ref]
+#Column	e_vsini	(I2)	? Error on vsini	[ucd=stat.error;phys.veloc.rotat]
+#Column	binary	(A6)	Binarity status	[ucd=src.class]
+#Column	r_binary	(I2)	? Reference for binary in refs.dat file	[ucd=meta.ref;pos.frame]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]

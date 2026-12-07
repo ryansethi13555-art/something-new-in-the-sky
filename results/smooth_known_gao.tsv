@@ -1,0 +1,54 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T20:40:26 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T20:40:26	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2fApJS%2f276%2f57%2ftable5&-c=356.05%2b46.876&-c.rd=6&-out.max=1000&Type=DSCT&-out=TIC%2cRAJ2000%2cDEJ2000%2cPer%2cType	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=356.050000+46.876000,rd=6.	
+#Constraint -out=TIC,RAJ2000,DEJ2000,Per,Type
+
+#RESOURCE=yCat_22760057
+#Name: J/ApJS/276/57
+#Title: Classification of periodic variable stars from TESS (Gao+, 2025)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/276/57	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/276/57	    IVOID of underlying data collection
+#INFO	creator=Gao X.	    First author or institution
+#INFO	cites=bibcode:2025ApJS..276...57G	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2025	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/276/57	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bb-8m-1s	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-08-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_276_57_table5:
+#Name: J/ApJS/276/57/table5
+#Title: TESS periodic variable star catalog
+#Column	TIC	(I10)	[358/2056034502] TESS Input Catalog (v8.2) identifier	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	[-90/90] Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Per	(F10.6)	[0.012/104] Photometric period, obtained by Lomb-Scargle method	[ucd=time.period;meta.modelled]
+#Column	Type	(a8)	Type of variable star (3)	[ucd=src.class]
+TIC	RAJ2000	DEJ2000	Per	Type
+ 	deg	deg	d	
+----------	---------	---------	----------	--------
+  26369887	354.46499	+48.49657	  0.147010	DSCT
+  26514294	354.73311	+49.17142	  0.038799	DSCT
+ 173768366	349.76699	+47.77147	  0.025357	DSCT
+ 176973532	355.55953	+44.75540	  0.052471	DSCT
+ 177244606	356.99699	+47.84435	  0.059150	DSCT
+ 201649331	001.60620	+49.77907	  0.059853	DSCT
+ 201867410	002.77322	+49.11203	  0.024915	DSCT
+ 201970360	003.25750	+49.92652	  0.083306	DSCT
+ 252779195	348.46034	+48.06348	  0.021803	DSCT
+ 333321266	353.36671	+41.22825	  0.047072	DSCT
+ 396194157	357.03506	+41.10796	  0.059267	DSCT
+ 405609794	000.78763	+45.12511	  0.078001	DSCT
+ 440004999	002.69903	+47.78540	  0.056352	DSCT
+

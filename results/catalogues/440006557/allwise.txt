@@ -1,0 +1,58 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T20:19:25 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T20:19:25	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B2.7536427349%2B46.2015584115&-c.rs=120&-out.max=100&-out.add=_r&-source=J%2FApJS%2F237%2F28	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=002.753643+46.201558,rs=120.	
+#Constraint -source=J/ApJS/237/28
+
+#RESOURCE=yCat_22370028
+#Name: J/ApJS/237/28
+#Title: WISE catalog of periodic variable stars (Chen+, 2018)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/237/28	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/237/28	    IVOID of underlying data collection
+#INFO	creator=Chen X.	    First author or institution
+#INFO	cites=bibcode:2018ApJS..237...28C	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/237/28	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22370028	    Dataset identifier that can be used for citation
+#INFO	publication_date=2018-11-30	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_237_28_table2:
+#Name: J/ApJS/237/28/table2
+#Title: WISE variables catalog
+#Column	_r	(F6.2)	Distance from center (002.75364+46.20156)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	WISE	(A16)	WISE variables catalog identifier (JHHMMSS.s+DDMMSS)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	W1mag	(F6.3)	[7.2/15] Mean WISE W1 (3.35um) band magnitude	[ucd=phot.mag;em.IR.3-4um]
+#Column	W2mag	(F6.3)	[7.2/15] Mean WISE W2 (4.6um) band magnitude	[ucd=phot.mag;em.IR.4-8um]
+#Column	Per	(F11.7)	[0.17/132.6] Period	[ucd=time.period]
+#Column	e_Per	(F8.5)	[1e-05/1] Period uncertainty divided by the period	[ucd=stat.error]
+#Column	Num	(I5)	[58/17242] Number of detections	[ucd=meta.number]
+#Column	AmpFF	(F6.3)	[0.03/3] Amplitude from Fourier fitting	[ucd=phot.mag]
+#Column	Amp	(F6.3)	[0.08/2.8] Direct amplitude in 10-90% range (1)	[ucd=src.var.amplitude]
+#Column	R21	(F6.3)	[0.001/34.8] Ratio of a_2_/a_1_	[ucd=stat.fit.omc]
+#Column	phi21	(F6.3)	[1/3] The phase difference {phi}_2_-2*{phi}_1_	[ucd=time;arith.diff]
+#Column	a2	(F6.3)	[0/2.4] Fourier a_2_ value	[ucd=stat]
+#Column	a4	(F6.3)	[0/0.5] Fourier a_4_ value	[ucd=stat]
+#Column	Ksmag	(F8.3)	[7.3/15.3]? 2MASS Ks band magnitude	[ucd=phot.mag;em.IR.K]
+#Column	Type	(a15)	Variable type (2)	[ucd=src.class]
+#Column	2M	(A2)	Display the 2MASS data (Cutri+ 2003, II/246) within 3"	[ucd=meta.ref.url]
+#Table	J_ApJS_237_28_table6:
+#Name: J/ApJS/237/28/table6
+#Title: WISE suspected variables catalog
+#Column	_r	(F6.2)	Distance from center (002.75364+46.20156)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	WISE	(A16)	WISE variables catalog identifier (JHHMMSS.s+DDMMSS)	[ucd=meta.id;meta.main]
+#Column	Seq	(I5)	[20/68203] Internal source identifier	[ucd=meta.id]
+#Column	RAJ2000	(F9.5)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]

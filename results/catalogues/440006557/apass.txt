@@ -1,0 +1,65 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T20:19:25 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T20:19:25	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B2.7536427349%2B46.2015584115&-c.rs=120&-out.max=100&-out.add=_r&-source=II%2F336%2Fapass9	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=002.753643+46.201558,rs=120.	
+#Constraint -source=II/336/apass9
+
+#RESOURCE=yCat_2336
+#Name: II/336
+#Title: AAVSO Photometric All Sky Survey (APASS) DR9 (Henden+, 2016)
+#INFO	ivoid=ivo://cds.vizier/ii/336	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/336	    IVOID of underlying data collection
+#INFO	creator=Henden A.A.	    First author or institution
+#INFO	cites=bibcode:2015AAS...22533616H	    Article or Data origin sources
+#INFO	journal=AAS	    Journal name
+#INFO	original_date=2015	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/336	    Dataset landing page
+#INFO	publication_date=2024-10-24	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_336_apass9:
+#Name: II/336/apass9
+#Title: The APASS catalog, output (on a total of 62 million sources)
+#Column	_r	(F7.3)	Distance from center (002.753643+46.201558)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	RAJ2000	(F10.6)	Right ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	e_RAJ2000	(F6.3)	[0/2.4] RA uncertainty	[ucd=stat.error;pos.eq.ra]
+#Column	e_DEJ2000	(F6.3)	[0/2.4] DEC uncertainty	[ucd=stat.error;pos.eq.dec]
+#Column	Field	(I10)	[20110001/9999988888] Field name	[ucd=obs.field]
+#Column	nobs	(I3)	[2/387] Number of observed nights	[ucd=meta.number]
+#Column	mobs	(I4)	[2/3476] Number of images for this field, usually nobs*5	[ucd=meta.number]
+#Column	B-V	(F6.3)	[-7.5/13]? B-V color index	[ucd=phot.color;em.opt.B;em.opt.V]
+#Column	e_B-V	(F6.3)	[0/10.1]? B-V uncertainty	[ucd=stat.error;phot.color;em.opt.B]
+#Column	Vmag	(F6.3)	[5.5/27.4]? Johnson V-band magnitude	[ucd=phot.mag;em.opt.V]
+#Column	e_Vmag	(F6.3)	[0/7]? Vmag uncertainty	[ucd=stat.error;phot.mag]
+#Column	Bmag	(F6.3)	[5.4/27.3]? Johnson B-band magnitude	[ucd=phot.mag;em.opt.B]
+#Column	e_Bmag	(F6.3)	[0/10]? Bmag uncertainty	[ucd=stat.error;phot.mag]
+#Column	g'mag	(F6.3)	[5.9/24.2]? g'-band AB magnitude, Sloan filter	[ucd=phot.mag;em.opt.B]
+#Column	e_g'mag	(F6.3)	[0/9.7]? g'mag uncertainty	[ucd=stat.error;phot.mag]
+#Column	r'mag	(F6.3)	[5.1/23.9]? r'-band AB magnitude, Sloan filter	[ucd=phot.mag;em.opt.R]
+#Column	e_r'mag	(F6.3)	[0/6.5]? r'mag uncertainty	[ucd=stat.error;phot.mag]
+#Column	i'mag	(F6.3)	[4.2/29.1]? i'-band AB magnitude, Sloan filter	[ucd=phot.mag;em.opt.I]
+#Column	e_i'mag	(F6.3)	[0/9.6]? i'mag uncertainty	[ucd=stat.error;phot.mag]
+_r	RAJ2000	DEJ2000	e_RAJ2000	e_DEJ2000	Field	nobs	mobs	B-V	e_B-V	Vmag	e_Vmag	Bmag	e_Bmag	g'mag	e_g'mag	r'mag	e_r'mag	i'mag	e_i'mag
+arcsec	deg	deg	arcsec	arcsec	 	 	 	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag
+-------	----------	----------	------	------	----------	---	----	------	------	------	------	------	------	------	------	------	------	------	------
+106.146	002.725766	+46.179266	 0.808	 0.787	  20122071	 11	  45	 0.668	 0.196	15.646	 0.058	16.314	 0.187	15.909	 0.160	15.436	 0.098	15.161	 0.091
+116.592	002.737508	+46.171159	 0.064	 0.068	  20122071	 15	  75	 0.391	 0.114	12.016	 0.059	12.407	 0.097	12.145	 0.105	11.962	 0.046	11.876	 0.040
+ 94.118	002.716044	+46.204077	 0.873	 0.734	  20122071	  7	  29	 0.603	 0.191	15.541	 0.118	16.144	 0.150	15.785	 0.053	15.353	 0.053	15.106	 0.152
+  0.052	002.753641	+46.201544	 0.109	 0.093	  20122071	  8	  28	 0.123	 0.000	11.711	 0.000	11.834	 0.000	10.070	 0.009	      	      	      	
+ 56.653	002.773523	+46.193923	 0.995	 0.982	  20122071	  5	  16	 0.426	 0.239	16.239	 0.135	16.665	 0.197	16.294	 0.036	16.080	 0.036	16.054	 0.052
+ 76.621	002.784371	+46.202389	 0.523	 0.529	  20122071	 15	  70	 0.438	 0.126	14.934	 0.079	15.372	 0.098	15.087	 0.109	14.824	 0.033	14.710	 0.069
+ 86.644	002.768982	+46.223159	 0.587	 0.532	  20122071	 15	  63	 0.716	 0.129	15.157	 0.077	15.873	 0.103	15.474	 0.131	14.934	 0.056	14.700	 0.047
+102.562	002.782188	+46.222088	 0.870	 0.852	  20122071	  8	  27	 0.438	 0.258	16.146	 0.188	16.584	 0.177	16.318	 0.085	15.892	 0.024	15.739	 0.153
+101.140	002.789361	+46.214911	 0.578	 0.636	  20122071	 13	  58	 0.456	 0.155	15.332	 0.079	15.787	 0.133	15.497	 0.102	15.218	 0.050	15.120	 0.114
+ 57.046	002.733738	+46.209390	 1.276	 0.995	  20122071	  2	   4	 0.595	 0.067	16.623	 0.000	17.219	 0.067	16.846	 0.000	16.579	 0.000	      	
+

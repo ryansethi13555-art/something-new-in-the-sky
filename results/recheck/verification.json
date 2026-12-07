@@ -1,0 +1,378 @@
+{
+  "archive_redownloads": [
+    {
+      "sector": 57,
+      "original_path": "observations/vetting/tic440006557_s0057_tp.fits",
+      "original_sha256": "5fde1ec34fbd9274e59a7d32e402f4bbff48cbe5e270e8137cda94d6edcac0fe",
+      "fresh_path": "observations/recheck/tic440006557_s0057_tp.fits",
+      "fresh_sha256": "5fde1ec34fbd9274e59a7d32e402f4bbff48cbe5e270e8137cda94d6edcac0fe",
+      "bytes": 30458880,
+      "mast_api_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/tess-spoc/s0057/target/0000/0004/4000/6557/hlsp_tess-spoc_tess_phot_0000000440006557-s0057_tess_v1_tp.fits",
+      "fits_checks": [
+        {
+          "extension": "PRIMARY",
+          "checksum": 1,
+          "datasum": 2
+        },
+        {
+          "extension": "PIXELS",
+          "checksum": 0,
+          "datasum": 2
+        },
+        {
+          "extension": "APERTURE",
+          "checksum": 0,
+          "datasum": 2
+        },
+        {
+          "extension": "TARGET COSMIC RAY",
+          "checksum": 2,
+          "datasum": 2
+        }
+      ]
+    },
+    {
+      "sector": 84,
+      "original_path": "observations/vetting/tic440006557_s0084_tp.fits",
+      "original_sha256": "d7384db13142fb084e5b24809885ac52aef7fef926e224acdd6c11b9b5e7e894",
+      "fresh_path": "observations/recheck/tic440006557_s0084_tp.fits",
+      "fresh_sha256": "d7384db13142fb084e5b24809885ac52aef7fef926e224acdd6c11b9b5e7e894",
+      "bytes": 27276480,
+      "mast_api_url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/tess-spoc/s0084/target/0000/0004/4000/6557/hlsp_tess-spoc_tess_phot_0000000440006557-s0084_tess_v1_tp.fits",
+      "fits_checks": [
+        {
+          "extension": "PRIMARY",
+          "checksum": 1,
+          "datasum": 2
+        },
+        {
+          "extension": "PIXELS",
+          "checksum": 0,
+          "datasum": 2
+        },
+        {
+          "extension": "APERTURE",
+          "checksum": 0,
+          "datasum": 2
+        },
+        {
+          "extension": "TARGET COSMIC RAY",
+          "checksum": 2,
+          "datasum": 2
+        }
+      ]
+    }
+  ],
+  "cutouts": [
+    {
+      "image_fit": [
+        3.9706559554716803,
+        3.354661855776925
+      ],
+      "signal_fit": [
+        4.000037236889986,
+        3.2224940099933024
+      ],
+      "wcs_shift": [
+        0.19724010877147968,
+        -0.04981471963702777
+      ],
+      "fixed_corrected_positions": [
+        [
+          3.9706559554716803,
+          3.354661855776925
+        ],
+        [
+          4.149450345760372,
+          3.161948608371791
+        ],
+        [
+          3.4520556208105155,
+          3.492163845526047
+        ],
+        [
+          4.764136251262312,
+          3.8138567233135756
+        ],
+        [
+          3.7859796045070047,
+          2.241246528894622
+        ],
+        [
+          3.470712139040238,
+          4.631317352555665
+        ],
+        [
+          4.614739916696113,
+          4.73515868135054
+        ],
+        [
+          5.586004094299126,
+          4.670896019309146
+        ],
+        [
+          4.1389556186923855,
+          5.430904847298071
+        ]
+      ],
+      "residual_fractions_at_positions": [
+        0.7274553190284254,
+        0.724652197347257,
+        0.951088370404307,
+        0.9912236697831521,
+        0.9848707601404616,
+        0.9750992298260645,
+        0.9840409580840156,
+        0.9594607076128031,
+        0.9604852655195871
+      ],
+      "unconstrained_residual_fraction": 0.7133500018077138,
+      "sector": 17,
+      "cutout": "observations/recheck/tesscut_s17.zip",
+      "zip_sha256": "997d112def7edee23972f0e60ea57df9a44904bac9537afbcaa88b117795eb95",
+      "fits_member": "tess-s0017-2-3_2.753644_46.201559_7x7_astrocut.fits",
+      "fits_sha256": "092c701181a28d2aa81338d9939a31a301febae164ce2f2d968554918d82e3db",
+      "fits_checks": [
+        {
+          "extension": "PRIMARY",
+          "checksum": 1,
+          "datasum": 1
+        },
+        {
+          "extension": "PIXELS",
+          "checksum": 1,
+          "datasum": 1
+        },
+        {
+          "extension": "APERTURE",
+          "checksum": 1,
+          "datasum": 1
+        }
+      ],
+      "cutout_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=2.75364376&dec=46.20155866&x=7&y=7&sector=17",
+      "aperture_peak_frequency": 19.256863,
+      "aperture_peak_power": 0.0041063233928107885,
+      "aperture_rows": 1000,
+      "camera": 2,
+      "ccd": 3
+    },
+    {
+      "image_fit": [
+        3.0507116161340773,
+        3.9051915165024864
+      ],
+      "signal_fit": [
+        3.0010850105320994,
+        3.839392012435575
+      ],
+      "wcs_shift": [
+        0.004325491033400741,
+        0.004711599453999682
+      ],
+      "fixed_corrected_positions": [
+        [
+          3.0507116161340773,
+          3.9051915165024864
+        ],
+        [
+          3.2408389469973984,
+          3.7200885049713097
+        ],
+        [
+          2.521917944482271,
+          4.018635095795669
+        ],
+        [
+          3.823759719483012,
+          4.40434966714364
+        ],
+        [
+          2.924950267151712,
+          2.777735460061563
+        ],
+        [
+          2.479379884674578,
+          5.1640414375839665
+        ],
+        [
+          3.623985263361566,
+          5.3228726758422695
+        ],
+        [
+          4.603941292674856,
+          5.304577978259426
+        ],
+        [
+          3.108200583423747,
+          5.999228837801226
+        ]
+      ],
+      "residual_fractions_at_positions": [
+        0.006127273764073393,
+        0.04418173903465485,
+        0.31541151967776104,
+        0.7690343142791205,
+        0.8008046729768356,
+        0.9039636851428939,
+        0.9511071631304626,
+        0.9883767108725231,
+        0.9891160468718487
+      ],
+      "unconstrained_residual_fraction": 0.0011827417415098162,
+      "sector": 57,
+      "cutout": "observations/recheck/tesscut_s57.zip",
+      "zip_sha256": "e5f83de6bb376a0b9e82e6e356e053c4da23665db5b0a6e00d44125328f6ce09",
+      "fits_member": "tess-s0057-2-4_2.753644_46.201559_7x7_astrocut.fits",
+      "fits_sha256": "f11f91129dda3303cbf4dd0a1a3fbb0b5a03f026c9f86237f5fef438ce42fa9e",
+      "fits_checks": [
+        {
+          "extension": "PRIMARY",
+          "checksum": 1,
+          "datasum": 1
+        },
+        {
+          "extension": "PIXELS",
+          "checksum": 1,
+          "datasum": 1
+        },
+        {
+          "extension": "APERTURE",
+          "checksum": 1,
+          "datasum": 1
+        }
+      ],
+      "cutout_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=2.75364376&dec=46.20155866&x=7&y=7&sector=57",
+      "aperture_peak_frequency": 19.254113,
+      "aperture_peak_power": 0.08329431524348452,
+      "aperture_rows": 10791,
+      "camera": 2,
+      "ccd": 4
+    },
+    {
+      "image_fit": [
+        3.6440310329760743,
+        3.793506270418902
+      ],
+      "signal_fit": [
+        3.6601197356543946,
+        3.811953977831278
+      ],
+      "wcs_shift": [
+        -0.0599136698596654,
+        0.06739110721331354
+      ],
+      "fixed_corrected_positions": [
+        [
+          3.6440310329760743,
+          3.793506270418902
+        ],
+        [
+          3.8353666737246916,
+          3.609444580779936
+        ],
+        [
+          3.1140809363611517,
+          3.9040334745302436
+        ],
+        [
+          4.415117804337551,
+          4.29696134181418
+        ],
+        [
+          3.524334354114724,
+          2.665298560698721
+        ],
+        [
+          3.0652098537754053,
+          5.049262351857068
+        ],
+        [
+          4.210097655499999,
+          5.21442660426733
+        ],
+        [
+          5.191142730919726,
+          5.201546170660438
+        ],
+        [
+          3.690078380692607,
+          5.887966579629256
+        ]
+      ],
+      "residual_fractions_at_positions": [
+        0.004988428250804476,
+        0.09235922784293978,
+        0.3850954001379811,
+        0.4810011620563827,
+        0.796499118303929,
+        0.8805481321726717,
+        0.9260654800459628,
+        0.9815039755511269,
+        0.9791006819179567
+      ],
+      "unconstrained_residual_fraction": 0.003986360911550674,
+      "sector": 84,
+      "cutout": "observations/recheck/tesscut_s84.zip",
+      "zip_sha256": "43dc212302fc2611b08c41face3d33acc84a313914f25bcfbbcb7904d2fd8773",
+      "fits_member": "tess-s0084-2-4_2.753644_46.201559_7x7_astrocut.fits",
+      "fits_sha256": "e4a6e56bbe232058ed5e59263a7743f8578747c029412832a4c9bfddd1784169",
+      "fits_checks": [
+        {
+          "extension": "PRIMARY",
+          "checksum": 1,
+          "datasum": 1
+        },
+        {
+          "extension": "PIXELS",
+          "checksum": 1,
+          "datasum": 1
+        },
+        {
+          "extension": "APERTURE",
+          "checksum": 1,
+          "datasum": 1
+        }
+      ],
+      "cutout_url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=2.75364376&dec=46.20155866&x=7&y=7&sector=84",
+      "aperture_peak_frequency": 19.254363,
+      "aperture_peak_power": 0.15003468476256268,
+      "aperture_rows": 10555,
+      "camera": 2,
+      "ccd": 4
+    }
+  ],
+  "gaia_sources_in_order": [
+    "386902271912949120",
+    "386902271914137344",
+    "386902271913072384",
+    "386902271912948224",
+    "386902271912950272",
+    "386902271914135680",
+    "386902306271275776",
+    "386902301977145216",
+    "386902267617406720"
+  ],
+  "exposure_attenuation": [
+    {
+      "sector": 17,
+      "seconds_per_cadence": 1800.0,
+      "sinusoid_retained_fraction": 0.7555634401868523,
+      "observed_full_amplitude_mag": 0.0007947926342151141,
+      "full_amplitude_predicted_from_later_sectors_mag": 0.0017790683668179501
+    },
+    {
+      "sector": 57,
+      "seconds_per_cadence": 200.000000000016,
+      "sinusoid_retained_fraction": 0.9967356080764216,
+      "observed_full_amplitude_mag": 0.002382355965658067,
+      "full_amplitude_predicted_from_later_sectors_mag": 0.002346938319264475
+    },
+    {
+      "sector": 84,
+      "seconds_per_cadence": 199.99999999999872,
+      "sinusoid_retained_fraction": 0.9967356080764221,
+      "observed_full_amplitude_mag": 0.002311520672870884,
+      "full_amplitude_predicted_from_later_sectors_mag": 0.002346938319264476
+    }
+  ]
+}

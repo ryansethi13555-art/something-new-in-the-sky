@@ -1,0 +1,27 @@
+[
+  {
+    "sector": 17,
+    "frequency_per_day": 19.255551652575253,
+    "period_days": 0.05193307457728739,
+    "epoch_maximum_btjd": 1778.724720324302,
+    "range_TESS_mag": 0.0007947926342151141,
+    "frequency_block_jackknife": 0.0023326347515956014
+  },
+  {
+    "sector": 57,
+    "frequency_per_day": 19.25399678838684,
+    "period_days": 0.05193726845343383,
+    "epoch_maximum_btjd": 2869.397864165781,
+    "range_TESS_mag": 0.002382355965658067,
+    "frequency_block_jackknife": 0.0001866089112057538
+  },
+  {
+    "sector": 84,
+    "frequency_per_day": 19.254113010367735,
+    "period_days": 0.05193695494887411,
+    "epoch_maximum_btjd": 3597.9128790501136,
+    "range_TESS_mag": 0.002311520672870884,
+    "frequency_block_jackknife": 0.00029767892270049333,
+    "approximate_heliocentric_utc_jd": 2460597.9121119664
+  }
+]

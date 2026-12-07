@@ -1,0 +1,56 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T20:19:25 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T20:19:25	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B2.7536427349%2B46.2015584115&-c.rs=120&-out.max=100&-out.add=_r&-source=J%2FMNRAS%2F552%2FG1780	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=002.753643+46.201558,rs=120.	
+#Constraint -source=J/MNRAS/552/G1780
+
+#RESOURCE=yCat_75530780
+#Name: J/MNRAS/552/G1780
+#Title: Characterizing bright delta Scuti pulsators (Mani+, 2026)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/552/g1780	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/552/g1780	    IVOID of underlying data collection
+#INFO	creator=Mani P.	    First author or institution
+#INFO	cites=bibcode:2026MNRAS.552g1780M	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2026	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/552/G1780	    Dataset landing page
+#INFO	publication_date=2026-10-05	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	J_MNRAS_552_G1780_dscuti:
+#Name: J/MNRAS/552/G1780/dscuti
+#Title: Delta Scuti pulsation and stellar parameters
+#Column	_r	(F7.3)	Distance from center (002.7536427+46.2015584)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	numax	(F11.8)	Maximum pulsation frequency	[ucd=em.freq;stat.max]
+#Column	intPSD	(F14.8)	? Integrated PSD in the pulsation band (1)	[ucd=stat.fit.param]
+#Column	GaiaDR3	(I19)	Gaia DR3 source identifier	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F11.7)	Right ascension (ICRS) at Ep=2016.0	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F11.7)	Declination (ICRS) at Ep=2016.0	[ucd=pos.eq.dec;meta.main]
+#Column	Plx	(F10.6)	Gaia parallax	[ucd=pos.parallax]
+#Column	e_Plx	(F10.7)	Uncertainty in parallax	[ucd=stat.error;pos.parallax]
+#Column	Gmag	(F8.5)	Gaia G-band magnitude	[ucd=phot.mag;em.opt]
+#Column	BP-RP	(F8.5)	Gaia BP-RP colour	[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	vbroad	(F9.3)	? Projected rotational velocity	[ucd=phys.veloc.rotat]
+#Column	TIC	(I10)	TESS Input Catalog identifier	[ucd=meta.id]
+#Column	pipecad	(a13)	TESS pipeline/cadence identifier (3)	[ucd=stat.fit.param]
+#Column	HD	(A7)	Henry Draper identifier	[ucd=meta.id]
+#Column	Amax	(F14.5)	Maximum pulsation amplitude	[ucd=src.var.amplitude]
+#Column	Fmax	(F10.5)	Frequency of maximum amplitude	[ucd=em.freq;src.var]
+#Column	HADS	(I1)	[0/1]? HADS flag (1=yes, 0=no) (4)	[ucd=meta.code]
+#Column	RUWE	(F8.5)	? Gaia renormalized unit weight error	[ucd=stat.error]
+#Column	rhoIso	(F10.7)	? Isochrone density (solar units) (2)	[ucd=src.density]
+#Column	MassIso	(F9.6)	? Isochrone mass (solar units) (2)	[ucd=phys.mass]
+#Column	RadIso	(F10.6)	? Isochrone radius (solar units) (2)	[ucd=phys.size.radius]
+#Column	TeffIso	(F8.2)	? Isochrone effective temperature	[ucd=phys.temperature.effective]
+#Column	fbarac	(F9.5)	Frequency parameter from Baraffe models	[ucd=em.freq;src.var]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]

@@ -1,0 +1,61 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T20:39:45 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T20:39:45	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B0.7293575703%2B45.2918041730&-c.rs=120&-out.max=100&-out.add=_r&-out.all=1&-source=J%2FApJS%2F276%2F57	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=000.729358+45.291804,rs=120.	
+#Constraint -source=J/ApJS/276/57
+
+#RESOURCE=yCat_22760057
+#Name: J/ApJS/276/57
+#Title: Classification of periodic variable stars from TESS (Gao+, 2025)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/276/57	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/276/57	    IVOID of underlying data collection
+#INFO	creator=Gao X.	    First author or institution
+#INFO	cites=bibcode:2025ApJS..276...57G	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2025	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/276/57	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bb-8m-1s	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-08-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_276_57_table5:
+#Name: J/ApJS/276/57/table5
+#Title: TESS periodic variable star catalog
+#Column	_r	(F6.2)	Distance from center (000.72936+45.29180)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	TIC	(I10)	[358/2056034502] TESS Input Catalog (v8.2) identifier	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	[-90/90] Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	R2	(F7.4)	[0.019/1] Proxy for goodness of fit (a higher R^2^ indicates a better fit)	[ucd=stat.fit.goodness]
+#Column	Per	(F10.6)	[0.012/104] Photometric period, obtained by Lomb-Scargle method	[ucd=time.period;meta.modelled]
+#Column	TESSAmp	(F7.3)	[0/301.8] Normalized peak-to-peak amplitude determined of the LCs (1)	[ucd=src.var.amplitude]
+#Column	R21	(F6.3)	[0/3.1] 2nd to 1st amplitude ratio obtained (1)	[ucd=src.var.amplitude;arith.ratio]
+#Column	R31	(F6.3)	[0/4.2] 3nd to 1st amplitude ratio obtained (1)	[ucd=src.var.amplitude;arith.ratio]
+#Column	Kurtosis	(F9.3)	[-1.73/24400] Kurtosis (2)	[ucd=stat.fit.param]
+#Column	Skewness	(I14)	[-1520000000000/231000000000] Skewness (2)	[ucd=stat.fit.param]
+#Column	Q31	(F6.3)	[0/1.3] Normalized difference between 3rd quartile (75%) and 1st quartile (25%) (2)	[ucd=stat.fit.param]
+#Column	SWTest	(F6.3)	[0.047/1] Shapiro-Wilk normality test statistic	[ucd=stat.fit.param]
+#Column	KVar	(F6.3)	[0.1/1] Stetson K index, calculated using LCs	[ucd=src.var.index]
+#Column	Std	(F6.3)	[0/1.6] Normalized weighted standard deviation of the LCs	[ucd=stat.stdev]
+#Column	e_plx	(F7.4)	[0.008/1.6] Gaia DR3 parallax uncertainty	[ucd=stat.error;pos.parallax]
+#Column	plx	(F8.4)	[0.01/374] Gaia DR3 photometric parallax	[ucd=pos.parallax.phot]
+#Column	BP-RP0	(F7.4)	[-0.63/6] Dereddened Gaia BP-RP color	[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	WGMag	(F8.4)	[-10.4/15.1] G-band (330nm to 1050nm) absolute Weisenheit magnitudes, based on Gaia DR3	[ucd=phys.magAbs;em.opt]
+#Column	phi21	(F6.3)	[3.14/9.43] Phase difference between 2nd to 1st phase obtained (1)	[ucd=time.phase;arith.diff]
+#Column	phi31	(F6.3)	[0/6.3] Phase difference between 3nd to 1st phase obtained (1)	[ucd=time.phase;arith.diff]
+#Column	W1-W3	(F6.3)	[-3.7/11.7] W1-W3 color determined based on WISE	[ucd=phot.color;em.IR.3-4um;em.IR.8-15um]
+#Column	W1-W4	(F6.3)	[-2.02/12] W1-W4 color determined based on WISE	[ucd=phot.color;em.IR.3-4um;em.IR.15-30um]
+#Column	WW1Mag	(F8.4)	[-17.76/12.82] Absolute W1-band Weisenheit magnitude	[ucd=phys.magAbs;em.IR.3-4um]
+#Column	CCProb	(F5.2)	[0.15/1] Correct Classification Probability	[ucd=stat.probability]
+#Column	Type	(a8)	Type of variable star (3)	[ucd=src.class]
+#Column	WISE	(A4)	Display data from WISE (II/311) within 3"	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]

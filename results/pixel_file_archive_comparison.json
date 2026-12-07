@@ -1,0 +1,34 @@
+{
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/tess-spoc/s0084/target/0000/0000/2699/3764/hlsp_tess-spoc_tess_phot_0000000026993764-s0084_tess_v1_tp.fits",
+  "file_size": 27276480,
+  "ranges": [
+    {
+      "start": 0,
+      "stop": 28799,
+      "status": 206,
+      "content_range": "bytes 0-28799/27276480",
+      "matches": true
+    },
+    {
+      "start": 5000000,
+      "stop": 5099999,
+      "status": 206,
+      "content_range": "bytes 5000000-5099999/27276480",
+      "matches": true
+    },
+    {
+      "start": 20000000,
+      "stop": 20099999,
+      "status": 206,
+      "content_range": "bytes 20000000-20099999/27276480",
+      "matches": true
+    },
+    {
+      "start": 27218880,
+      "stop": 27276479,
+      "status": 206,
+      "content_range": "bytes 27218880-27276479/27276480",
+      "matches": true
+    }
+  ]
+}

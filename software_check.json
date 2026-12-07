@@ -1,0 +1,376 @@
+{
+  "data": "simulated",
+  "eclipse_cases": [
+    {
+      "inserted_period_days": 0.743,
+      "good_observations": 3478,
+      "span_days": 25.98611111111111,
+      "box_score": 0.20771421319703162,
+      "period_days": 0.7428615544109827,
+      "events": [
+        {
+          "time": 0.40158964522527896,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.01618756299873514,
+          "sideband_mad": 0.0015405761225193437
+        },
+        {
+          "time": 1.1444511996362616,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.017495990304030207,
+          "sideband_mad": 0.0023087934454851244
+        },
+        {
+          "time": 1.8873127540472443,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.01698355163889459,
+          "sideband_mad": 0.002448617031915956
+        },
+        {
+          "time": 2.630174308458227,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.01688957009422487,
+          "sideband_mad": 0.0014488317015233232
+        },
+        {
+          "time": 3.3730358628692096,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.014866758909681477,
+          "sideband_mad": 0.0017163374827611766
+        },
+        {
+          "time": 4.115897417280192,
+          "samples": 5,
+          "sideband_samples": 11,
+          "median_depth_fraction": 0.017840778033176075,
+          "sideband_mad": 0.00211058372000017
+        },
+        {
+          "time": 4.858758971691175,
+          "samples": 6,
+          "sideband_samples": 11,
+          "median_depth_fraction": 0.016008527043084086,
+          "sideband_mad": 0.0030021863926850134
+        },
+        {
+          "time": 5.601620526102158,
+          "samples": 6,
+          "sideband_samples": 11,
+          "median_depth_fraction": 0.014843346803035673,
+          "sideband_mad": 0.0025636373219456443
+        },
+        {
+          "time": 6.34448208051314,
+          "samples": 6,
+          "sideband_samples": 12,
+          "median_depth_fraction": 0.016415253160937004,
+          "sideband_mad": 0.002159867006358951
+        },
+        {
+          "time": 7.087343634924123,
+          "samples": 6,
+          "sideband_samples": 12,
+          "median_depth_fraction": 0.015989924243429876,
+          "sideband_mad": 0.0020062163462093996
+        },
+        {
+          "time": 7.830205189335105,
+          "samples": 6,
+          "sideband_samples": 12,
+          "median_depth_fraction": 0.013228808923685942,
+          "sideband_mad": 0.002685764108979194
+        },
+        {
+          "time": 8.573066743746088,
+          "samples": 5,
+          "sideband_samples": 12,
+          "median_depth_fraction": 0.01360899850802566,
+          "sideband_mad": 0.0018653652532725773
+        },
+        {
+          "time": 9.315928298157072,
+          "samples": 6,
+          "sideband_samples": 12,
+          "median_depth_fraction": 0.016217029734533983,
+          "sideband_mad": 0.003414146002308216
+        },
+        {
+          "time": 10.058789852568054,
+          "samples": 6,
+          "sideband_samples": 12,
+          "median_depth_fraction": 0.017240117577863312,
+          "sideband_mad": 0.0007803559543024807
+        },
+        {
+          "time": 10.801651406979037,
+          "samples": 6,
+          "sideband_samples": 12,
+          "median_depth_fraction": 0.015332438681887606,
+          "sideband_mad": 0.002646923094129894
+        },
+        {
+          "time": 11.54451296139002,
+          "samples": 6,
+          "sideband_samples": 12,
+          "median_depth_fraction": 0.014073045391912342,
+          "sideband_mad": 0.0022730475636719705
+        },
+        {
+          "time": 12.287374515801002,
+          "samples": 6,
+          "sideband_samples": 12,
+          "median_depth_fraction": 0.016763908819912854,
+          "sideband_mad": 0.002715740186947868
+        },
+        {
+          "time": 14.515959179033949,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.01437249749419306,
+          "sideband_mad": 0.0018725589595506298
+        },
+        {
+          "time": 15.258820733444932,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.015042175230620736,
+          "sideband_mad": 0.0013380987010506162
+        },
+        {
+          "time": 16.001682287855914,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.019619983594017065,
+          "sideband_mad": 0.0023162410707912584
+        },
+        {
+          "time": 16.744543842266896,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.018767337872976797,
+          "sideband_mad": 0.0014413977148141632
+        },
+        {
+          "time": 17.48740539667788,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.0151964887887025,
+          "sideband_mad": 0.0015774089218734133
+        },
+        {
+          "time": 18.230266951088865,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.01736897995961162,
+          "sideband_mad": 0.000735760309953648
+        },
+        {
+          "time": 18.973128505499847,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.01955881049385011,
+          "sideband_mad": 0.0013746059512192987
+        },
+        {
+          "time": 19.71599005991083,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.019884948172801065,
+          "sideband_mad": 0.0013719371531755176
+        },
+        {
+          "time": 20.458851614321812,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.018448820908749775,
+          "sideband_mad": 0.0016480979687858444
+        },
+        {
+          "time": 21.201713168732795,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.014171583963443979,
+          "sideband_mad": 0.0019293095929960868
+        },
+        {
+          "time": 21.944574723143777,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.017162162226033506,
+          "sideband_mad": 0.0018651426514841862
+        },
+        {
+          "time": 22.68743627755476,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.019190838094297558,
+          "sideband_mad": 0.002340209742337618
+        },
+        {
+          "time": 23.430297831965742,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.014497890320986528,
+          "sideband_mad": 0.0034175424996880643
+        },
+        {
+          "time": 24.173159386376724,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.0146646221235881,
+          "sideband_mad": 0.0024605667934866626
+        },
+        {
+          "time": 24.916020940787707,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.01803407318174788,
+          "sideband_mad": 0.0018872203881615812
+        },
+        {
+          "time": 25.65888249519869,
+          "samples": 5,
+          "sideband_samples": 10,
+          "median_depth_fraction": 0.015643966964277,
+          "sideband_mad": 0.0024312833086430063
+        }
+      ],
+      "epoch": 0.40158964522527896,
+      "duration_days": 0.03714307772054914
+    },
+    {
+      "inserted_period_days": 2.731,
+      "good_observations": 3478,
+      "span_days": 25.98611111111111,
+      "box_score": 0.19404545102346546,
+      "period_days": 2.730932813279165,
+      "events": [
+        {
+          "time": 0.3995160363533244,
+          "samples": 19,
+          "sideband_samples": 38,
+          "median_depth_fraction": 0.01260173390655528,
+          "sideband_mad": 0.00501904564588096
+        },
+        {
+          "time": 3.1304488496324896,
+          "samples": 20,
+          "sideband_samples": 40,
+          "median_depth_fraction": 0.013198820965567848,
+          "sideband_mad": 0.005714238165308194
+        },
+        {
+          "time": 5.861381662911654,
+          "samples": 19,
+          "sideband_samples": 39,
+          "median_depth_fraction": 0.01479238231770641,
+          "sideband_mad": 0.0044509783742514575
+        },
+        {
+          "time": 8.59231447619082,
+          "samples": 20,
+          "sideband_samples": 40,
+          "median_depth_fraction": 0.019831969216891343,
+          "sideband_mad": 0.0034919010914585824
+        },
+        {
+          "time": 11.323247289469984,
+          "samples": 20,
+          "sideband_samples": 38,
+          "median_depth_fraction": 0.018367972375713693,
+          "sideband_mad": 0.004488159607130282
+        },
+        {
+          "time": 14.054180102749148,
+          "samples": 3,
+          "sideband_samples": 20,
+          "median_depth_fraction": 0.015417477651660794,
+          "sideband_mad": 0.0033856844306270895
+        },
+        {
+          "time": 16.785112916028318,
+          "samples": 19,
+          "sideband_samples": 40,
+          "median_depth_fraction": 0.01707286479230563,
+          "sideband_mad": 0.0034897469482733645
+        },
+        {
+          "time": 19.516045729307482,
+          "samples": 19,
+          "sideband_samples": 39,
+          "median_depth_fraction": 0.017971259913659,
+          "sideband_mad": 0.00544767460441109
+        },
+        {
+          "time": 22.246978542586646,
+          "samples": 20,
+          "sideband_samples": 38,
+          "median_depth_fraction": 0.016550869679415436,
+          "sideband_mad": 0.006212208757433391
+        },
+        {
+          "time": 24.97791135586581,
+          "samples": 20,
+          "sideband_samples": 40,
+          "median_depth_fraction": 0.013288274274463552,
+          "sideband_mad": 0.005827898979641755
+        }
+      ],
+      "epoch": 0.3995160363533244,
+      "duration_days": 0.13654664066395825
+    },
+    {
+      "inserted_period_days": 7.582,
+      "good_observations": 3478,
+      "span_days": 25.98611111111111,
+      "box_score": 0.24695330761284395,
+      "period_days": 7.587527598792378,
+      "events": [
+        {
+          "time": 0.38632082438406334,
+          "samples": 54,
+          "sideband_samples": 55,
+          "median_depth_fraction": 0.016841915326100576,
+          "sideband_mad": 0.002510826815828482
+        },
+        {
+          "time": 7.973848423176442,
+          "samples": 55,
+          "sideband_samples": 110,
+          "median_depth_fraction": 0.016834316882546163,
+          "sideband_mad": 0.002887520762405338
+        },
+        {
+          "time": 15.561376021968819,
+          "samples": 54,
+          "sideband_samples": 110,
+          "median_depth_fraction": 0.01622282122938562,
+          "sideband_mad": 0.0022844361236301625
+        },
+        {
+          "time": 23.1489036207612,
+          "samples": 54,
+          "sideband_samples": 106,
+          "median_depth_fraction": 0.0187349700676247,
+          "sideband_mad": 0.0031101381011039986
+        }
+      ],
+      "epoch": 0.38632082438406334,
+      "duration_days": 0.3793763799396189
+    }
+  ],
+  "noise_only": {
+    "good_observations": 3499,
+    "span_days": 25.993055555555554,
+    "box_score": 0.020230799963815712,
+    "period_days": 0.7888488197826976,
+    "events": [],
+    "epoch": 0.12079247552922558,
+    "duration_days": 0.01479091537092558
+  }
+}

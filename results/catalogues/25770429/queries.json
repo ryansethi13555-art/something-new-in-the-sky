@@ -1,0 +1,44 @@
+[
+  {
+    "source": "vsx",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=%2B352.57991521%2B51.65507436&-c.rs=120&-out.max=200&-out.add=_r",
+    "http_status": 200,
+    "file": "results/catalogues/25770429/vsx.txt"
+  },
+  {
+    "source": "asas_sn",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=%2B352.57991521%2B51.65507436&-c.rs=120&-out.max=200&-out.add=_r",
+    "http_status": 200,
+    "file": "results/catalogues/25770429/asas_sn.txt"
+  },
+  {
+    "source": "ztf_variables",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18&-c=%2B352.57991521%2B51.65507436&-c.rs=120&-out.max=200&-out.add=_r",
+    "http_status": 200,
+    "file": "results/catalogues/25770429/ztf_variables.txt"
+  },
+  {
+    "source": "kostov",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F279%2F50&-c=%2B352.57991521%2B51.65507436&-c.rs=120&-out.max=200&-out.add=_r",
+    "http_status": 200,
+    "file": "results/catalogues/25770429/kostov.txt"
+  },
+  {
+    "source": "gaia_dr3",
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=%0A++++++++++++SELECT+TOP+1000+g.source_id%2Cg.ra%2Cg.dec%2Cg.phot_g_mean_mag%2C%0A++++++++++++++++g.pmra%2Cg.pmdec%2Cg.phot_variable_flag%2C%0A++++++++++++++++DISTANCE%28POINT%28%27ICRS%27%2Cg.ra%2Cg.dec%29%2CPOINT%28%27ICRS%27%2C352.579915213874%2C51.6550743579413%29%29%2A3600+AS+arcsec%0A++++++++++++FROM+gaiadr3.gaia_source+AS+g%0A++++++++++++WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cg.ra%2Cg.dec%29%2CCIRCLE%28%27ICRS%27%2C352.57991521%2C51.65507436%2C0.033333333%29%29%0A++++++++++++ORDER+BY+arcsec%0A++++++++",
+    "http_status": 200,
+    "file": "results/catalogues/25770429/gaia_dr3.txt"
+  },
+  {
+    "source": "gaia_dr4",
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=%0A++++++++++++SELECT+TOP+1000+g.source_id%2Cg.ra%2Cg.dec%2Cg.phot_g_mean_mag%2C%0A++++++++++++++++g.pmra%2Cg.pmdec%2Cg.phot_variable_flag%2C%0A++++++++++++++++DISTANCE%28POINT%28%27ICRS%27%2Cg.ra%2Cg.dec%29%2CPOINT%28%27ICRS%27%2C352.579915213874%2C51.6550743579413%29%29%2A3600+AS+arcsec%0A++++++++++++FROM+gaiadr4.gaia_source+AS+g%0A++++++++++++WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cg.ra%2Cg.dec%29%2CCIRCLE%28%27ICRS%27%2C352.57991521%2C51.65507436%2C0.033333333%29%29%0A++++++++++++ORDER+BY+arcsec%0A++++++++",
+    "http_status": 200,
+    "file": "results/catalogues/25770429/gaia_dr4.txt"
+  },
+  {
+    "source": "villanova",
+    "url": "https://tessebs.villanova.edu/0025770429?",
+    "http_status": 200,
+    "file": "results/catalogues/25770429/villanova.txt"
+  }
+]

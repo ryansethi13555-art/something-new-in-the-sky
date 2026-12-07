@@ -1,0 +1,49 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T20:19:25 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T20:19:25	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B2.7536427349%2B46.2015584115&-c.rs=120&-out.max=100&-out.add=_r&-source=J%2FAJ%2F156%2F241	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=002.753643+46.201558,rs=120.	
+#Constraint -source=J/AJ/156/241
+
+#RESOURCE=yCat_51560241
+#Name: J/AJ/156/241
+#Title: A first catalog of variable stars measured by ATLAS (Heinze+, 2018)
+#INFO	ivoid=ivo://cds.vizier/j/aj/156/241	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/156/241	    IVOID of underlying data collection
+#INFO	creator=Heinze A.N.	    First author or institution
+#INFO	cites=bibcode:2018AJ....156..241H	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/156/241	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.51560241	    Dataset identifier that can be used for citation
+#INFO	publication_date=2021-10-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_AJ_156_241_table4:
+#Name: J/AJ/156/241/table4
+#Title: *ATLAS catalog of candidate variable stars
+#Column	_r	(F6.2)	Distance from center (002.75364+46.20156)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	ATOID	(A17)	Official ATLAS name (ATO JDDD.dddd+DD.dddd)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	fp-lngfitper	(F11.6)	[5/1500] Final master period from the long-period Fourier fit (1)	[ucd=time.period]
+#Column	fp-lngmin-c	(F10.6)	[-30/29.4918] Minimum brightness reached by the long-period fit to the c-band photometry at any time corresponding to an actual measurement (1)	[ucd=phot.mag;em.opt;stat.min]
+#Column	fp-lngmax-c	(F9.6)	[8.84805/50] Maximum brightness reached by the long-period fit to the c-band photometry at any time corresponding to an actual measurement (1)	[ucd=phot.mag;em.opt;stat.max]
+#Column	fp-lngmin-o	(F10.6)	[-30/20.9016] Minimum brightness reached by the long-period fit to the o-band photometry at any time corresponding to an actual measurement (1)	[ucd=phot.mag;em.opt;stat.min]
+#Column	fp-lngmax-o	(F9.6)	[8.18799/50] Maximum brightness reached by the long-period fit to the o-band photometry at any time corresponding to an actual measurement (1)	[ucd=phot.mag;em.opt;stat.max]
+#Column	fp-period	(F9.6)	[0/29.9995]? Final master period from the short-period Fourier fit (1)	[ucd=time.period]
+#Column	fp-min-o	(F10.6)	[-30/19.4405]? Minimum brightness reached by the short-period fit to the o-band photometry at any time corresponding to an actual measurement (1)	[ucd=phot.mag;em.opt;stat.min]
+#Column	fp-max-o	(F9.6)	[0/50]? Maximum brightness reached by the short-period fit to the o-band photometry at any time corresponding to an actual measurement (1)	[ucd=phot.mag;em.opt;stat.max]
+#Column	df-meanPvar	(F5.1)	[0/999] Mean value of Pvr	[ucd=stat.fit.goodness]
+#Column	ls-c-med	(F6.3)	[1.132/27.226] Median c-band magnitude calculated by lombscar	[ucd=phot.mag;em.opt]
+#Column	ls-o-med	(F6.3)	[-8.752/64.347] Median o-band magnitude calculated by lombscar	[ucd=phot.mag;em.opt]
+#Column	ls-Pday	(F11.6)	[0.038263/3540.18] Period output by lombscar	[ucd=time.period]
+#Column	Class	(A7)	Final ATLAS variable classification (7)	[ucd=meta.code;src.var]

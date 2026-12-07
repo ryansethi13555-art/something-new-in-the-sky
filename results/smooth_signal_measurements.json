@@ -1,0 +1,210 @@
+{
+  "separate_sector_fits": [
+    {
+      "sector": 17,
+      "frequency_per_day": 19.255551652575253,
+      "period_days": 0.05193307457728739,
+      "epoch_maximum_btjd": 1778.724720324302,
+      "range_TESS_mag": 0.0007947926342151141,
+      "frequency_block_jackknife": 0.0023326347515956014
+    },
+    {
+      "sector": 57,
+      "frequency_per_day": 19.25399678838684,
+      "period_days": 0.05193726845343383,
+      "epoch_maximum_btjd": 2869.397864165781,
+      "range_TESS_mag": 0.002382355965658067,
+      "frequency_block_jackknife": 0.0001866089112057538
+    },
+    {
+      "sector": 84,
+      "frequency_per_day": 19.254113010367735,
+      "period_days": 0.05193695494887411,
+      "epoch_maximum_btjd": 3597.9128790501136,
+      "range_TESS_mag": 0.002311520672870884,
+      "frequency_block_jackknife": 0.00029767892270049333,
+      "approximate_heliocentric_utc_jd": 2460597.9121119664
+    }
+  ],
+  "same_detector": [
+    {
+      "tic": 201896043,
+      "relative_power": 7.488852678249758e-05,
+      "amplitude_percent": 0.0014139882168154802
+    },
+    {
+      "tic": 177696113,
+      "relative_power": 0.0003211698921813205,
+      "amplitude_percent": 0.0038203334557362256
+    },
+    {
+      "tic": 440012591,
+      "relative_power": 1.7353987954236894e-05,
+      "amplitude_percent": 0.003351358454308354
+    },
+    {
+      "tic": 201972797,
+      "relative_power": 2.622699974385948e-06,
+      "amplitude_percent": 0.000496853519393815
+    },
+    {
+      "tic": 440076425,
+      "relative_power": 1.1447885402400826e-06,
+      "amplitude_percent": 0.0009237720190129872
+    },
+    {
+      "tic": 177564258,
+      "relative_power": 8.650883938511916e-05,
+      "amplitude_percent": 0.0018590361473995746
+    },
+    {
+      "tic": 439961210,
+      "relative_power": 2.9420900180792987e-05,
+      "amplitude_percent": 0.0011388280554909935
+    },
+    {
+      "tic": 439960740,
+      "relative_power": 1.9655821837679315e-05,
+      "amplitude_percent": 0.0010187562390757785
+    },
+    {
+      "tic": 439998203,
+      "relative_power": 9.513050920165753e-05,
+      "amplitude_percent": 0.0011857708392006253
+    },
+    {
+      "tic": 201867291,
+      "relative_power": 2.4943038156289444e-06,
+      "amplitude_percent": 0.0010540007777383859
+    },
+    {
+      "tic": 177509972,
+      "relative_power": 9.946660487224201e-05,
+      "amplitude_percent": 0.004932956227334488
+    },
+    {
+      "tic": 405610415,
+      "relative_power": 0.00018175569742284864,
+      "amplitude_percent": 0.0028290195660406565
+    },
+    {
+      "tic": 177420987,
+      "relative_power": 1.7630797597748755e-05,
+      "amplitude_percent": 0.0004547396376199949
+    },
+    {
+      "tic": 202090127,
+      "relative_power": 6.924338837847768e-08,
+      "amplitude_percent": 0.0001632366623467694
+    },
+    {
+      "tic": 439948828,
+      "relative_power": 6.260013302422964e-05,
+      "amplitude_percent": 0.0013064261922632425
+    },
+    {
+      "tic": 405608275,
+      "relative_power": 0.00010027057045722623,
+      "amplitude_percent": 0.004700530161786298
+    },
+    {
+      "tic": 439995504,
+      "relative_power": 1.380773005826354e-05,
+      "amplitude_percent": 0.0007832364230216314
+    },
+    {
+      "tic": 177705990,
+      "relative_power": 8.016518898538188e-05,
+      "amplitude_percent": 0.0019730919960898067
+    },
+    {
+      "tic": 439963405,
+      "relative_power": 1.0898964223203161e-05,
+      "amplitude_percent": 0.0005912786146653406
+    },
+    {
+      "tic": 440032996,
+      "relative_power": 3.6168368429251013e-06,
+      "amplitude_percent": 0.0021460352032743723
+    },
+    {
+      "tic": 439997140,
+      "relative_power": 3.131014250371833e-05,
+      "amplitude_percent": 0.0011163060132589084
+    },
+    {
+      "tic": 439961418,
+      "relative_power": 3.875960995945146e-06,
+      "amplitude_percent": 0.00048193617359232343
+    },
+    {
+      "tic": 439946550,
+      "relative_power": 2.4681925120588923e-05,
+      "amplitude_percent": 0.0027875633213259626
+    },
+    {
+      "tic": 177696443,
+      "relative_power": 0.00015377664416602572,
+      "amplitude_percent": 0.0017822767966340892
+    },
+    {
+      "tic": 177499941,
+      "relative_power": 0.00012733139127441196,
+      "amplitude_percent": 0.0029409919507059684
+    },
+    {
+      "tic": 440001312,
+      "relative_power": 8.67322029650682e-05,
+      "amplitude_percent": 0.0019690117348418793
+    },
+    {
+      "tic": 439996472,
+      "relative_power": 2.718142137089584e-05,
+      "amplitude_percent": 0.002512083141555149
+    }
+  ],
+  "position_and_background": [
+    {
+      "sector": 57,
+      "quantity": "position_1",
+      "power_at_signal": 2.0813270899209897e-06,
+      "max_band_power": 1.837579417605938e-05,
+      "max_band_frequency": 17.492633472384743
+    },
+    {
+      "sector": 57,
+      "quantity": "position_2",
+      "power_at_signal": 4.965282525731738e-06,
+      "max_band_power": 2.729578419154924e-05,
+      "max_band_frequency": 17.87514887447172
+    },
+    {
+      "sector": 57,
+      "quantity": "sky_background",
+      "power_at_signal": 3.617455690593086e-05,
+      "max_band_power": 4.40804870744834e-05,
+      "max_band_frequency": 19.025592924687857
+    },
+    {
+      "sector": 84,
+      "quantity": "position_1",
+      "power_at_signal": 9.678731773823918e-07,
+      "max_band_power": 0.0002479326378580244,
+      "max_band_frequency": 21.845079244574187
+    },
+    {
+      "sector": 84,
+      "quantity": "position_2",
+      "power_at_signal": 1.3293652901328842e-06,
+      "max_band_power": 0.0001861753467543369,
+      "max_band_frequency": 20.22034325207169
+    },
+    {
+      "sector": 84,
+      "quantity": "sky_background",
+      "power_at_signal": 7.664624125371743e-07,
+      "max_band_power": 1.1533527022337183e-05,
+      "max_band_frequency": 17.96124818679929
+    }
+  ]
+}

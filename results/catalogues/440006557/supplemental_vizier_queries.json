@@ -1,0 +1,32 @@
+[
+  {
+    "source": "barac",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B2.7536427349%2B46.2015584115&-c.rs=120&-out.max=100&-out.add=_r&-source=J%2FMNRAS%2F516%2F2080",
+    "http_status": 200,
+    "file": "results/catalogues/440006557/barac.txt"
+  },
+  {
+    "source": "bright_dsct_2026",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B2.7536427349%2B46.2015584115&-c.rs=120&-out.max=100&-out.add=_r&-source=J%2FMNRAS%2F552%2FG1780",
+    "http_status": 200,
+    "file": "results/catalogues/440006557/bright_dsct_2026.txt"
+  },
+  {
+    "source": "atlas",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B2.7536427349%2B46.2015584115&-c.rs=120&-out.max=100&-out.add=_r&-source=J%2FAJ%2F156%2F241",
+    "http_status": 200,
+    "file": "results/catalogues/440006557/atlas.txt"
+  },
+  {
+    "source": "allwise",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B2.7536427349%2B46.2015584115&-c.rs=120&-out.max=100&-out.add=_r&-source=J%2FApJS%2F237%2F28",
+    "http_status": 200,
+    "file": "results/catalogues/440006557/allwise.txt"
+  },
+  {
+    "source": "apass",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B2.7536427349%2B46.2015584115&-c.rs=120&-out.max=100&-out.add=_r&-source=II%2F336%2Fapass9",
+    "http_status": 200,
+    "file": "results/catalogues/440006557/apass.txt"
+  }
+]
