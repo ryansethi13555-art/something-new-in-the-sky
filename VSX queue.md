@@ -29,4 +29,3 @@
 **Sure.** Period 0.0333636 day. Full amplitude 0.0018 magnitude in TESS. [Submission fields and evidence](candidates/336010830/Dossier.md)
 
 **Sure · Suggested remarks.** TESS Sectors 40, 81 show a 0.033364 d cycle. Full TESS amplitude 0.0018 mag. The image cutouts localize the signal to the target. Delta Scuti type is tentative.
-

@@ -114,7 +114,7 @@ def main():
         sections.append(f"## Batch {start//5+1} after first approval\n\n")
         sections.extend(worksheet(rank, item)
                         for rank, item in enumerate(ordered[start:start+5], start+2))
-    Path("VSX queue.md").write_text("".join(sections))
+    Path("VSX queue.md").write_text("".join(sections).rstrip()+"\n")
 
 
 if __name__ == "__main__":
