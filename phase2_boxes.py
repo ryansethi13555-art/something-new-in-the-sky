@@ -13,7 +13,7 @@ def box_fitter():
     binary = source.with_name("_phase2_boxes.so")
     if not binary.exists() or binary.stat().st_mtime < source.stat().st_mtime:
         temp = binary.with_suffix(".part")
-        subprocess.run(["cc", "-O3", "-ffp-contract=off", "-shared", "-fPIC",
+        subprocess.run(["cc", "-O3", "-march=native", "-ffp-contract=off", "-shared", "-fPIC",
                         str(source), "-o", str(temp), "-lm"], check=True)
         temp.replace(binary)
     kernel = ctypes.CDLL(str(binary)).phase2_best_box

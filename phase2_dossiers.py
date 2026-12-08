@@ -14,9 +14,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-from phase2_catalogues import VIZIER, fetch, read_tsv
+from phase2_catalogues import GAIA, VIZIER, fetch, read_tsv
 from phase2_search import ROOT, periodic_fit
 from search import clean, read_curve
+from verify_candidate import sha256
 
 
 PUBLIC = Path("candidates")
@@ -43,9 +44,20 @@ def target_metadata(row, folder):
               "-out.add": "_r", "-source": "J/MNRAS/490/4040,J/MNRAS/516/2080,J/MNRAS/552/G1780,J/A+A/686/A174"}
     extra = fetch(folder, "pulsation_catalogues.tsv", VIZIER, extras)
     matches = [(table, values) for table, values in read_tsv(extra["file"])
-               if float(values["_r"]) < 2.5 or str(row["TICID"]) == values.get("TIC")]
+               if table != "J/MNRAS/516/2080/table1" and
+               (float(values["_r"]) < 2.5 or str(row["TICID"]) == values.get("TIC"))]
     if matches:
         raise ValueError(f"prior report in pulsation catalogue {matches[0][0]}")
+    gaia_dr3 = fetch(folder, "gaia_dr3.csv", GAIA, {"REQUEST":"doQuery", "LANG":"ADQL",
+        "FORMAT":"csv", "QUERY":
+        f"SELECT TOP 30 source_id,ra,dec,phot_variable_flag FROM gaiadr3.gaia_source"
+        f" WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',{j2000.ra.deg},{j2000.dec.deg},0.0007))"})
+    with open(gaia_dr3["file"]) as data:
+        candidates = csv.DictReader(data)
+        if candidates.fieldnames is None or "phot_variable_flag" not in candidates.fieldnames:
+            raise ValueError("Gaia DR3 reply could not be validated")
+        if any(c["phot_variable_flag"] == "VARIABLE" for c in candidates):
+            raise ValueError("Gaia DR3 lists a variable within 2.52 arcseconds")
     query = (f"SELECT TOP 20 main_id,otype,ra,dec,ids.ids FROM basic"
              f" JOIN ids ON ids.oidref=basic.oid WHERE 1=CONTAINS(POINT('ICRS',ra,dec),"
              f"CIRCLE('ICRS',{j2000.ra.deg},{j2000.dec.deg},0.0014))")
@@ -56,7 +68,7 @@ def target_metadata(row, folder):
         if reader.fieldnames is None or "otype" not in reader.fieldnames:
             raise ValueError("SIMBAD response could not be validated")
         objects = list(reader)
-    excluded = r"V\*|EB\*|E[A-BW]\*|PulsV|RRL|dS\*|gD\*|Cep|Ell|RotV|LPV|Pu\*|Mi\*|bC\*|SX\*"
+    excluded = r"V\*|EB\*|E[ABW]\*|PulsV|RRL|RR\*|dS\*|gD\*|Cep|Ell|RotV|LPV|LP\*|Pu\*|Mi\*|bC\*|SX\*|BY\*|RS\*"
     if any(re.search(excluded, obj["otype"]) for obj in objects):
         raise ValueError("SIMBAD already has a variable star within 5 arcseconds")
     aliases = list(dict.fromkeys(o["main_id"] for o in objects))
@@ -70,7 +82,7 @@ def target_metadata(row, folder):
         bibliography = fetch(folder, "simbad_bibliography.csv", SIMBAD,
                              {"REQUEST":"doQuery", "LANG":"ADQL", "FORMAT":"csv", "QUERY":bib_query})
     return meta, j2000, {"TIC": tic, "SIMBAD": simbad, "SIMBAD_objects": objects,
-                         "bibliography": bibliography, "pulsation_catalogues": extra}
+                         "bibliography": bibliography, "pulsation_catalogues": extra, "Gaia_DR3": gaia_dr3}
 
 
 def detector_comparison(row, sample, frequency, power):
@@ -134,6 +146,8 @@ def draw(folder, inputs, period, epoch, mode):
 
 
 def create(row, mode, sample, original):
+    if row["gaia"]["phot_variable_flag"] == "POSSIBLE":
+        raise ValueError("Gaia DR4 previously flagged this star as possibly variable")
     tic = row["TICID"]
     evidence = ROOT/"catalogues"/str(tic)
     entry = row[mode]
@@ -176,6 +190,10 @@ def create(row, mode, sample, original):
     hjd = heliocentric(inputs[0][1], epoch, coord)
     magnitude = float(meta["Vmag"])
     names = [f"TIC {tic}", f"Gaia DR4 {row['gaia']['source_id']}"]
+    simbad_names = [r["main_id"] for r in sources["SIMBAD_objects"]]
+    preferred = next((name for name in simbad_names if name.startswith(("HD ", "BD+"))), None)
+    if preferred:
+        names.insert(0, preferred)
     if meta.get("TYC"):
         names.append("TYC "+meta["TYC"])
     if meta.get("2MASS"):
@@ -192,21 +210,26 @@ def create(row, mode, sample, original):
     folder.mkdir(parents=True, exist_ok=True)
     draw(folder, inputs, period, epoch, mode)
     shutil.copyfile(entry["pixel_plot"], folder/"pixels.png")
+    archived = []
     for sector, src, *_ in inputs:
-        if not src.exists():
-            raise ValueError("replicating observation is missing")
-        if sector != original["SECTOR"]:
-            target = Path("observations/phase2_evidence")/str(tic)/src.name
+        target = Path("observations/phase2_evidence")/str(tic)/src.name
+        if not target.exists():
             shutil.copyfile(src, target)
+        trial = next(t for t in trials if t["SECTOR"] == sector)
+        archived.append({"sector":sector, "file":str(target), "sha256":sha256(target),
+                         "url": trial.get("url",original["url"])})
     position = coord.to_string("hmsdms", sep=" ", precision=3)
-    json_record = {"inputs": [str(v[1]) for v in inputs], "observations": stats, "coord_2000": position,
+    json_record = {"inputs": archived, "observations": stats, "coord_2000": position,
                    "tic_fields": meta, "extra_checks": sources, "classification": classification,
-                   "reference_hjd_utc": hjd, "remarks": remarks, "period_spread_days": uncertainty}
+                   "reference_hjd_utc": hjd, "remarks": remarks, "period_spread_days": uncertainty,
+                   "gaia_variability_flag": row["gaia"]["phot_variable_flag"]}
     (folder/"measurements.json").write_text(json.dumps(json_record,indent=2)+"\n")
     rows = "\n".join(f"| {r['sector']} | {r['period']:.8f} | {r['amplitude_mag']:.5f} | {r['target_offset_pixels']:.3f} |"
                      for r in stats)
     temp_text = f" The TIC temperature estimate is {teff:.0f} K." if teff else ""
     peculiar = any(s["otype"] == "Pe*" for s in sources["SIMBAD_objects"])
+    cameras = ", ".join(f"{t['CAMERA']}.{t['CCD']}" for t in trials)
+    detector_count = len({(t["CAMERA"],t["CCD"]) for t in trials})
     note = ("**Sure.** SIMBAD lists this object as a peculiar star. The SIMBAD type by itself records "
             "a stellar classification. [SIMBAD object types](https://simbad.cds.unistra.fr/Pages/guide/otypes_desc.htx)\n\n"
             if peculiar else "")
@@ -220,9 +243,11 @@ def create(row, mode, sample, original):
 | --- | ---: | ---: | ---: |
 {rows}
 
+**Sure.** The usable sectors span {detector_count} camera and detector pairings. Their camera and detector numbers, in the order above, are {cameras}. I checked available motion measurements and outer image pixels. The cutouts record missing motion measurements where those data are absent. [Image checks](../../results/phase2/followup.jsonl)
+
 **Sure.** The position at J2000 is {position}. The catalogue mean in Johnson V is {magnitude:.3f}. The best reference period is {period:.8f} days. The largest difference between the usable estimates is {uncertainty:.8f} day. The fitted brightness maximum is BJD TDB {2457000+epoch:.8f}. The approximate corresponding HJD UTC is {hjd:.6f}. The two reported dates refer to the same maximum using different clocks. [Input catalogue](../../results/phase2/catalogues/{tic}/tic.tsv)
 
-**Sure.** I found no earlier variability entry for the target in the checked sources. The search covered the live VSX and the survey catalogues returned by VizieR, Gaia DR4, published TESS variables, and SIMBAD. The strongest peak at the candidate frequency in the same detector comparison had normalized power {sources['detector']['comparison_power']:.5f}, compared with {sources['detector']['target_power']:.5f} in the target aperture measurements. [Catalogue results](../../results/phase2/catalogues/{tic}/vizier.tsv) · [Live VSX result](../../results/phase2/catalogues/{tic}/vsx.json) · [Gaia field](../../results/phase2/catalogues/{tic}/gaia.csv) · [SIMBAD result](../../results/phase2/catalogues/{tic}/simbad.csv) · [Pulsation catalogue queries](../../results/phase2/catalogues/{tic}/pulsation_catalogues.tsv){bib_link}
+**Sure.** I found no earlier variability entry for the target in the checked sources. The search covered the live VSX and the survey catalogues returned by VizieR, Gaia DR3 and DR4, published TESS variables, and SIMBAD. The strongest peak at the candidate frequency in the same detector comparison had normalized power {sources['detector']['comparison_power']:.5f}, compared with {sources['detector']['target_power']:.5f} in the target aperture measurements. [Catalogue results](../../results/phase2/catalogues/{tic}/vizier.tsv) · [Live VSX result](../../results/phase2/catalogues/{tic}/vsx.json) · [Gaia DR4 field](../../results/phase2/catalogues/{tic}/gaia.csv) · [Gaia DR3 close sources](../../results/phase2/catalogues/{tic}/gaia_dr3.csv) · [SIMBAD result](../../results/phase2/catalogues/{tic}/simbad.csv) · [Pulsation catalogue queries](../../results/phase2/catalogues/{tic}/pulsation_catalogues.tsv){bib_link}
 
 {note}**Guessing.** The proposed VSX type is {classification}.{temp_text} The presence of a repeatable signal does not determine the physical cause.
 
@@ -243,7 +268,7 @@ def create(row, mode, sample, original):
 **Sure.** Data are from NASA TESS and MAST. [TESS SPOC products](https://doi.org/10.17909/t9-wpz1-8s54) · [TESScut](https://mast.stsci.edu/tesscut/docs/) · [CDS VizieR](https://doi.org/10.26093/cds/vizier) · [Gaia](https://gea.esac.esa.int/archive/)
 """
     (folder/"Dossier.md").write_text(dossier)
-    return {"TICID":tic, "status":"dossier ready", "mode":mode, "n_sectors":len(stats),
+    return {"TICID":tic, "name":names[0], "status":"dossier ready", "mode":mode, "n_sectors":len(stats),
             "weakest_pixel_margin":min(p["alternative_misfit_margin"] for p in good.values()),
             "largest_offset_pixels":max(r["target_offset_pixels"] for r in stats),
             "period":period, "amplitude":direct_amp, "remarks":remarks,

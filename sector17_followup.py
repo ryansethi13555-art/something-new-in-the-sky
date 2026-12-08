@@ -6,6 +6,7 @@ from zipfile import ZipFile
 
 from astropy.coordinates import SkyCoord
 from astropy.io import fits
+from astropy.timeseries import LombScargle
 from astropy.wcs import WCS
 import matplotlib
 matplotlib.use("Agg")
@@ -20,14 +21,14 @@ POSITION = SkyCoord(2.75364376, 46.20155866, unit="deg")
 SECTORS = (17, 57, 84)
 
 
-def fit(t, flux):
+def fit(t, flux, check_residuals=False):
     """Fit the periodic term and local linear baselines jointly."""
     centered = t - t.min()
     days = centered.astype(int)
     angle = 2*np.pi*FREQUENCY*centered
     signal = np.column_stack((np.cos(angle), np.sin(angle)))
     y = flux/np.median(flux) - 1
-    design, values, groups = [], [], []
+    design, values, groups, sampled_times = [], [], [], []
     for day in np.unique(days):
         sl = days == day
         if sl.sum() < 12:
@@ -39,6 +40,7 @@ def fit(t, flux):
         values.append(clean[:, 0])
         design.append(clean[:, 1:])
         groups.append(day)
+        sampled_times.append(centered[sl])
     x, y = np.concatenate(design), np.concatenate(values)
     beta, *_ = np.linalg.lstsq(x, y, rcond=None)
     draws = []
@@ -47,11 +49,24 @@ def fit(t, flux):
         coeff, *_ = np.linalg.lstsq(x[ix], y[ix], rcond=None)
         draws.append(np.linalg.norm(coeff))
     variance = (len(draws)-1)*np.var(draws)
-    return {"amplitude_ppt": float(np.linalg.norm(beta)*2000),
+    out = {"amplitude_ppt": float(np.linalg.norm(beta)*2000),
             "block_uncertainty_ppt": float(np.sqrt(variance)*2000),
             "blocks": len(draws), "observations": len(y),
             "phase_degrees_at_reference": float(np.degrees(np.arctan2(beta[1], beta[0])
                                                -2*np.pi*FREQUENCY*(t.min()-1764)) % 360)}
+    if check_residuals:
+        tt = np.concatenate(sampled_times)
+        residual = LombScargle(tt, y-x@beta)
+        frequencies = FREQUENCY + np.linspace(-.30, .30, 2401)
+        grid = frequencies[abs(frequencies-FREQUENCY)>=1.5/np.ptp(tt)]
+        power = residual.power(grid)
+        peak = grid[np.argmax(power)]
+        semi = np.linalg.norm(residual.model_parameters(peak)[1:])
+        out["resolved_residual_peak"] = {"cycles_per_day": float(peak),
+                                          "relative_power": float(power.max()),
+                                          "full_amplitude_ppt": float(2000*semi),
+                                          "frequency_exclusion_half_width": float(1.5/np.ptp(tt))}
+    return out
 
 
 def aperture(curve, radius):
@@ -64,7 +79,7 @@ def aperture(curve, radius):
 def record(t, flux, quality, sector, label, path, retention):
     keep = np.isfinite(t) & np.isfinite(flux) & (quality == 0)
     tc, fc = t[keep].astype(float), flux[keep].astype(float)
-    result = fit(tc, fc)
+    result = fit(tc, fc, check_residuals=label == "PDCSAP_FLUX")
     middle = (tc[0]+tc[-1])/2
     return {**result, "retention": retention, "adjusted_ppt": result["amplitude_ppt"]/retention,
             "half_amplitudes_ppt": [fit(tc[m], fc[m])["amplitude_ppt"]

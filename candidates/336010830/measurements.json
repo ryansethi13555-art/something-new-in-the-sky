@@ -1,7 +1,17 @@
 {
   "inputs": [
-    "observations/phase2_cache/hlsp_tess-spoc_tess_phot_0000000336010830-s0040_tess_v1_lc.fits",
-    "observations/phase2_cache/followup/tic336010830_s0081_lc.fits"
+    {
+      "sector": 40,
+      "file": "observations/phase2_evidence/336010830/hlsp_tess-spoc_tess_phot_0000000336010830-s0040_tess_v1_lc.fits",
+      "sha256": "ee00794b6da92042c2f580ce90ca887f00dd2304a234d8d2af6cc5884b176d24",
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0003/3601/0830/hlsp_tess-spoc_tess_phot_0000000336010830-s0040_tess_v1_lc.fits"
+    },
+    {
+      "sector": 81,
+      "file": "observations/phase2_evidence/336010830/tic336010830_s0081_lc.fits",
+      "sha256": "c69d30c73986c7189868bdd435654110530afc6f2bd33d1700d3353d817d210e",
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0081/target/0000/0003/3601/0830/hlsp_tess-spoc_tess_phot_0000000336010830-s0081_tess_v1_lc.fits"
+    }
   ],
   "observations": [
     {
@@ -58,6 +68,10 @@
     "pulsation_catalogues": {
       "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B274.536701655%2B45.303045773&-c.rs=120&-out.max=120&-out.add=_r&-source=J%2FMNRAS%2F490%2F4040%2CJ%2FMNRAS%2F516%2F2080%2CJ%2FMNRAS%2F552%2FG1780%2CJ%2FA%2BA%2F686%2FA174",
       "file": "results/phase2/catalogues/336010830/pulsation_catalogues.tsv"
+    },
+    "Gaia_DR3": {
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30+source_id%2Cra%2Cdec%2Cphot_variable_flag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C274.53670165451%2C45.30304577256%2C0.0007%29%29",
+      "file": "results/phase2/catalogues/336010830/gaia_dr3.csv"
     },
     "detector": {
       "comparison_power": 0.0010907040899780023,
@@ -295,5 +309,6 @@
   "classification": "DSCT uncertain",
   "reference_hjd_utc": 2459390.69289188,
   "remarks": "TESS Sectors 40, 81 show a 0.033364 d cycle. Full TESS amplitude 0.0018 mag. The image cutouts localize the signal to the target. Delta Scuti type is tentative.",
-  "period_spread_days": 5.565731902787419e-07
+  "period_spread_days": 5.565731902787419e-07,
+  "gaia_variability_flag": "NON_VARIABLE"
 }

@@ -17,6 +17,7 @@ PUBLIC_CATALOGUES = (
     "J/ApJS/276/57/table5", "J/ApJS/268/4/table1", "J/ApJS/268/4/table2",
     "J/ApJS/268/4/table3", "J/AJ/156/241/table4", "J/ApJS/279/50",
 )
+UNVETTED = "J/ApJS/279/50/table2"
 VSX_QUERY = "https://vsx.aavso.org/index.php"
 SEC_QUERY = "https://mast.stsci.edu/tesscut/api/v0.1/sector"
 
@@ -74,7 +75,8 @@ def lookup(row, known):
         if "B/vsx/vsx" not in content or "#ERROR" in content:
             raise ValueError("VizieR reply could not be validated")
         close = [{"table": table, **data} for table, data in read_tsv(viz["file"])
-                 if float(data["_r"]) < 2.5 or str(tic) in (data.get("TIC"), data.get("TICID"))]
+                 if table != UNVETTED and
+                 (float(data["_r"]) < 2.5 or str(tic) in (data.get("TIC"), data.get("TICID")))]
         if close:
             return {**record, "status": "known", "source": close, "queries": sources}
 
@@ -137,8 +139,13 @@ def main():
     sample = list(map(json.loads, (ROOT / "sample.jsonl").read_text().splitlines()))
     leads = [r for r in sample if not r.get("error") and
              (r["smooth"]["status"] == "review" or r["eclipse"]["status"] == "review")]
+    def needs_retry(result):
+        if result["status"] == "catalogue check incomplete":
+            return True
+        hits = result.get("source")
+        return (isinstance(hits, list) and any(r.get("table") == UNVETTED for r in hits))
     todo = [row for row in leads if row["TICID"] not in prior or
-            (args.retry and prior[row["TICID"]]["status"] == "catalogue check incomplete")]
+            (args.retry and needs_retry(prior[row["TICID"]]))]
     known = known_targets()
     with ThreadPoolExecutor(max_workers=4) as pool:
         for result in pool.map(lambda row: lookup(row, known), todo):

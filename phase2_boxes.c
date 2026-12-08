@@ -6,9 +6,10 @@
 void phase2_best_box(const double *t, const double *flux, int n,
                      const double *frequencies, int nf, int bins,
                      const int64_t *widths, int nw, double total, double *result) {
-    int counts[bins], cumulative_count[2*bins+1];
+    int counts[bins], cumulative_count[2*bins+1], indices[n];
     double sums[bins], cumulative_flux[2*bins+1];
-    double best = 0;
+    double scales[n], best = 0;
+    for (int i=9; i<=n-20; i++) scales[i] = sqrt((double)i*(n-i)/n);
     result[0] = 0;
     for (int j=0; j<nf; j++) {
         const double f = frequencies[j];
@@ -16,7 +17,10 @@ void phase2_best_box(const double *t, const double *flux, int n,
         memset(sums, 0, sizeof sums);
         for (int k=0; k<n; k++) {
             const double phase = t[k]*f;
-            const int b = (int)((phase-(int)phase)*bins);
+            indices[k] = (int)((phase-(int)phase)*bins);
+        }
+        for (int k=0; k<n; k++) {
+            const int b = indices[k];
             counts[b]++;
             sums[b] += flux[k];
         }
@@ -35,7 +39,7 @@ void phase2_best_box(const double *t, const double *flux, int n,
                 const int outside = n-inside;
                 if (inside < 9 || outside < 20) continue;
                 const double delta = total*inside/n - (cumulative_flux[stop]-cumulative_flux[start]);
-                const double score = delta/sqrt((double)inside*outside/n);
+                const double score = delta/scales[inside];
                 if (score > best) {
                     best = score;
                     result[0] = score;

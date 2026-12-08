@@ -1,8 +1,23 @@
 {
   "inputs": [
-    "observations/phase2_cache/followup/tic123312445_s0054_lc.fits",
-    "observations/phase2_cache/hlsp_tess-spoc_tess_phot_0000000123312445-s0040_tess_v1_lc.fits",
-    "observations/phase2_cache/followup/tic123312445_s0081_lc.fits"
+    {
+      "sector": 54,
+      "file": "observations/phase2_evidence/123312445/tic123312445_s0054_lc.fits",
+      "sha256": "8a5fa759eb609f2fe90cc8c6a02e88cfd5e34205d0d77f564f0a628df7d42362",
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0054/target/0000/0001/2331/2445/hlsp_tess-spoc_tess_phot_0000000123312445-s0054_tess_v1_lc.fits"
+    },
+    {
+      "sector": 40,
+      "file": "observations/phase2_evidence/123312445/hlsp_tess-spoc_tess_phot_0000000123312445-s0040_tess_v1_lc.fits",
+      "sha256": "3f8827a24e9c6715a570243528eb7c9d39202f6f85e09715acb3b8aac1559250",
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0001/2331/2445/hlsp_tess-spoc_tess_phot_0000000123312445-s0040_tess_v1_lc.fits"
+    },
+    {
+      "sector": 81,
+      "file": "observations/phase2_evidence/123312445/tic123312445_s0081_lc.fits",
+      "sha256": "5b0b82f170634f7630d87ddb0d6ddad424d7e97c78d1d7380045667243014bf6",
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0081/target/0000/0001/2331/2445/hlsp_tess-spoc_tess_phot_0000000123312445-s0081_tess_v1_lc.fits"
+    }
   ],
   "observations": [
     {
@@ -66,6 +81,10 @@
     "pulsation_catalogues": {
       "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B281.311214817%2B45.037871021&-c.rs=120&-out.max=120&-out.add=_r&-source=J%2FMNRAS%2F490%2F4040%2CJ%2FMNRAS%2F516%2F2080%2CJ%2FMNRAS%2F552%2FG1780%2CJ%2FA%2BA%2F686%2FA174",
       "file": "results/phase2/catalogues/123312445/pulsation_catalogues.tsv"
+    },
+    "Gaia_DR3": {
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30+source_id%2Cra%2Cdec%2Cphot_variable_flag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C281.31121481742707%2C45.03787102124967%2C0.0007%29%29",
+      "file": "results/phase2/catalogues/123312445/gaia_dr3.csv"
     },
     "detector": {
       "comparison_power": 0.0014149381152950304,
@@ -303,5 +322,6 @@
   "classification": "DSCT uncertain",
   "reference_hjd_utc": 2459769.9226678447,
   "remarks": "TESS Sectors 40, 54, 81 show a 0.038305 d cycle. Full TESS amplitude 0.0022 mag. The image cutouts localize the signal to the target. Delta Scuti type is tentative.",
-  "period_spread_days": 1.467346666637892e-06
+  "period_spread_days": 1.467346666637892e-06,
+  "gaia_variability_flag": "NON_VARIABLE"
 }

@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import urlopen
-from zipfile import ZipFile
+from zipfile import BadZipFile, ZipFile
 
 from astropy.coordinates import SkyCoord
 from astropy.io import fits
@@ -191,7 +191,10 @@ def fit_cutout(path, folder, ref, trial, mode, panel):
                        and y[tuple(np.rint(options[0])[::-1].astype(int))] > 0)
     im = panel.imshow(y, origin="lower", cmap="magma")
     visible = np.logical_and(options >= -.5, options < np.array(mask.shape[::-1])-.5).all(axis=1)
-    panel.scatter(*options[visible].T, s=35, color="white", marker="+")
+    brightest = sorted((i for i in range(1,len(neighbours)) if visible[i]),
+                       key=lambda i: float(neighbours[i]["phot_g_mean_mag"] or 99))[:8]
+    shown = sorted(set(brightest) | ({next_best} if next_best and visible[next_best] else set()))
+    panel.scatter(*options[shown].T, s=35, color="white", marker="+")
     panel.scatter(*options[0], s=85, edgecolors="#52edbd", facecolors="none")
     panel.scatter(*fitted, s=42, color="orange", marker="x")
     panel.set(title=f"TESS Sector {trial['SECTOR']}", xlabel="Image column", ylabel="Image row")
@@ -199,6 +202,9 @@ def fit_cutout(path, folder, ref, trial, mode, panel):
     return {**modeled, "pass": bool(quality), "target_distance_pixels": float(distances[0]),
             "target_gaia_id": neighbours[0]["source_id"], "alternative_misfit_margin": float(margin),
             "best_fixed_source": neighbours[int(np.argmin(misfits))]["source_id"],
+            "next_best_gaia_id": neighbours[next_best]["source_id"] if next_best else None,
+            "next_best_gaia_magnitude": neighbours[next_best]["phot_g_mean_mag"] if next_best else None,
+            "next_best_distance_pixels": float(distances[next_best]) if next_best else None,
             "gaia_sources_in_order": [r["source_id"] for r in neighbours], "events": events,
             "pointing_power": telemetry, "file_checks": integrity}
 
@@ -265,10 +271,11 @@ def vet(lead, row, fit_box):
                 product = archive_file(url, pas, 16_000_000)
                 result = {**product, **fit_cutout(pas, folder, ref, trial, mode, panel), "sector": sector}
                 entry["pixel_checks"].append(result)
-            except (ValueError, KeyError, OSError, IndexError, FloatingPointError) as error:
+            except (ValueError, KeyError, OSError, IndexError, FloatingPointError,
+                    BadZipFile, np.linalg.LinAlgError) as error:
                 entry["pixel_checks"].append({"sector": sector, "url": url, "error": str(error)})
         fig.suptitle(f"TIC {tic} · {mode} signal location")
-        fig.supxlabel("Green circle: target    White crosses: Gaia sources    Orange cross: fitted signal")
+        fig.supxlabel("Green circle · target    White crosses · selected Gaia neighbours    Orange cross · fitted signal")
         image = folder/f"{mode}_pixels.png"
         fig.savefig(image, dpi=140)
         plt.close(fig)
