@@ -1,0 +1,1 @@
+https://archive.stsci.edu/missions/tess/download_scripts/sector/tesscurl_sector_57_lc.sh

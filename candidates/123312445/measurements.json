@@ -1,0 +1,307 @@
+{
+  "inputs": [
+    "observations/phase2_cache/followup/tic123312445_s0054_lc.fits",
+    "observations/phase2_cache/hlsp_tess-spoc_tess_phot_0000000123312445-s0040_tess_v1_lc.fits",
+    "observations/phase2_cache/followup/tic123312445_s0081_lc.fits"
+  ],
+  "observations": [
+    {
+      "sector": 54,
+      "period": 0.03830522757530343,
+      "epoch": 2769.923461218919,
+      "amplitude_mag": 0.0021627575412348585,
+      "target_offset_pixels": 0.03693872949637382
+    },
+    {
+      "sector": 40,
+      "period": 0.03830449394412458,
+      "epoch": 2390.6999489023524,
+      "amplitude_mag": 0.0020246596840312356,
+      "target_offset_pixels": 0.12568457811227665
+    },
+    {
+      "sector": 81,
+      "period": 0.038306694921970065,
+      "epoch": 3506.57443011625,
+      "amplitude_mag": 0.002704936021148086,
+      "target_offset_pixels": 0.10148747077320118
+    }
+  ],
+  "coord_2000": "18 45 14.692 +45 02 16.336",
+  "tic_fields": {
+    "_r": "0.000",
+    "TIC": "123312445",
+    "RAJ2000": "281.31121494672",
+    "DEJ2000": "+45.03787097947",
+    "Vmag": "11.691",
+    "Tmag": "11.288",
+    "Teff": "7694.5",
+    "logg": "4.0699",
+    "GAIA": "2117454439257998720",
+    "TYC": "3540-00054-1",
+    "2MASS": "18451469+4502162"
+  },
+  "extra_checks": {
+    "TIC": {
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-c=%2B281.311214817%2B45.037871021&-c.rs=5&-out.add=_r&-out.max=20&-out=TIC%2CRAJ2000%2CDEJ2000%2CVmag%2CTmag%2CTeff%2Clogg%2CGAIA%2CTYC%2C2MASS",
+      "file": "results/phase2/catalogues/123312445/tic.tsv"
+    },
+    "SIMBAD": {
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+20+main_id%2Cotype%2Cra%2Cdec%2Cids.ids+FROM+basic+JOIN+ids+ON+ids.oidref%3Dbasic.oid+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C281.31121481742707%2C45.03787102124967%2C0.0014%29%29",
+      "file": "results/phase2/catalogues/123312445/simbad.csv"
+    },
+    "SIMBAD_objects": [
+      {
+        "main_id": "TYC 3540-54-1",
+        "otype": "*",
+        "ra": "281.3112141757",
+        "dec": "45.0378711248",
+        "ids": "TIC 123312445|Gaia DR3 2117454443556842112|TYC 3540-54-1|2MASS J18451469+4502162|Pul -3 1400035|Gaia DR1 2117454439257998720|Gaia DR2 2117454439257998720|KIC 8797357"
+      }
+    ],
+    "bibliography": {
+      "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+bibcode%2Ctitle%2Cdoi+FROM+ref+JOIN+has_ref+ON+ref.oidbib%3Dhas_ref.oidbibref+JOIN+ident+ON+ident.oidref%3Dhas_ref.oidref+WHERE+ident.id+IN+%28%27TYC+3540-54-1%27%29",
+      "file": "results/phase2/catalogues/123312445/simbad_bibliography.csv"
+    },
+    "pulsation_catalogues": {
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B281.311214817%2B45.037871021&-c.rs=120&-out.max=120&-out.add=_r&-source=J%2FMNRAS%2F490%2F4040%2CJ%2FMNRAS%2F516%2F2080%2CJ%2FMNRAS%2F552%2FG1780%2CJ%2FA%2BA%2F686%2FA174",
+      "file": "results/phase2/catalogues/123312445/pulsation_catalogues.tsv"
+    },
+    "detector": {
+      "comparison_power": 0.0014149381152950304,
+      "target_power": 0.16122749408177053,
+      "targets": [
+        {
+          "tic": 48421223,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0000/4842/1223/hlsp_tess-spoc_tess_phot_0000000048421223-s0040_tess_v1_lc.fits",
+          "sha256": "b0c726d9c137ea400d6caf8ac294241287223b5567f2359787b4d31658129cad",
+          "frequency": 26.106597347525778,
+          "power": 0.0006246032306166454,
+          "full_amplitude_mag": 9.040550095823721e-05,
+          "epoch_btjd": 2390.665221918032
+        },
+        {
+          "tic": 48218939,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0000/4821/8939/hlsp_tess-spoc_tess_phot_0000000048218939-s0040_tess_v1_lc.fits",
+          "sha256": "85a46d314c4f512c56e27c85f5b2ba6b02eded699891cb733f55ecab9bf06ddc",
+          "frequency": 26.106597347525778,
+          "power": 0.0004462074055242286,
+          "full_amplitude_mag": 7.887537849256081e-05,
+          "epoch_btjd": 2390.6909523371264
+        },
+        {
+          "tic": 47629640,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0000/4762/9640/hlsp_tess-spoc_tess_phot_0000000047629640-s0040_tess_v1_lc.fits",
+          "sha256": "09e3386515e410da72647756ac9a2fe0287d8591a81c46d956111463b232b15f",
+          "frequency": 26.106597347525778,
+          "power": 0.0003954486585239886,
+          "full_amplitude_mag": 9.008919613956982e-05,
+          "epoch_btjd": 2390.6754185558198
+        },
+        {
+          "tic": 48189305,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0000/4818/9305/hlsp_tess-spoc_tess_phot_0000000048189305-s0040_tess_v1_lc.fits",
+          "sha256": "63f5c37768e2c5614ef86198a0a04c31a42be523e550c00f3520e2c1a76d519f",
+          "frequency": 26.106597347525778,
+          "power": 0.0007314208706300853,
+          "full_amplitude_mag": 0.00016956062847430403,
+          "epoch_btjd": 2390.672231677801
+        },
+        {
+          "tic": 123093595,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0001/2309/3595/hlsp_tess-spoc_tess_phot_0000000123093595-s0040_tess_v1_lc.fits",
+          "sha256": "ca1a6cb0e52538687030dbf3fc0472b89fefc2425968fd63694b167f73176446",
+          "frequency": 26.106597347525778,
+          "power": 0.0014149381152950304,
+          "full_amplitude_mag": 0.0001584500990302957,
+          "epoch_btjd": 2390.668819723888
+        },
+        {
+          "tic": 48189458,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0000/4818/9458/hlsp_tess-spoc_tess_phot_0000000048189458-s0040_tess_v1_lc.fits",
+          "sha256": "9d0220efc2ab9ac2beaf60b7cf0e2f1da708079b2efed7081f9a42193a11ad98",
+          "frequency": 26.106597347525778,
+          "power": 1.5302824885800243e-05,
+          "full_amplitude_mag": 1.660148741242472e-05,
+          "epoch_btjd": 2390.6783230332703
+        },
+        {
+          "tic": 48422110,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0000/4842/2110/hlsp_tess-spoc_tess_phot_0000000048422110-s0040_tess_v1_lc.fits",
+          "sha256": "7034b36f23fd85d5a4fc4cb11f9efc99f010900bcd1dd12b1801f3bcca4d2919",
+          "frequency": 26.106597347525778,
+          "power": 0.001136463469658099,
+          "full_amplitude_mag": 0.0001230866287605513,
+          "epoch_btjd": 2390.685477548375
+        },
+        {
+          "tic": 48084302,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0000/4808/4302/hlsp_tess-spoc_tess_phot_0000000048084302-s0040_tess_v1_lc.fits",
+          "sha256": "64be20b591c1cacf0baccc7949480393f94973def99884db2c2532dc7d6947ee",
+          "frequency": 26.106597347525778,
+          "power": 8.808945155984188e-05,
+          "full_amplitude_mag": 7.683575405205049e-05,
+          "epoch_btjd": 2390.6765028420077
+        },
+        {
+          "tic": 405718395,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0004/0571/8395/hlsp_tess-spoc_tess_phot_0000000405718395-s0040_tess_v1_lc.fits",
+          "sha256": "d6e751a5eaa5a00eb1cdffeb99839ffdde6a0a162c9912d69d84dd2d0ec4f650",
+          "frequency": 26.106597347525778,
+          "power": 0.00015112206208439539,
+          "full_amplitude_mag": 6.503445045843373e-05,
+          "epoch_btjd": 2390.6738831233856
+        },
+        {
+          "tic": 351682574,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0003/5168/2574/hlsp_tess-spoc_tess_phot_0000000351682574-s0040_tess_v1_lc.fits",
+          "sha256": "fa1579c81accd6bada816e44cfd0c014a93a02a4ffd2da1b2a336ea00c67ea1c",
+          "frequency": 26.106597347525778,
+          "power": 2.9846492664252258e-05,
+          "full_amplitude_mag": 4.849545790362344e-05,
+          "epoch_btjd": 2390.6862442456263
+        },
+        {
+          "tic": 123204931,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0001/2320/4931/hlsp_tess-spoc_tess_phot_0000000123204931-s0040_tess_v1_lc.fits",
+          "sha256": "4f5c11000fe51de70e8e49367b28fba8b718834c637e24adc1cd17960e23e05f",
+          "frequency": 26.106597347525778,
+          "power": 0.000512321243807905,
+          "full_amplitude_mag": 8.077410570624368e-05,
+          "epoch_btjd": 2390.6946081179553
+        },
+        {
+          "tic": 48028919,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0000/4802/8919/hlsp_tess-spoc_tess_phot_0000000048028919-s0040_tess_v1_lc.fits",
+          "sha256": "2917f45cb9f87ec5ef00919fa413504bcce650337ea0cda988eada24f00f6475",
+          "frequency": 26.106597347525778,
+          "power": 3.659964533987991e-06,
+          "full_amplitude_mag": 7.276356783821919e-06,
+          "epoch_btjd": 2390.678859937651
+        },
+        {
+          "tic": 47936372,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0000/4793/6372/hlsp_tess-spoc_tess_phot_0000000047936372-s0040_tess_v1_lc.fits",
+          "sha256": "d4c54a82b549529517eae72bfc14f624b937f01997988fd21787e0a90a31e129",
+          "frequency": 26.106597347525778,
+          "power": 2.123467618181558e-05,
+          "full_amplitude_mag": 1.963335325265284e-05,
+          "epoch_btjd": 2390.685229158952
+        },
+        {
+          "tic": 164835231,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0001/6483/5231/hlsp_tess-spoc_tess_phot_0000000164835231-s0040_tess_v1_lc.fits",
+          "sha256": "b4362fec20543922dd45554d728b753498b706456112605c90eaf1b123bf0de7",
+          "frequency": 26.106597347525778,
+          "power": 0.0002404048212958291,
+          "full_amplitude_mag": 6.628426101238067e-05,
+          "epoch_btjd": 2390.6778906665754
+        },
+        {
+          "tic": 351684361,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0003/5168/4361/hlsp_tess-spoc_tess_phot_0000000351684361-s0040_tess_v1_lc.fits",
+          "sha256": "bf8e7588f493a0f7921559998e54aa78cd46e4aedc96941a0bb2db59ecbf643c",
+          "frequency": 26.106597347525778,
+          "power": 4.5878591608124506e-05,
+          "full_amplitude_mag": 3.097802621738731e-05,
+          "epoch_btjd": 2390.680286491322
+        },
+        {
+          "tic": 48353886,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0000/4835/3886/hlsp_tess-spoc_tess_phot_0000000048353886-s0040_tess_v1_lc.fits",
+          "sha256": "40ccce8bf40ac024403c55f8096997e164061fcde75d713734549280d3b190ac",
+          "frequency": 26.106597347525778,
+          "power": 0.00015968923330123312,
+          "full_amplitude_mag": 4.91621662052659e-05,
+          "epoch_btjd": 2390.680797960878
+        },
+        {
+          "tic": 123098967,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0001/2309/8967/hlsp_tess-spoc_tess_phot_0000000123098967-s0040_tess_v1_lc.fits",
+          "sha256": "6388f97e8f9abb44170a666880e59d3fc52c3407f4784ef89c9516250f300f7d",
+          "frequency": 26.106597347525778,
+          "power": 3.7226589987385e-05,
+          "full_amplitude_mag": 2.520458353358717e-05,
+          "epoch_btjd": 2390.6898830490486
+        },
+        {
+          "tic": 164523901,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0001/6452/3901/hlsp_tess-spoc_tess_phot_0000000164523901-s0040_tess_v1_lc.fits",
+          "sha256": "99b18927e658e89a129f3bc26cf74f4df78c1e72938facdd8c574f1956a601fe",
+          "frequency": 26.106597347525778,
+          "power": 0.00021574609019895378,
+          "full_amplitude_mag": 7.856266063385597e-05,
+          "epoch_btjd": 2390.677241429935
+        },
+        {
+          "tic": 48448169,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0000/4844/8169/hlsp_tess-spoc_tess_phot_0000000048448169-s0040_tess_v1_lc.fits",
+          "sha256": "142e4f42c8ed6e6900da33be91be1fdd45fa7a3c9ae7eed1b9a8443f0df0d25f",
+          "frequency": 26.106597347525778,
+          "power": 0.0001244965559803554,
+          "full_amplitude_mag": 4.686694364932623e-05,
+          "epoch_btjd": 2390.6834135454524
+        },
+        {
+          "tic": 405718060,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0004/0571/8060/hlsp_tess-spoc_tess_phot_0000000405718060-s0040_tess_v1_lc.fits",
+          "sha256": "e1d09ded022dae14ee4b961221e0d3f3e5ad7d0b1fcde525908a41c1995b05cd",
+          "frequency": 26.106597347525778,
+          "power": 0.0001152095437218196,
+          "full_amplitude_mag": 5.353699730900996e-05,
+          "epoch_btjd": 2390.6807208106507
+        },
+        {
+          "tic": 123412909,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0001/2341/2909/hlsp_tess-spoc_tess_phot_0000000123412909-s0040_tess_v1_lc.fits",
+          "sha256": "36a1b4b5753927120a35cfd073c9487c3d16070199a0047d1d0f72f8df73002f",
+          "frequency": 26.106597347525778,
+          "power": 2.5332372501602603e-06,
+          "full_amplitude_mag": 1.9830359009707825e-05,
+          "epoch_btjd": 2390.674462659074
+        },
+        {
+          "tic": 164375558,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0001/6437/5558/hlsp_tess-spoc_tess_phot_0000000164375558-s0040_tess_v1_lc.fits",
+          "sha256": "8070ff3d6bfa8399c86e1c794af7bf3acc2d036b1b8e7f2c827650cfc24ace76",
+          "frequency": 26.106597347525778,
+          "power": 2.1480955665418502e-05,
+          "full_amplitude_mag": 4.820456402049405e-05,
+          "epoch_btjd": 2390.684964182458
+        },
+        {
+          "tic": 48189126,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0000/4818/9126/hlsp_tess-spoc_tess_phot_0000000048189126-s0040_tess_v1_lc.fits",
+          "sha256": "68a420425cb8cb47d01141461f2971458cc1474d99c71f7d073774c3a292b241",
+          "frequency": 26.106597347525778,
+          "power": 6.02810863893639e-07,
+          "full_amplitude_mag": 5.528539748295131e-05,
+          "epoch_btjd": 2390.6874921601257
+        },
+        {
+          "tic": 123308684,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0001/2330/8684/hlsp_tess-spoc_tess_phot_0000000123308684-s0040_tess_v1_lc.fits",
+          "sha256": "1da45d132edbfc3ad5914c9670aad9b46d9dd196ec4b9e6052b249b3246e862a",
+          "frequency": 26.106597347525778,
+          "power": 0.0003076982123230833,
+          "full_amplitude_mag": 9.548448683139954e-05,
+          "epoch_btjd": 2390.699148372669
+        },
+        {
+          "tic": 279919001,
+          "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0002/7991/9001/hlsp_tess-spoc_tess_phot_0000000279919001-s0040_tess_v1_lc.fits",
+          "sha256": "8d5dbf767576f72a074dbfd911b2fbde38dacc8bb59dd9882c2b8e726872c32a",
+          "frequency": 26.106597347525778,
+          "power": 0.0004568443044531797,
+          "full_amplitude_mag": 0.00011005023686967293,
+          "epoch_btjd": 2390.676741634114
+        }
+      ],
+      "pass": true
+    }
+  },
+  "classification": "DSCT uncertain",
+  "reference_hjd_utc": 2459769.9226678447,
+  "remarks": "TESS Sectors 40, 54, 81 show a 0.038305 d cycle. Full TESS amplitude 0.0022 mag. The image cutouts localize the signal to the target. Delta Scuti type is tentative.",
+  "period_spread_days": 1.467346666637892e-06
+}

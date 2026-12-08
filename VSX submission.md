@@ -15,7 +15,7 @@
 
 **Sure · Evidence to attach.** [Brightness aligned by cycle](results/smooth_signal_folded.png) · [Brightness versus time](results/smooth_signal_times.png) · [Field chart](results/smooth_signal_finder.png) · [Verified pixel cutouts showing the source](results/recheck/tesscut_signal_pixels.png)
 
-**Sure · Suggested remarks.** The dominant period was recovered in TESS Sectors 17, 57 and 84. The full amplitude was 0.0023 to 0.0024 mag in Sectors 57 and 84. The longer exposures in Sector 17 average over more of the cycle and account for part of its smaller measured amplitude. Independently extracted image cutouts in Sectors 57 and 84 place the variation at BD+45 19. Catalogue V is from the TESS Input Catalog. The dominant period, type and position checks are documented in the linked dossier.
+**Sure · Suggested remarks.** TESS Sectors 17, 57 and 84 show a 0.051937 d cycle. Full TESS amplitude 0.0024 mag in Sectors 57 and 84. Longer exposures explain part of the smaller Sector 17 amplitude. Image cutouts locate the signal at BD+45 19.
 
 **Guessing · Classification note.** The short period and estimated temperature are consistent with Delta Scuti pulsation. The physical classification is provisional.
 

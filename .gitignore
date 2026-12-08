@@ -14,3 +14,8 @@ results/recheck/*_run.log
 results/catalogues/*/vsx_www.aavso.org.json
 results/kostov_vizier.cds.unistra.fr.tsv
 results/kostov_vizier.u-strasbg.fr.tsv
+
+# Wide search uses public MAST originals listed and hashed in its result ledger.
+observations/phase2_cache/
+
+_phase2_boxes.so

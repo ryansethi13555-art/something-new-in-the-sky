@@ -1,0 +1,26 @@
+[
+  {
+    "TICID": 336010830,
+    "status": "dossier ready",
+    "mode": "smooth",
+    "n_sectors": 2,
+    "weakest_pixel_margin": 0.8488537114033854,
+    "largest_offset_pixels": 0.11980439251296873,
+    "period": 0.03336357012208346,
+    "amplitude": 0.0018415976506310468,
+    "remarks": "TESS Sectors 40, 81 show a 0.033364 d cycle. Full TESS amplitude 0.0018 mag. The image cutouts localize the signal to the target. Delta Scuti type is tentative.",
+    "dossier": "candidates/336010830/Dossier.md"
+  },
+  {
+    "TICID": 123312445,
+    "status": "dossier ready",
+    "mode": "smooth",
+    "n_sectors": 3,
+    "weakest_pixel_margin": 0.1112920046084743,
+    "largest_offset_pixels": 0.12568457811227665,
+    "period": 0.03830522757530343,
+    "amplitude": 0.0021627575412348585,
+    "remarks": "TESS Sectors 40, 54, 81 show a 0.038305 d cycle. Full TESS amplitude 0.0022 mag. The image cutouts localize the signal to the target. Delta Scuti type is tentative.",
+    "dossier": "candidates/123312445/Dossier.md"
+  }
+]

@@ -82,11 +82,11 @@ def best_box(time, flux):
     return best
 
 
-def search(time, flux, quality):
+def search(time, flux, quality, fit_box=best_box):
     time, flux = clean(time, flux, quality)
     origin = time[0]
     time = time - origin
-    score, period, phase, width = best_box(time, flux)
+    score, period, phase, width = fit_box(time, flux)
     result = {"good_observations": len(time), "span_days": float(time[-1]),
               "box_score": score, "period_days": period, "events": []}
     if period is None:
