@@ -1,0 +1,190 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-08T05:07:47 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-08T05:07:48	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B289.998284551%2B25.046222618&-c.rs=120&-out.max=120&-out.add=_r&-source=J%2FMNRAS%2F490%2F4040%2CJ%2FMNRAS%2F516%2F2080%2CJ%2FMNRAS%2F552%2FG1780%2CJ%2FA%2BA%2F686%2FA174	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	CatalogsExamined=4	
+#  4 catalogues with potential matches were examined.
+#
+#INFO	-c=289.998285+25.046223,rs=120.	
+#Constraint -source=J/MNRAS/490/4040,J/MNRAS/516/2080,J/MNRAS/552/G1780,J/A+A/686/A174
+
+#RESOURCE=yCat_74904040
+#Name: J/MNRAS/490/4040
+#Title: {delta} Scuti and {gamma} Doradus stars in TESS (Antoci+, 2019)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/490/4040	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/490/4040	    IVOID of underlying data collection
+#INFO	creator=Antoci V.	    First author or institution
+#INFO	cites=bibcode:2019MNRAS.490.4040A	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/490/4040	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.74904040	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-08-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	J_MNRAS_490_4040_tablea1:
+#Name: J/MNRAS/490/4040/tablea1
+#Title: Stellar parameters for the TESS {delta} Sct and {gamma} Dor pulsators observed at 2-min cadence during the first two pointings in the ecliptic Southern hemisphere
+#Column	_r	(F6.2)	Distance from center (289.99828+25.04622)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	TIC	(I9)	[9632550/469933721] TESS Input Catalog (TIC) number	[ucd=meta.id;meta.main]
+#Column	TESSmag	(F5.2)	TESS magnitude	[ucd=phot.mag;em.opt]
+#Column	Name	(a23)	Star name	[ucd=meta.id]
+#Column	Teffsp	(I4)	? Spectroscopic effective temperature	[ucd=phys.temperature.effective]
+#Column	r_Teffsp	(I2)	? Reference for Teffsp in refs.dat file	[ucd=meta.ref;pos.frame]
+#Column	e_Teffsp	(I3)	? Error on Teffsp	[ucd=stat.error]
+#Column	Teffph	(I5)	? Photometric effective temperature	[ucd=phys.temperature.effective]
+#Column	r_Teffph	(I2)	? Reference for Teffph in refs.dat file	[ucd=meta.ref;pos.frame]
+#Column	e_Teffph	(I3)	? Error on Teffph	[ucd=stat.error]
+#Column	loggsp	(F5.2)	? Spectroscopic surface gravity	[ucd=phys.gravity]
+#Column	r_loggsp	(I2)	? Reference for loggsp in refs.dat file	[ucd=meta.ref;pos.frame]
+#Column	e_loggsp	(F5.2)	? Error on loggsp	[ucd=stat.error]
+#Column	loggph	(F6.3)	? Photometric surface gravity	[ucd=phys.gravity]
+#Column	r_loggph	(I2)	? Reference for loggph in refs.dat file	[ucd=meta.ref;pos.frame]
+#Column	e_loggph	(F5.2)	? Error on loggph	[ucd=stat.error]
+#Column	vsini	(F5.1)	? Projected rotational velocity	[ucd=phys.veloc.rotat]
+#Column	r_vsini	(I2)	? Reference for vsini in refs.dat file	[ucd=meta.ref]
+#Column	e_vsini	(I2)	? Error on vsini	[ucd=stat.error;phys.veloc.rotat]
+#Column	binary	(A6)	Binarity status	[ucd=src.class]
+#Column	r_binary	(I2)	? Reference for binary in refs.dat file	[ucd=meta.ref;pos.frame]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+
+#RESOURCE=yCat_75162080
+#Name: J/MNRAS/516/2080
+#Title: Variability of {delta} Scuti stars with TESS LC (Barac+, 2022)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/516/2080	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/516/2080	    IVOID of underlying data collection
+#INFO	creator=Barac N.	    First author or institution
+#INFO	cites=bibcode:2022MNRAS.516.2080B	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/516/2080	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bg-g4-210	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-08-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_516_2080_table1:
+#Name: J/MNRAS/516/2080/table1
+#Title: Compilation of 62 stars identified as non-{delta} Sct stars
+#Column	_r	(F6.2)	Distance from center (289.99828+25.04622)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	HD	(I6)	? HD designation number as HD NNNNNN (HD)	[ucd=meta.id.assoc]
+#Column	Name	(A9)	Star name (Name)	[ucd=meta.id]
+#Column	TIC	(I9)	TIC number identifier (TIC)	[ucd=meta.id;meta.main]
+#Column	r_Name	(I1)	[0/1]? Flag indicates reference (R2000) (1)	[ucd=meta.ref;pos.frame]
+#Column	R2000/C2013	(a11)	Display R2000 or C2013 catalogs data	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+#Table	J_MNRAS_516_2080_table2:
+#Name: J/MNRAS/516/2080/table2
+#Title: Properties of {delta} Sct stars in our sample
+#Column	_r	(F6.2)	Distance from center (289.99828+25.04622)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	HD	(I6)	? HD designation number as HD NNNNNN (HD)	[ucd=meta.id.assoc]
+#Column	Name	(a11)	Star name (Name)	[ucd=meta.id]
+#Column	TIC	(I9)	TIC number identifier (TIC)	[ucd=meta.id;meta.main]
+#Column	r_Name	(I1)	[0/1]? Flag indicates reference (R2000) (1)	[ucd=meta.ref;pos.frame]
+#Column	fcat	(F5.2)	? Published dominant frequency from previous references (fcat)	[ucd=em.freq;src.var]
+#Column	f1	(F5.2)	Frequency of the dominant frequency measured with our TESS light curves (f1)	[ucd=em.freq;src.var]
+#Column	a1	(F5.2)	Amplitude of the dominant frequency measured with our TESS light curves (a1)	[ucd=src.var.amplitude]
+#Column	Dist	(F7.2)	? Star distance based on values from GaiaDR3 (Gaia Collaboration Cat. I/355) and computed as explianed in section 4 P-L relation (dist)	[ucd=pos.distance]
+#Column	e_Dist	(F6.2)	? Mean uncertainty of Dist (e_dist)	[ucd=stat.error]
+#Column	AV	(F5.2)	Interstellar dust extinction calculated by fitting the star SED (AV) (2)	[ucd=phys.absorption;meta.modelled]
+#Column	e_AV	(F5.2)	Mean uncertainty of AV (e_AV)	[ucd=stat.error]
+#Column	VMag	(F5.2)	Absolute V-band magnitude related to period, distance, parallax and AV values as equations 1, 3 and 4 of the section 4 P-L relation show (MV)	[ucd=phys.magAbs;em.opt.V;meta.modelled]
+#Column	e_VMag	(F5.2)	Mean uncertainty of VMag (e_MV)	[ucd=stat.error]
+#Column	R2000/C2013	(a11)	Display R2000 or C2013 catalogs data	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+
+#RESOURCE=yCat_75530780
+#Name: J/MNRAS/552/G1780
+#Title: Characterizing bright delta Scuti pulsators (Mani+, 2026)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/552/g1780	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/552/g1780	    IVOID of underlying data collection
+#INFO	creator=Mani P.	    First author or institution
+#INFO	cites=bibcode:2026MNRAS.552g1780M	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2026	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/552/G1780	    Dataset landing page
+#INFO	publication_date=2026-10-05	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	J_MNRAS_552_G1780_dscuti:
+#Name: J/MNRAS/552/G1780/dscuti
+#Title: Delta Scuti pulsation and stellar parameters
+#Column	_r	(F7.3)	Distance from center (289.9982846+25.0462226)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	numax	(F11.8)	Maximum pulsation frequency	[ucd=em.freq;stat.max]
+#Column	intPSD	(F14.8)	? Integrated PSD in the pulsation band (1)	[ucd=stat.fit.param]
+#Column	GaiaDR3	(I19)	Gaia DR3 source identifier	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F11.7)	Right ascension (ICRS) at Ep=2016.0	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F11.7)	Declination (ICRS) at Ep=2016.0	[ucd=pos.eq.dec;meta.main]
+#Column	Plx	(F10.6)	Gaia parallax	[ucd=pos.parallax]
+#Column	e_Plx	(F10.7)	Uncertainty in parallax	[ucd=stat.error;pos.parallax]
+#Column	Gmag	(F8.5)	Gaia G-band magnitude	[ucd=phot.mag;em.opt]
+#Column	BP-RP	(F8.5)	Gaia BP-RP colour	[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	vbroad	(F9.3)	? Projected rotational velocity	[ucd=phys.veloc.rotat]
+#Column	TIC	(I10)	TESS Input Catalog identifier	[ucd=meta.id]
+#Column	pipecad	(a13)	TESS pipeline/cadence identifier (3)	[ucd=stat.fit.param]
+#Column	HD	(A7)	Henry Draper identifier	[ucd=meta.id]
+#Column	Amax	(F14.5)	Maximum pulsation amplitude	[ucd=src.var.amplitude]
+#Column	Fmax	(F10.5)	Frequency of maximum amplitude	[ucd=em.freq;src.var]
+#Column	HADS	(I1)	[0/1]? HADS flag (1=yes, 0=no) (4)	[ucd=meta.code]
+#Column	RUWE	(F8.5)	? Gaia renormalized unit weight error	[ucd=stat.error]
+#Column	rhoIso	(F10.7)	? Isochrone density (solar units) (2)	[ucd=src.density]
+#Column	MassIso	(F9.6)	? Isochrone mass (solar units) (2)	[ucd=phys.mass]
+#Column	RadIso	(F10.6)	? Isochrone radius (solar units) (2)	[ucd=phys.size.radius]
+#Column	TeffIso	(F8.2)	? Isochrone effective temperature	[ucd=phys.temperature.effective]
+#Column	fbarac	(F9.5)	Frequency parameter from Baraffe models	[ucd=em.freq;src.var]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+
+#RESOURCE=yCat_36860174
+#Name: J/A+A/686/A174
+#Title: delta Scuti stars in TESS cycle-4 (Lv+, 2024)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/686/a174	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/686/a174	    IVOID of underlying data collection
+#INFO	creator=Lv C.	    First author or institution
+#INFO	cites=bibcode:2024A&A...686A.174L	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2024	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/686/A174	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36860174	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-11-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_686_A174_tablea1:
+#Name: J/A+A/686/A174/tablea1
+#Title: Stellar parameters for the 765 delta Scuti stars
+#Column	_r	(F7.3)	Distance from center (289.998285+25.046222618)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	TA2	(A1)	indicates LAMOST parameters in table A2	[ucd=meta.ref.url]
+#Column	TIC	(I10)	TESS Input Catalog (TIC) number	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F13.9)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Vmag	(F5.2)	V band magnitude	[ucd=phot.mag;em.opt.V]
+#Column	Teff	(I4)	Effective temperature	[ucd=phys.temperature.effective]
+#Column	e_Teff	(I3)	? Error in Effective temperature	[ucd=stat.error;phys.temperature.effective]
+#Column	Mass	(F5.2)	? Stellar mass	[ucd=phys.mass]
+#Column	e_Mass	(F5.2)	? Error in stellar mass	[ucd=stat.error;phys.mass]
+#Column	R	(F5.2)	? Stellar radius	[ucd=phys.size.radius]
+#Column	e_R	(F5.2)	? Error in Stellar radius	[ucd=stat.error]
+#Column	logg	(F5.2)	? Gravitational acceleration	[ucd=phys.gravity]
+#Column	e_logg	(F5.2)	? Error in logg	[ucd=stat.error]
+#Column	Lum	(F5.2)	? Luminosity	[ucd=phys.luminosity]
+#Column	e_Lum	(F5.2)	? Error in luminosity	[ucd=stat.error]
+#Column	plx	(F5.2)	Parallax	[ucd=pos.parallax.trig]
+#Column	e_plx	(F5.2)	Error in parallax	[ucd=stat.error;pos.parallax]
+#Column	VMAG	(F5.2)	Absolute V magnitude	[ucd=phys.magAbs]
+#Column	Freq	(F7.4)	Frequency at maximum power	[ucd=em.freq;src.var]
+#Column	e_Freq	(F7.4)	Error in Frequency at maximum power	[ucd=stat.error]
+#Column	Amp	(F6.2)	Amplitude	[ucd=phot.mag]
+#Column	e_Amp	(F5.2)	Error in Amplitude	[ucd=stat.error]
+#Column	Q	(F6.3)	? Pulsation constant	[ucd=stat.fit.param]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]

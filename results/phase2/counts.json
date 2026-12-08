@@ -1,0 +1,83 @@
+{
+  "overall": {
+    "below screen": 2232,
+    "did not meet evidence rules": 22,
+    "already reported": 124,
+    "dossier ready": 3,
+    "previously suspected by Gaia": 19
+  },
+  "by_sector": {
+    "40": {
+      "below screen": 756,
+      "did not meet evidence rules": 6,
+      "already reported": 34,
+      "dossier ready": 2,
+      "previously suspected by Gaia": 2
+    },
+    "54": {
+      "below screen": 690,
+      "already reported": 78,
+      "previously suspected by Gaia": 16,
+      "did not meet evidence rules": 15,
+      "dossier ready": 1
+    },
+    "69": {
+      "below screen": 786,
+      "already reported": 12,
+      "previously suspected by Gaia": 1,
+      "did not meet evidence rules": 1
+    }
+  },
+  "review_signals_by_mode": {
+    "smooth": 87,
+    "eclipse": 60,
+    "eclipse and smooth": 21
+  },
+  "followup_mode_outcomes": {
+    "off-target or ambiguous pixel source": 13,
+    "passes replication and pixel checks": 8,
+    "pixel source check failed": 14,
+    "not replicated in the checked sectors": 11
+  },
+  "new_queue": [
+    {
+      "TICID": 123312445,
+      "name": "TIC 123312445",
+      "status": "dossier ready",
+      "mode": "smooth",
+      "n_sectors": 3,
+      "weakest_pixel_margin": 0.1112920046084743,
+      "largest_offset_pixels": 0.12568457811227665,
+      "period": 0.03830522757530343,
+      "amplitude": 0.0021627575412348585,
+      "remarks": "TESS Sectors 40, 54, 81 show a 0.038305 d cycle. Full TESS amplitude 0.0022 mag. The image cutouts localize the signal to the target. Delta Scuti type is tentative.",
+      "dossier": "candidates/123312445/Dossier.md"
+    },
+    {
+      "TICID": 89451681,
+      "name": "HD 338233",
+      "status": "dossier ready",
+      "mode": "smooth",
+      "n_sectors": 3,
+      "weakest_pixel_margin": 0.04410231938347618,
+      "largest_offset_pixels": 0.09605775428224232,
+      "period": 0.061563140136610905,
+      "amplitude": 0.002412508096484628,
+      "remarks": "TESS Sectors 40, 41, 54 show a 0.061563 d cycle. Full TESS amplitude 0.0024 mag. The image cutouts localize the signal to the target. Delta Scuti type is tentative.",
+      "dossier": "candidates/89451681/Dossier.md"
+    },
+    {
+      "TICID": 336010830,
+      "name": "TIC 336010830",
+      "status": "dossier ready",
+      "mode": "smooth",
+      "n_sectors": 2,
+      "weakest_pixel_margin": 0.8488537114033854,
+      "largest_offset_pixels": 0.11980439251296873,
+      "period": 0.03336357012208346,
+      "amplitude": 0.0018415976506310468,
+      "remarks": "TESS Sectors 40, 81 show a 0.033364 d cycle. Full TESS amplitude 0.0018 mag. The image cutouts localize the signal to the target. Delta Scuti type is tentative.",
+      "dossier": "candidates/336010830/Dossier.md"
+    }
+  ]
+}

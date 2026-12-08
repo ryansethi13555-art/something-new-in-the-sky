@@ -1,0 +1,446 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-08T05:01:19 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-08T05:01:19	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=%2B292.422040380%2B15.565987114&-c.rs=120&-out.max=160&-out.add=_r&-source=B%2Fvsx%2Fvsx%2CII%2F366%2Fcatv2021%2CJ%2FApJS%2F249%2F18%2Ftable2%2CJ%2FApJS%2F249%2F18%2Ftable3%2CJ%2FApJS%2F276%2F57%2Ftable5%2CJ%2FApJS%2F268%2F4%2Ftable1%2CJ%2FApJS%2F268%2F4%2Ftable2%2CJ%2FApJS%2F268%2F4%2Ftable3%2CJ%2FAJ%2F156%2F241%2Ftable4%2CJ%2FApJS%2F279%2F50	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	CatalogsExamined=10	
+#  10 catalogues with potential matches were examined.
+#
+#INFO	-c=292.422040+15.565987,rs=120.	
+#Constraint -source=B/vsx/vsx,II/366/catv2021,J/ApJS/249/18/table2,J/ApJS/249/18/table3,J/ApJS/276/57/table5,J/ApJS/268/4/table1,J/ApJS/268/4/table2,J/ApJS/268/4/table3,J/AJ/156/241/table4,J/ApJS/279/50
+
+#RESOURCE=yCat_102027
+#Name: B/vsx
+#Title: AAVSO International Variable Star Index VSX (Watson+, 2006-)
+#INFO	ivoid=ivo://cds.vizier/b/vsx	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/b/vsx	    IVOID of underlying data collection
+#INFO	creator=Watson C.	    First author or institution
+#INFO	cites=bibcode:2006SASS...25...47W	    Article or Data origin sources
+#INFO	journal=SASS	    Journal name
+#INFO	original_date=2006	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/B/vsx	    Dataset landing page
+#INFO	publication_date=2026-10-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	B_vsx_vsx:
+#Name: B/vsx/vsx
+#Title: Variable Star indeX, Version 2026-10-18 (\originalcolumnnames)
+#Column	_r	(F6.2)	Distance from center (292.42204 15.56599)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	OID	(I8)	Internal identifier, can be used to link out to the VSX database (1)	[ucd=meta.id]
+#Column	Name	(A30)	Variable star identifier	[ucd=meta.id;meta.main]
+#Column	V	(I1)	Variability flag (2) (VarFlag)	[ucd=src.var]
+#Column	RAJ2000	(F9.5)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Type	(A30)	? Variability type, ariability type, as in GCVS catalog Variability type (see details of VSX type list)	[ucd=src.class]
+#Column	l_max	(A1)	? Limit flag on max (LimitFlagOnMax)	[ucd=meta.code.error;src.var.amplitude]
+#Column	max	(F7.3)	[-6.0/25.2]? Magnitude at maximum, or amplitude (MagMax)	[ucd=src.var.amplitude]
+#Column	u_max	(A1)	? Uncertainty flag on max (MaxUncertaintyFlag)	[ucd=meta.code.error;src.var.amplitude]
+#Column	n_max	(A10)	? Passband on max magnitude (4) (MaxPassband)	[ucd=meta.note;src.var.amplitude]
+#Column	f_min	(A1)	? Flag to indicate an amplitude (MinIsAmplitude)	[ucd=meta.code;src.var.amplitude]
+#Column	l_min	(A1)	? Limit flag on min (LimitFlagOnMin)	[ucd=meta.code.error;src.var.amplitude]
+#Column	min	(F7.3)	[-0.02/28.0]? Magnitude at minimum, or amplitude (MagMin)	[ucd=src.var.amplitude]
+#Column	u_min	(A1)	? Uncertainty flag on min (MinUncertaintyFlag)	[ucd=meta.code.error;src.var.amplitude]
+#Column	n_min	(A8)	? Passband on min magnitude (MinPassband)	[ucd=meta.note;src.var.amplitude]
+#Column	l_Period	(A1)	? Limit flag on period (3) (LimitFlagOnPeriod)	[ucd=time.period]
+#Column	Period	(F19.12)	[0.0/27400.0]? Period of the variable in days	[ucd=time.period]
+#Column	u_Period	(A1)	? Uncertainty flag on Period (3) (PeriodUncertaintyFlag)	[ucd=meta.code.error]
+#Column	Sp	(A29)	? Spectral type (SpectralType)	[ucd=src.spType]
+_r	OID	Name	V	RAJ2000	DEJ2000	Type	l_max	max	u_max	n_max	f_min	l_min	min	u_min	n_min	l_Period	Period	u_Period	Sp
+arcsec	 	 	 	deg	deg	 	 	mag	 	 	 	 	mag	 	 	 	d	 	
+------	--------	------------------------------	-	---------	---------	------------------------------	-	-------	-	----------	-	-	-------	-	--------	-	-------------------	-	-----------------------------
+ 59.12	 7454302	Gaia DR3 4321341835488957568  	0	292.40695	 15.57363	YSO                           	 	 15.590	 	G         	 	 	 15.650	 	G       	 	                   	 	
+114.87	 9168133	Gaia DR3 4321340422432407296  	0	292.43405	 15.53625	L                             	 	 19.050	 	G         	 	 	 19.210	 	G       	 	                   	 	
+ 99.70	 7455065	Gaia DR3 4321341217013657856  	0	292.44302	 15.58492	L                             	 	 17.990	 	G         	 	 	 18.290	 	G       	 	                   	 	
+
+
+#RESOURCE=yCat_2366
+#Name: II/366
+#Title: ASAS-SN catalog of variable stars (Jayasinghe+, 2018-2020)
+#INFO	ivoid=ivo://cds.vizier/ii/366	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/366	    IVOID of underlying data collection
+#INFO	creator=Jayasinghe T.	    First author or institution
+#INFO	cites=bibcode:2018MNRAS.477.3145J	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/366	    Dataset landing page
+#INFO	publication_date=2024-09-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_366_catv2021:
+#Name: II/366/catv2021
+#Title: ASAS-SN catalog of variable stars (from the ASAS-SN Variable Stars Database (AVSD); http://asas-sn.osu.edu/variables on 10-Sep-2024) (08-Oct-2021 version)
+#Column	_r	(F6.2)	Distance from center (292.42204+15.56599)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	ASASSN-V	(A19)	ASAS-SN identifier (JHHMMSS.ss+DDMMSS.s) (asassn_name)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Vmag	(F5.2)	[1.64/18.89] Mean Johnson V-band magnitude (mean_vmag)	[ucd=phot.mag;em.opt.V]
+#Column	Amp	(F5.2)	[0/11.31] Amplitude (amplitude)	[ucd=phot.mag]
+#Column	Per	(E11.4)	[0.03/1923]? Period (period)	[ucd=time.period]
+#Column	Type	(a8)	Variability type (variable_type) (1)	[ucd=meta.note]
+#Column	Prob	(F6.3)	[0.19/1]? Classification probability (class_probability)	[ucd=meta.code.class;stat.probability]
+#Column	HJD	(F13.5)	Heliocentric Julian Date (epoch_hjd)	[ucd=time.epoch]
+#Column	Plx	(F8.4)	[-84.9/317]? Gaia DR2 parallax (parallax)	[ucd=pos.parallax]
+#Column	e_Plx	(F7.4)	[0.007/4.4]? Parallax uncertainty (parallax_error)	[ucd=stat.error;pos.parallax]
+#Column	pmRA	(F9.3)	[-3259/4003]? Gaia proper motion in right ascension direction (pmRA*cosDE) (pmra)	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F6.3)	[0.005/5]? Error on pmRA (pmra_error)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	[-5818/1793]? Gaia proper motion in declination direction (pmdec)	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)	[0.007/4.5]? Error on pmDE (pmdec_error)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	Vt	(F12.5)	[0.003/418426]? Microturbulent velocity (vt)	[ucd=phys.veloc]
+#Column	Dist	(F11.5)	[1.3/62100]? Distance (dist)	[ucd=pos.distance;pos.heliocentric]
+#Column	WISEA	(A19)	AllWISE identifier (JHHMMSS.ss+DDMMSS.s) (allwise_id)	[ucd=meta.id.cross]
+#Column	J-K	(F6.3)	[-9.6/9.7]? J-K color index (j_k)	[ucd=phot.color;em.IR.J;em.IR.K]
+#Column	W1-W2	(F6.3)	[-6.9/8]? W1-W2 color index (w1_w2)	[ucd=phot.color;em.IR;em.IR]
+#Column	APASS	(I8)	[542/61176398]? APASS identifier (apass_dr9_id)	[ucd=meta.id.cross]
+#Column	B-V	(F6.3)	[-3.4/9.81]? B-V color index (b_v)	[ucd=phot.color;em.opt.B;em.opt.V]
+#Column	E(B-V)	(F7.3)	[0.003/143.6] Reddening E(B-V) (e_b_v)	[ucd=phot.color.excess]
+#Column	Ref	(A3)	Reference (reference) (2)	[ucd=meta.ref;pos.frame]
+#Column	GaiaDR3	(I19)	? Gaia EDR3 source ID (edr3_source_id)	[ucd=meta.id.cross]
+#Column	GALEX	(A16)	GALEX identifier (JHHMMSS.s+DDMMSS) (galex_id)	[ucd=meta.id.cross]
+#Column	TIC	(I11)	? TIC identifier (tic_id)	[ucd=meta.id.cross]
+#Column	pm	(F8.3)	[0.006/7062]? Gaia EDR3 total proper motion (pm)	[ucd=pos.pm]
+#Column	URL	(A3)	Display the ASASSN online data (https://asas-sn.osu.edu/variables) for this object	[ucd=meta.ref.url]
+#Column	2M	(A2)	Display the 2MASS data (Cutri+ 2003, II/246) within 2"	[ucd=meta.ref.url]
+
+#RESOURCE=yCat_22490018
+#Name: J/ApJS/249/18
+#Title: The ZTF catalog of periodic variable stars (Chen+, 2020)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/249/18	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/249/18	    IVOID of underlying data collection
+#INFO	creator=Chen X.	    First author or institution
+#INFO	cites=bibcode:2020ApJS..249...18C	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/249/18	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22490018	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-06-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_249_18_table2:
+#Name: J/ApJS/249/18/table2
+#Title: ZTF variables catalog
+#Column	_r	(F6.2)	Distance from center (292.42204+15.56599)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	ID	(A22)	ZTF variables catalog identifier	[ucd=meta.id;meta.main]
+#Column	Seq	(I6)	[1/781604] Internal source identifier	[ucd=meta.id]
+#Column	RAJ2000	(F9.5)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Per	(F11.7)	[0.03/973.5] Period	[ucd=time.period]
+#Column	R21	(F6.3)	[0/71] Amplitude ratio (a_2_/a_1_)	[ucd=phot.mag;arith.ratio]
+#Column	phi21	(F6.3)	[3.14/9.5] Phase difference ({phi}_2_-2*{phi}_1_)	[ucd=time;arith.diff]
+#Column	T0	(F13.7)	HJD of minimum; HJD-2400000.5	[ucd=time.epoch]
+#Column	gmag	(F6.3)	[11.7/22]? Mean Palomar/ZTF g band magnitude	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	[11.2/21.4]? Mean Palomar/ZTF r band magnitude	[ucd=phot.mag;em.opt.R]
+#Column	Per-g	(F13.7)	[0.02/18340]? Period determined in g band	[ucd=time.period]
+#Column	Per-r	(F13.7)	[0.02/13242]? Period determined in r band	[ucd=time.period]
+#Column	Ng	(I4)	[0/2084] Number of detections in g band	[ucd=meta.number]
+#Column	Nr	(I4)	[0/3300] Number of detections in r band	[ucd=meta.number]
+#Column	gAmp	(F6.3)	[0.006/8.11]? Amplitude in g band	[ucd=phot.mag;arith.ratio]
+#Column	rAmp	(F6.3)	[0.01/7]? Amplitude in r band	[ucd=phot.mag;arith.ratio]
+#Column	log(FAP-g)	(F8.3)	[-226.2/0] False alarm probability in g band	[ucd=stat.fit.goodness]
+#Column	log(FAP-r)	(F8.3)	[-223.2/0] False alarm probability in r band	[ucd=stat.fit.goodness]
+#Column	Type	(a5)	Variable type (1)	[ucd=src.class]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Table	J_ApJS_249_18_table3:
+#Name: J/ApJS/249/18/table3
+#Title: ZTF suspected variables catalog
+#Column	_r	(F6.2)	Distance from center (292.42204+15.56599)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	ID	(A22)	ZTF variables catalog identifier	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	gmag	(F6.3)	[11.1/22.1]? Mean Palomar/ZTF g band magnitude	[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)	[11.2/21.6]? Mean Palomar/ZTF r band magnitude	[ucd=phot.mag;em.opt.R]
+#Column	Per-g	(F11.7)	[0.02/969]? Period determined in g band	[ucd=time.period]
+#Column	Per-r	(F11.7)	[0.02/956]? Period determined in r band	[ucd=time.period]
+#Column	gAmp	(F6.3)	[0.01/6]? Amplitude in g band	[ucd=phot.mag;arith.ratio]
+#Column	rAmp	(F6.3)	[0.008/5.7]? Amplitude in r band	[ucd=phot.mag;arith.ratio]
+#Column	Ng	(I4)	[0/1220] Number of detections in g band	[ucd=meta.number]
+#Column	Nr	(I4)	[0/1668] Number of detections in r band	[ucd=meta.number]
+#Column	log(FAP-g)	(F8.3)	[-124.4/0] False alarm probability in g band	[ucd=stat.fit.goodness]
+#Column	log(FAP-r)	(F8.3)	[-115.5/0] False alarm probability in r band	[ucd=stat.fit.goodness]
+_r	ID	RAJ2000	DEJ2000	gmag	rmag	Per-g	Per-r	gAmp	rAmp	Ng	Nr	log(FAP-g)	log(FAP-r)
+arcsec	 	deg	deg	mag	mag	d	d	mag	mag	 	 	[-]	[-]
+------	----------------------	---------	---------	------	------	-----------	-----------	------	------	----	----	--------	--------
+ 85.50	ZTFJ192945.30+153254.8	292.43879	+15.54856	19.801	17.279	  0.1254100	191.5661500	 0.154	 0.043	 211	 274	  -1.019	  -3.116
+
+
+#RESOURCE=yCat_22760057
+#Name: J/ApJS/276/57
+#Title: Classification of periodic variable stars from TESS (Gao+, 2025)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/276/57	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/276/57	    IVOID of underlying data collection
+#INFO	creator=Gao X.	    First author or institution
+#INFO	cites=bibcode:2025ApJS..276...57G	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2025	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/276/57	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bb-8m-1s	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-08-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_276_57_table5:
+#Name: J/ApJS/276/57/table5
+#Title: TESS periodic variable star catalog
+#Column	_r	(F6.2)	Distance from center (292.42204+15.56599)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	TIC	(I10)	[358/2056034502] TESS Input Catalog (v8.2) identifier	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	[-90/90] Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	R2	(F7.4)	[0.019/1] Proxy for goodness of fit (a higher R^2^ indicates a better fit)	[ucd=stat.fit.goodness]
+#Column	Per	(F10.6)	[0.012/104] Photometric period, obtained by Lomb-Scargle method	[ucd=time.period;meta.modelled]
+#Column	TESSAmp	(F7.3)	[0/301.8] Normalized peak-to-peak amplitude determined of the LCs (1)	[ucd=src.var.amplitude]
+#Column	R21	(F6.3)	[0/3.1] 2nd to 1st amplitude ratio obtained (1)	[ucd=src.var.amplitude;arith.ratio]
+#Column	R31	(F6.3)	[0/4.2] 3nd to 1st amplitude ratio obtained (1)	[ucd=src.var.amplitude;arith.ratio]
+#Column	Kurtosis	(F9.3)	[-1.73/24400] Kurtosis (2)	[ucd=stat.fit.param]
+#Column	Skewness	(I14)	[-1520000000000/231000000000] Skewness (2)	[ucd=stat.fit.param]
+#Column	Q31	(F6.3)	[0/1.3] Normalized difference between 3rd quartile (75%) and 1st quartile (25%) (2)	[ucd=stat.fit.param]
+#Column	SWTest	(F6.3)	[0.047/1] Shapiro-Wilk normality test statistic	[ucd=stat.fit.param]
+#Column	KVar	(F6.3)	[0.1/1] Stetson K index, calculated using LCs	[ucd=src.var.index]
+#Column	Std	(F6.3)	[0/1.6] Normalized weighted standard deviation of the LCs	[ucd=stat.stdev]
+#Column	e_plx	(F7.4)	[0.008/1.6] Gaia DR3 parallax uncertainty	[ucd=stat.error;pos.parallax]
+#Column	plx	(F8.4)	[0.01/374] Gaia DR3 photometric parallax	[ucd=pos.parallax.phot]
+#Column	BP-RP0	(F7.4)	[-0.63/6] Dereddened Gaia BP-RP color	[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	WGMag	(F8.4)	[-10.4/15.1] G-band (330nm to 1050nm) absolute Weisenheit magnitudes, based on Gaia DR3	[ucd=phys.magAbs;em.opt]
+#Column	phi21	(F6.3)	[3.14/9.43] Phase difference between 2nd to 1st phase obtained (1)	[ucd=time.phase;arith.diff]
+#Column	phi31	(F6.3)	[0/6.3] Phase difference between 3nd to 1st phase obtained (1)	[ucd=time.phase;arith.diff]
+#Column	W1-W3	(F6.3)	[-3.7/11.7] W1-W3 color determined based on WISE	[ucd=phot.color;em.IR.3-4um;em.IR.8-15um]
+#Column	W1-W4	(F6.3)	[-2.02/12] W1-W4 color determined based on WISE	[ucd=phot.color;em.IR.3-4um;em.IR.15-30um]
+#Column	WW1Mag	(F8.4)	[-17.76/12.82] Absolute W1-band Weisenheit magnitude	[ucd=phys.magAbs;em.IR.3-4um]
+#Column	CCProb	(F5.2)	[0.15/1] Correct Classification Probability	[ucd=stat.probability]
+#Column	Type	(a8)	Type of variable star (3)	[ucd=src.class]
+#Column	WISE	(A4)	Display data from WISE (II/311) within 3"	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+
+#RESOURCE=yCat_22680004
+#Name: J/ApJS/268/4
+#Title: Stellar variability with TESS 2min cadence phot. (Fetherolf+, 2023)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/268/4	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/268/4	    IVOID of underlying data collection
+#INFO	creator=Fetherolf T.	    First author or institution
+#INFO	cites=bibcode:2023ApJS..268....4F	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/268/4	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22680004	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-09-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_268_4_table1:
+#Name: J/ApJS/268/4/table1
+#Title: Light curve fitting and stellar properties of single-sinusoidal variables
+#Column	_r	(F7.3)	Distance from center (292.422040+15.565987)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	TIC	(I10)	TESS Input Catalog object identifier	[ucd=meta.id;meta.main]
+#Column	Sec	(A4)	TESS Sector number (G1)	[ucd=obs.field]
+#Column	Pvar	(F9.6)	[0.01/13] Measured photometric variability Period	[ucd=src.var]
+#Column	e_Pvar	(E9.2)	[2e-6/8.3] Uncertainty in Pvar	[ucd=stat.error]
+#Column	Amp	(E9.2)	[10.5/4388000] Flux amplitude of photometric variability	[ucd=src.var.amplitude]
+#Column	e_Amp	(F7)	[0.2/12000] Uncertainty in Amp	[ucd=stat.error]
+#Column	T0	(F7.2)	[1325/2021.1] Time offset for sinusoidal fit to photometric variability	[ucd=time;arith.diff]
+#Column	e_T0	(E9.2)	[1e-6/0.5]? Uncertainty in T0	[ucd=stat.error]
+#Column	OffSet	(F7)	[-120000/47000] Average flux offset of light curve	[ucd=phot.flux;arith.diff;stat.mean]
+#Column	Power	(F6.3)	[0.01/1] Normalized Lomb-Scargle periodogram power	[ucd=phot.flux;arith.ratio]
+#Column	RMS-No	(F7)	[57/4600000] Root-Mean-Square of light curve relative to average flux	[ucd=stat.stdev]
+#Column	RMS-line	(F7)	[57/4600000] Root-Mean-Square of light curve with linear function fit	[ucd=stat.stdev]
+#Column	RMS-sin	(F7)	[55/3400000] Root-Mean-Square of light curve with sinusoidal function	[ucd=stat.stdev]
+#Column	bRMS-No	(F7)	[11/3600000] Binned Root-Mean-Square of light curve relative to average flux	[ucd=stat.stdev]
+#Column	bRMS-sin	(F7)	[4.6/1400000] Binned Root-Mean-Square of light curve with sinusoidal function	[ucd=stat.stdev]
+#Column	Chi2-no	(F11.2)	[0.09/24563082] Reduced chi-squared statistic relative to average flux	[ucd=stat.fit.chi2]
+#Column	Chi2-line	(F11.2)	[0.09/24567782] Reduced chi-squared statistic relative to linear function fit	[ucd=stat.fit.chi2]
+#Column	Chi2-sin	(F11.2)	[0.08/17463518] Model Reduced chi-squared statistic relative to sinusoidal function	[ucd=stat.fit.chi2]
+#Column	bChi2-no	(F10.2)	[0.7/1244560] Reduced chi-squared statistic relative to binned average flux	[ucd=stat.fit.chi2]
+#Column	bChi2-sin	(F9.2)	[0.2/104592] Reduced chi-squared statistic relative to binned sinusoidal function	[ucd=stat.fit.chi2]
+#Column	Thrust-med	(F6.3)	[0.004/0.5] Median timing of spacecraft thruster firings (G2)	[ucd=stat.fit.param]
+#Column	Thrust-std	(F6.3)	[0.003/0.3] Standard deviation timing of spacecraft thruster firings (G2)	[ucd=stat.fit.param]
+#Column	Slope	(F7)	[-16000/34000] Slope of linear function fit to light curve	[ucd=stat.fit.param]
+#Column	Tmag	(F5.2)	[-0.3/14] TESS apparent magnitude (G3)	[ucd=phot.mag;em.opt]
+#Column	Teff	(I5)	[2755/62000]? Stellar effective temperature (G3)	[ucd=phys.temperature.effective]
+#Column	Rs	(F7.2)	[0.1/1482]? Stellar radius (G3)	[ucd=phys.size.radius]
+#Column	Ls	(F10.2)	[0.01/1661482]? Stellar luminosity; calculated from Teff and Rs	[ucd=phys.luminosity;em.opt]
+#Column	RAJ2000	(F10.6)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Table	J_ApJS_268_4_table2:
+#Name: J/ApJS/268/4/table2
+#Title: Light curve fitting and stellar properties of double-sinusoidal variables
+#Column	_r	(F7.3)	Distance from center (292.422040+15.565987)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	TIC	(I10)	TESS Input Catalog object identifier	[ucd=meta.id;meta.main]
+#Column	Sec	(A4)	TESS Sector number (G1)	[ucd=obs.field]
+#Column	P1	(F9.6)	[0.013/13] Variability period from 1st power peak	[ucd=src.var]
+#Column	P2	(F9.6)	[0.012/13] Variability period from 2nd power peak	[ucd=src.var]
+#Column	e_P1	(E10.3)	[3e-6/4.5] Uncertainty in P1	[ucd=stat.error]
+#Column	e_P2	(E10.3)	[2e-6/12] Uncertainty in P2	[ucd=stat.error]
+#Column	A1	(E10.3)	[112/3327700] Flux amplitude from 1st power peak	[ucd=src.var.amplitude]
+#Column	A2	(E11.4)	[78/2020200] Flux amplitude from 2nd power peak	[ucd=src.var.amplitude]
+#Column	e_A1	(F7)	[0.2/19000] Uncertainty in A1	[ucd=stat.error]
+#Column	e_A2	(F7)	[0.2/19000] Uncertainty in A2	[ucd=stat.error]
+#Column	T01	(F7.2)	[1325/2021] Time offset for sinusoidal fit to highest power peak	[ucd=time;arith.diff]
+#Column	T02	(F7.2)	[1325/2021] Time offset for sinusoidal fit to 2nd power peak	[ucd=time;arith.diff]
+#Column	e_T01	(E9.2)	[1e-6/0.03]? Uncertainty in T01	[ucd=stat.error]
+#Column	e_T02	(E9.2)	[1e-6/0.04]? Uncertainty in T02	[ucd=stat.error]
+#Column	OffSet1	(E9.2)	[-100/100] Average flux offset from 1st power peak	[ucd=phot.flux;arith.diff;stat.mean]
+#Column	OffSet2	(E9.2)	[-100/100] Average flux offset from 2nd power peak	[ucd=phot.flux;arith.diff;stat.mean]
+#Column	Power1	(F6.3)	[0.14/1] Normalized Lomb-Scargle periodogram highest peak power	[ucd=phot.flux;arith.ratio]
+#Column	Power2	(F6.3)	[0.1/0.8] Normalized Lomb-Scargle periodogram 2nd peak power	[ucd=phot.flux;arith.ratio]
+#Column	RMS-No1	(F7)	[120/3400000] Root-Mean-Square of light curve from 1st power peak relative to average flux	[ucd=stat.stdev]
+#Column	RMS-No2	(F7)	[100/2800000] Root-Mean-Square of light curve from 2nd power peak relative to average flux	[ucd=stat.stdev]
+#Column	RMS-line1	(F7)	[130/3700000] Root-Mean-Square of light curve from 1st power peak with linear function fit	[ucd=stat.stdev]
+#Column	RMS-line2	(F7)	[130/3700000] Root-Mean-Square of light curve from 2nd power peak with linear function fit	[ucd=stat.stdev]
+#Column	RMS-sin1	(F7)	[84/2400000] Root-Mean-Square of light curve from 1st power peak with sinusoidal function	[ucd=stat.stdev]
+#Column	RMS-sin2	(F7)	[84/2400000] Root-Mean-Square of light curve from 2nd power peak with sinusoidal function	[ucd=stat.stdev]
+#Column	bRMS-No1	(F7)	[80/2500000] Binned Root-Mean-Square of light curve from 1st power peak relative to average flux	[ucd=stat.stdev]
+#Column	bRMS-No2	(F7)	[56/1700000] Binned Root-Mean-Square of light curve from 2nd power peak relative to average flux	[ucd=stat.stdev]
+#Column	bRMS-sin1	(F7)	[7.5/820000] Binned Root-Mean-Square of light curve from 1st power peak relative with sinusoidal function	[ucd=stat.stdev]
+#Column	bRMS-sin2	(F7)	[9.4/820000] Binned Root-Mean-Square of light curve from 2nd power peak relative with sinusoidal function	[ucd=stat.stdev]
+#Column	Chi2-no1	(F10.2)	[1.5/1634032] Reduced chi-squared statistic from 1st power peak relative to average flux	[ucd=stat.fit.chi2]
+#Column	Chi2-no2	(F10.2)	[1.5/1166144] Reduced chi-squared statistic from 2nd power peak relative to average flux	[ucd=stat.fit.chi2]
+#Column	Chi2-line1	(F10.2)	[1.6/1611915] Reduced chi-squared statistic from 1st power peak with linear function fit	[ucd=stat.fit.chi2]
+#Column	Chi2-line2	(F10.2)	[1.6/1611915] Reduced chi-squared statistic from 2nd power peak with linear function fit	[ucd=stat.fit.chi2]
+#Column	Chi2-sin1	(F9.2)	[0.5/829848] Reduced chi-squared statistic from 1st power peak relative with sinusoidal function	[ucd=stat.fit.chi2]
+#Column	Chi2-sin2	(F9.2)	[0.5/829848] Reduced chi-squared statistic from 2nd power peak relative with sinusoidal function	[ucd=stat.fit.chi2]
+#Column	bChi2-no1	(F9.2)	[32.8/753622] Binned reduced chi-squared statistic from 1st power peak relative to binned average flux	[ucd=stat.fit.chi2]
+#Column	bChi2-no2	(F8.2)	[31.4/37394] Binned reduced chi-squared statistic from 2nd power peak relative to binned average flux	[ucd=stat.fit.chi2]
+#Column	bChi2-sin1	(F8.2)	[0.4/57968] Binned reduced chi-squared statistic from 1st power peak with sinusoidal function	[ucd=stat.fit.chi2]
+#Column	bChi2-sin2	(F8.2)	[0.4/22921] Binned reduced chi-squared statistic from 2nd power peak with sinusoidal function	[ucd=stat.fit.chi2]
+#Column	Thrust-med1	(F6.3)	[0.008/0.5] Median timing from 1st power peak of spacecraft thruster firings (G2)	[ucd=stat.fit.param]
+#Column	Thrust-med2	(F6.3)	[0.003/0.5] Median timing from 2nd power peak of spacecraft thruster firings (G2)	[ucd=stat.fit.param]
+#Column	Thrust-std1	(F6.3)	[0.007/0.3] Standard deviation timing from 1st power peak of spacecraft thruster firings (G2)	[ucd=stat.fit.param]
+#Column	Thrust-std2	(F6.3)	[0.005/0.3] Standard deviation timing from 2nd power peak of spacecraft thruster firings (G2)	[ucd=stat.fit.param]
+#Column	Tmag	(F5.2)	[1.3/14] Tmag TESS apparent magnitude (G3)	[ucd=phot.mag;em.opt]
+#Column	Teff	(I5)	[2877/22000]? Stellar effective temperature (G3)	[ucd=phys.temperature.effective]
+#Column	Rs	(F7.2)	[0.1/1503]? Stellar radius (G3)	[ucd=phys.size.radius]
+#Column	Ls	(F9.2)	[0.01/407043]? Stellar luminosity; calculated from Teff and Rs	[ucd=phys.luminosity;em.opt]
+#Column	RAJ2000	(F10.6)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Table	J_ApJS_268_4_table3:
+#Name: J/ApJS/268/4/table3
+#Title: Light curve fitting and stellar properties of autocorrelation function (ACF) variables
+#Column	_r	(F7.3)	Distance from center (292.422040+15.565987)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	TIC	(I10)	[52357/2045772593] TESS Input Catalog object identifier	[ucd=meta.id;meta.main]
+#Column	Sec	(A4)	TESS Sector number (G1)	[ucd=obs.field]
+#Column	Pvar	(F9.6)	[0.079/11] Measured photometric variability Period	[ucd=src.var]
+#Column	e_Pvar	(E9.2)	[6.5e-5/2.373] Uncertainty in Pvar	[ucd=stat.error]
+#Column	Amp	(E11.4)	[789/3293090] Flux amplitude of photometric variability	[ucd=src.var.amplitude]
+#Column	e_Amp	(F7)	[21/38000] Uncertainty in Amp	[ucd=stat.error]
+#Column	T0	(I4)	[1325/2019] Time offset for sinusoidal fit to photometric variability	[ucd=time;arith.diff]
+#Column	Corr	(F6.3)	[0.5/1] Correlation	[ucd=stat.correlation]
+#Column	RMS-No	(F7)	[570/1000000] Root-Mean-Square of light curve relative to average flux	[ucd=stat.stdev]
+#Column	RMS-line	(F7)	[570/1000000] Root-Mean-Square of light curve with linear function fit	[ucd=stat.stdev]
+#Column	RMS-sin	(F7)	[130/240000] Root-Mean-Square of light curve with sinusoidal function	[ucd=stat.stdev]
+#Column	Chi2-no	(F10.2)	[100/4229303] Reduced chi-squared statistic relative to average flux	[ucd=stat.fit.chi2]
+#Column	Chi2-line	(F10.2)	[95/4136098] Reduced chi-squared statistic relative to linear function fit	[ucd=stat.fit.chi2]
+#Column	Chi2-sin	(F9.2)	[0.2/962155] Model Reduced chi-squared statistic relative to sinusoidal function	[ucd=stat.fit.chi2]
+#Column	Thrust-med	(F6.3)	[0.01/0.5] Median timing of spacecraft thruster firings (G2)	[ucd=stat.fit.param]
+#Column	Thrust-std	(F6.3)	[0.009/0.3] Standard deviation timing of spacecraft thruster firings (G2)	[ucd=stat.fit.param]
+#Column	Tmag	(F5.2)	[0.9/14] TESS apparent magnitude (G3)	[ucd=phot.mag;em.opt]
+#Column	Teff	(I5)	[3003/34000]? Stellar effective temperature (G3)	[ucd=phys.temperature.effective]
+#Column	Rs	(F6.2)	[0.1/176]? Stellar radius (G3)	[ucd=phys.size.radius]
+#Column	Ls	(F8.2)	[0.01/83340]? Stellar luminosity; calculated from Teff and Rs	[ucd=phys.luminosity;em.opt]
+#Column	RAJ2000	(F10.6)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+
+#RESOURCE=yCat_51560241
+#Name: J/AJ/156/241
+#Title: A first catalog of variable stars measured by ATLAS (Heinze+, 2018)
+#INFO	ivoid=ivo://cds.vizier/j/aj/156/241	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/156/241	    IVOID of underlying data collection
+#INFO	creator=Heinze A.N.	    First author or institution
+#INFO	cites=bibcode:2018AJ....156..241H	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/156/241	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.51560241	    Dataset identifier that can be used for citation
+#INFO	publication_date=2021-10-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_AJ_156_241_table4:
+#Name: J/AJ/156/241/table4
+#Title: *ATLAS catalog of candidate variable stars
+#Column	_r	(F6.2)	Distance from center (292.42204+15.56599)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	ATOID	(A17)	Official ATLAS name (ATO JDDD.dddd+DD.dddd)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	fp-lngfitper	(F11.6)	[5/1500] Final master period from the long-period Fourier fit (1)	[ucd=time.period]
+#Column	fp-lngmin-c	(F10.6)	[-30/29.4918] Minimum brightness reached by the long-period fit to the c-band photometry at any time corresponding to an actual measurement (1)	[ucd=phot.mag;em.opt;stat.min]
+#Column	fp-lngmax-c	(F9.6)	[8.84805/50] Maximum brightness reached by the long-period fit to the c-band photometry at any time corresponding to an actual measurement (1)	[ucd=phot.mag;em.opt;stat.max]
+#Column	fp-lngmin-o	(F10.6)	[-30/20.9016] Minimum brightness reached by the long-period fit to the o-band photometry at any time corresponding to an actual measurement (1)	[ucd=phot.mag;em.opt;stat.min]
+#Column	fp-lngmax-o	(F9.6)	[8.18799/50] Maximum brightness reached by the long-period fit to the o-band photometry at any time corresponding to an actual measurement (1)	[ucd=phot.mag;em.opt;stat.max]
+#Column	fp-period	(F9.6)	[0/29.9995]? Final master period from the short-period Fourier fit (1)	[ucd=time.period]
+#Column	fp-min-o	(F10.6)	[-30/19.4405]? Minimum brightness reached by the short-period fit to the o-band photometry at any time corresponding to an actual measurement (1)	[ucd=phot.mag;em.opt;stat.min]
+#Column	fp-max-o	(F9.6)	[0/50]? Maximum brightness reached by the short-period fit to the o-band photometry at any time corresponding to an actual measurement (1)	[ucd=phot.mag;em.opt;stat.max]
+#Column	df-meanPvar	(F5.1)	[0/999] Mean value of Pvr	[ucd=stat.fit.goodness]
+#Column	ls-c-med	(F6.3)	[1.132/27.226] Median c-band magnitude calculated by lombscar	[ucd=phot.mag;em.opt]
+#Column	ls-o-med	(F6.3)	[-8.752/64.347] Median o-band magnitude calculated by lombscar	[ucd=phot.mag;em.opt]
+#Column	ls-Pday	(F11.6)	[0.038263/3540.18] Period output by lombscar	[ucd=time.period]
+#Column	Class	(A7)	Final ATLAS variable classification (7)	[ucd=meta.code;src.var]
+_r	ATOID	RAJ2000	DEJ2000	fp-lngfitper	fp-lngmin-c	fp-lngmax-c	fp-lngmin-o	fp-lngmax-o	fp-period	fp-min-o	fp-max-o	df-meanPvar	ls-c-med	ls-o-med	ls-Pday	Class
+arcsec	 	deg	deg	d	mag	mag	mag	mag	d	mag	mag	 	mag	mag	d	
+------	-----------------	---------	---------	-----------	----------	---------	----------	---------	---------	----------	---------	-----	------	------	-----------	-------
+ 57.58	J292.4205+15.5819	292.42059	+15.58192	  40.522163	 17.830137	17.712429	 16.865158	16.667311	         	          	         	147.2	17.781	16.723	   0.277132	dubious
+
+
+#RESOURCE=yCat_22790050
+#Name: J/ApJS/279/50
+#Title: TESS Ten Thousand Catalog: Eclipsing Binaries (Kostov+, 2025)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/279/50	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/279/50	    IVOID of underlying data collection
+#INFO	creator=Kostov V.B.	    First author or institution
+#INFO	cites=bibcode:2025ApJS..279...50K	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2025	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/279/50	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bb-8q-1j	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-09-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_279_50_table3:
+#Name: J/ApJS/279/50/table3
+#Title: Parameters of the 7936 new eclipsing binary stars (EBs)
+#Column	_r	(F7.3)	Distance from center (292.42204038+15.56598711)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	TIC	(I10)	[8636/1976115514] TESS Input catalog	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F12.8)	Right Ascension, decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F12.8)	[-89/89] Declination, decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Tmag	(F6.3)	[6.63/15] TESS magnitude	[ucd=phot.mag;em.opt]
+#Column	Per	(F9.6)	[0.64/39.8] Period	[ucd=time.period]
+#Column	T0-pri	(F9.4)	[1325.4/3687.9] T0, Minimum brightness, Primary, BJD-2457000	[ucd=time.epoch]
+#Column	Depth-pri	(I3)	[1/848]? Eclipse median depth, primary, parts-per-thousand	[ucd=phot.mag;stat.min]
+#Column	Dur-pri	(F4.1)	[1/15.2]? Eclipse median duration, primary	[ucd=time.duration;stat.median]
+#Column	T0-sec	(F9.4)	[1325.39/3687.9]? T0, Minimum brightness, Secondary, BJD-2457000	[ucd=time.epoch]
+#Column	Phase	(F5.2)	[0.1/0.9]? Secondary Phase	[ucd=time.phase]
+#Column	Depth-sec	(F6.2)	[0/799]? Eclipse median depth, secondary, parts-per-thousand	[ucd=phot.mag;stat.min]
+#Column	Dur-sec	(F4.1)	[1/34]? Eclipse median duration, secondary	[ucd=time.duration;stat.median]
+#Column	Sect	(I2)	[1/44] TESS Sectors available at time of writing	[ucd=meta.id;obs]
+#Column	RUWE	(F5.2)	[0.7/59.7]? Gaia DR3 renormalized unit weight error	[ucd=stat.error]
+#Column	AEN	(F8.4)	[0.0016/162.3]? Gaia DR3 astrometric excess noise	[ucd=stat.fit.param]
+#Column	AENS	(F13.4)	[0.0016/13555642]? Gaia DR3 astrometric excess noise sig	[ucd=stat.fit.param]
+#Column	Teff	(I5)	[3326/24162]? Surface effective temperature	[ucd=phys.temperature.effective]
+#Column	Comm	(a112)	Comments (1)	[ucd=meta.note]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Table	J_ApJS_279_50_table4:
+#Name: J/ApJS/279/50/table4
+#Title: Comparison between the correct period measured from TESS and literature periods for 2065 known EBs
+#Column	_r	(F7.3)	Distance from center (292.42204038+15.56598711)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	TIC	(I10)	[10507/1421145304] TESS Input catalog	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F12.8)	Right Ascension, decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F12.8)	[-89/89] Declination, decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Per-TESS	(F9.6)	[0.56/19.6] TESS Period	[ucd=time.period]
+#Column	T0-TESS	(F11.6)	[1325.47/3687.22] TESS T0, BJD-2,457,000	[ucd=time.epoch]
+#Column	Per-Gaia	(F10.6)	[0.2/406.1]? Gaia DR3 period	[ucd=time.period]
+#Column	Ratio1	(F5.2)	[0/6.7]? Gaia vs TESS period ratio	[ucd=time.period;arith.ratio]
+#Column	Per-ASAS	(F9.6)	[0.23/50.61]? ASAS-SN (Rowan+ 2022, J/MNRAS/517/2190) period	[ucd=time.period]
+#Column	Ratio2	(F5.2)	[0/6]? ASAS-SN vs TESS period ratio	[ucd=time.period;arith.ratio]
+#Column	Per-ATLAS	(F10.6)	[0.42/144.81]? ATLAS (Heinze+ 2018, J/AJ/156/241) period	[ucd=time.period]
+#Column	Ratio3	(F5.2)	[0/6]? ATLAS vs TESS period ratio	[ucd=time.period;arith.ratio]
+#Column	Per-VSX	(F9.6)	[0.25/38]? VSX period	[ucd=time.period]
+#Column	Ratio4	(F5.2)	[0/6]? VSX vs TESS period ratio	[ucd=time.period;arith.ratio]
+#Column	Per-WISE	(F9.6)	[0.28/4.6]? WISE (Petrosky+ 2021, J/MNRAS/503/3975) period	[ucd=time.period]
+#Column	Ratio5	(F4.1)	[1/6]? WISE vs TESS period ratio	[ucd=time.period;arith.ratio]
+#Column	Per-ZTF	(F9.6)	[0.63/7.66]? ZTF period	[ucd=time.period]
+#Column	Ratio6	(F5.2)	[1/2.33]? ZTF vs TESS period ratio	[ucd=time.period;arith.ratio]
+#Table	J_ApJS_279_50_table2:
+#Name: J/ApJS/279/50/table2
+#Title: Identifying information for ~900,000 unvetted and unvalidated targets
+#Column	_r	(F7.3)	Distance from center (292.422040+15.565987)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	TIC	(I10)	[1051/2056031989] TESS Input catalog	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	Right Ascension, decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination, decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Tmag	(F5.2)	[-1.2/20.63] TESS magnitude	[ucd=phot.mag;em.opt]

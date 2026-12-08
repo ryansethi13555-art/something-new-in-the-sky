@@ -1,0 +1,71 @@
+{
+  "url": "https://mast.stsci.edu/api/v0/invoke",
+  "query": {
+    "service": "Mast.Caom.Filtered",
+    "params": {
+      "columns": "obs_id,obs_collection,target_name,obsid,t_exptime,dataproduct_type,calib_level",
+      "filters": [
+        {
+          "paramName": "target_name",
+          "values": [
+            "kplr008797357",
+            "KIC 8797357",
+            "008797357"
+          ]
+        },
+        {
+          "paramName": "obs_collection",
+          "values": [
+            "Kepler"
+          ]
+        }
+      ]
+    },
+    "format": "json",
+    "pagesize": 200,
+    "page": 1
+  },
+  "response": {
+    "status": "COMPLETE",
+    "msg": "",
+    "data": [],
+    "fields": [
+      {
+        "name": "obsid",
+        "type": "string"
+      },
+      {
+        "name": "obs_collection",
+        "type": "string"
+      },
+      {
+        "name": "t_exptime",
+        "type": "float"
+      },
+      {
+        "name": "dataproduct_type",
+        "type": "string"
+      },
+      {
+        "name": "calib_level",
+        "type": "int"
+      },
+      {
+        "name": "target_name",
+        "type": "string"
+      },
+      {
+        "name": "obs_id",
+        "type": "string"
+      }
+    ],
+    "paging": {
+      "page": 0,
+      "pageSize": 0,
+      "pagesFiltered": 0,
+      "rows": 0,
+      "rowsFiltered": 0,
+      "rowsTotal": 0
+    }
+  }
+}

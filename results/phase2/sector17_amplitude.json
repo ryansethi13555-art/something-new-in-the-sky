@@ -41,6 +41,12 @@
       "blocks": 18,
       "observations": 851,
       "phase_degrees_at_reference": 235.90208598922072,
+      "resolved_residual_peak": {
+        "cycles_per_day": 19.360113000000002,
+        "relative_power": 0.036751799670609694,
+        "full_amplitude_ppt": 0.22800449292176822,
+        "frequency_exclusion_half_width": 0.06527675044341236
+      },
       "retention": 0.7555634401868524,
       "adjusted_ppt": 0.9653511561633865,
       "half_amplitudes_ppt": [
@@ -126,6 +132,12 @@
       "blocks": 26,
       "observations": 10786,
       "phase_degrees_at_reference": 56.36419009231031,
+      "resolved_residual_peak": {
+        "cycles_per_day": 19.490363,
+        "relative_power": 0.0013997254841779181,
+        "full_amplitude_ppt": 0.08550574085068163,
+        "frequency_exclusion_half_width": 0.05216119119367869
+      },
       "retention": 0.9967356080764216,
       "adjusted_ppt": 2.202342290049105,
       "half_amplitudes_ppt": [
@@ -211,6 +223,12 @@
       "blocks": 26,
       "observations": 10538,
       "phase_degrees_at_reference": 157.66687919013202,
+      "resolved_residual_peak": {
+        "cycles_per_day": 19.352863,
+        "relative_power": 0.0007900075713073386,
+        "full_amplitude_ppt": 0.06576708409012488,
+        "frequency_exclusion_half_width": 0.0582574658666235
+      },
       "retention": 0.9967356080764221,
       "adjusted_ppt": 2.1364226330248255,
       "half_amplitudes_ppt": [

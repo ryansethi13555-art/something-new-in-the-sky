@@ -1,6 +1,7 @@
 [
   {
     "TICID": 336010830,
+    "name": "TIC 336010830",
     "status": "dossier ready",
     "mode": "smooth",
     "n_sectors": 2,
@@ -13,6 +14,7 @@
   },
   {
     "TICID": 123312445,
+    "name": "TIC 123312445",
     "status": "dossier ready",
     "mode": "smooth",
     "n_sectors": 3,
@@ -22,5 +24,48 @@
     "amplitude": 0.0021627575412348585,
     "remarks": "TESS Sectors 40, 54, 81 show a 0.038305 d cycle. Full TESS amplitude 0.0022 mag. The image cutouts localize the signal to the target. Delta Scuti type is tentative.",
     "dossier": "candidates/123312445/Dossier.md"
+  },
+  {
+    "TICID": 377095753,
+    "status": "dossier check not passed",
+    "mode": "smooth",
+    "reason": "Gaia DR4 previously flagged this star as possibly variable"
+  },
+  {
+    "TICID": 95400072,
+    "status": "dossier check not passed",
+    "mode": "smooth",
+    "reason": "Gaia DR4 previously flagged this star as possibly variable"
+  },
+  {
+    "TICID": 373719350,
+    "status": "dossier check not passed",
+    "mode": "smooth",
+    "reason": "Gaia DR4 previously flagged this star as possibly variable"
+  },
+  {
+    "TICID": 89451681,
+    "name": "HD 338233",
+    "status": "dossier ready",
+    "mode": "smooth",
+    "n_sectors": 3,
+    "weakest_pixel_margin": 0.04410231938347618,
+    "largest_offset_pixels": 0.09605775428224232,
+    "period": 0.061563140136610905,
+    "amplitude": 0.002412508096484628,
+    "remarks": "TESS Sectors 40, 41, 54 show a 0.061563 d cycle. Full TESS amplitude 0.0024 mag. The image cutouts localize the signal to the target. Delta Scuti type is tentative.",
+    "dossier": "candidates/89451681/Dossier.md"
+  },
+  {
+    "TICID": 209552737,
+    "status": "dossier check not passed",
+    "mode": "smooth",
+    "reason": "prior report in pulsation catalogue J/MNRAS/552/G1780/dscuti"
+  },
+  {
+    "TICID": 357008029,
+    "status": "dossier check not passed",
+    "mode": "smooth",
+    "reason": "Gaia DR4 previously flagged this star as possibly variable"
   }
 ]

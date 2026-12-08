@@ -2,9 +2,11 @@
 
 **Sure.** This project used public TESS measurements to look for previously unreported variable stars. Ryan Sethi directed the project and set its evidence rules. An AI research agent wrote and ran the analysis. The candidate is a low amplitude variable from TESS data. The catalogue record and the research evidence are separate milestones.
 
+- [Expanded search report](Expanded%20search%20report.md)
+- [Ranked VSX queue](VSX%20queue.md)
 - [Expanded search method](Expanded%20search%20method.md)
 - [One page guide to variable stars](How%20we%20detect%20a%20variable%20star.md)
-- [Final report](Final%20report.md)
+- [First phase report](Final%20report.md)
 - [Director’s Log](Director%27s%20Log.md)
 - [Candidate dossier](Candidate%20dossier.md)
 - [VSX submission worksheet](VSX%20submission.md)

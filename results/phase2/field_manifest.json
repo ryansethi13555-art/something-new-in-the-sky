@@ -1,0 +1,50 @@
+[
+  {
+    "sector": 40,
+    "camera": 2,
+    "centre_ra_deg": 277.614,
+    "centre_dec_deg": 50.011,
+    "radius_deg": 6,
+    "seed": 2026120840,
+    "selected": 800,
+    "target_list": {
+      "path": "results/phase2/sector40_targets.csv",
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/target_lists/s0040.csv",
+      "sha256": "7e10867a884af75ff31ba826dccd678ed48f85324180821908d02aa1e00c2287",
+      "bytes": 7961070
+    },
+    "pointing_url": "https://tess.mit.edu/observations/sector-40/"
+  },
+  {
+    "sector": 54,
+    "camera": 2,
+    "centre_ra_deg": 293.09,
+    "centre_dec_deg": 20.902,
+    "radius_deg": 6,
+    "seed": 2026120854,
+    "selected": 800,
+    "target_list": {
+      "path": "results/phase2/sector54_targets.csv",
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/target_lists/s0054.csv",
+      "sha256": "dc1113263991a0ef7f0ae9d7b8fc505c023c67b1d912c9b346a1c233364fada1",
+      "bytes": 7518179
+    },
+    "pointing_url": "https://tess.mit.edu/observations/sector-54/"
+  },
+  {
+    "sector": 69,
+    "camera": 2,
+    "centre_ra_deg": 8.571,
+    "centre_dec_deg": -44.785,
+    "radius_deg": 6,
+    "seed": 2026120869,
+    "selected": 800,
+    "target_list": {
+      "path": "results/phase2/sector69_targets.csv",
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/target_lists/s0069.csv",
+      "sha256": "5993bd71cb8fb7171756f99d8ac19b46a15f13671def07bea1766fe2badb7821",
+      "bytes": 8282162
+    },
+    "pointing_url": "https://tess.mit.edu/observations/sector-69/"
+  }
+]

@@ -1,0 +1,3173 @@
+{
+  "frequency": 19.317,
+  "targets": [
+    {
+      "tic": 21003041,
+      "sector": 40,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0000/2100/3041/hlsp_tess-spoc_tess_phot_0000000021003041-s0040_tess_v1_lc.fits",
+      "sha256": "b0c844f7803d2bb3906b1e0d69ab9b74a00f1a3d29f87c004cfc18186ba000ab",
+      "tess_mag": 10.85960007,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.314921435527257,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314921435527257,
+            "power": 0.14656246416556654,
+            "full_amplitude_mag": 0.0010234651215126319,
+            "epoch_btjd": 2390.701389768484,
+            "halves": [
+              {
+                "frequency": 19.314921435527257,
+                "power": 0.12934187225757082,
+                "full_amplitude_mag": 0.0009460120018884758,
+                "epoch_btjd": 2390.702037998393
+              },
+              {
+                "frequency": 19.314921435527257,
+                "power": 0.16632874827062763,
+                "full_amplitude_mag": 0.001107901674819885,
+                "epoch_btjd": 2405.352711422878
+              }
+            ],
+            "sap": {
+              "frequency": 19.314921435527257,
+              "power": 0.08909560751132908,
+              "full_amplitude_mag": 0.0009521947323233282,
+              "epoch_btjd": 2390.701426457173
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.314921435527257,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314921435527257,
+            "power": 0.3989725486525089,
+            "full_amplitude_mag": 0.0020175184203120905,
+            "epoch_btjd": 2390.701430167216,
+            "halves": [
+              {
+                "frequency": 19.314921435527257,
+                "power": 0.38531969797053645,
+                "full_amplitude_mag": 0.0019444998243631922,
+                "epoch_btjd": 2390.702146579628
+              },
+              {
+                "frequency": 19.314921435527257,
+                "power": 0.41861014965275295,
+                "full_amplitude_mag": 0.0021064633380441814,
+                "epoch_btjd": 2405.352642683038
+              }
+            ],
+            "sap": {
+              "frequency": 19.314921435527257,
+              "power": 0.2766803438796834,
+              "full_amplitude_mag": 0.0018858864843676487,
+              "epoch_btjd": 2390.7014488858113
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.314921435527257,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314921435527257,
+            "power": 0.7191435436889729,
+            "full_amplitude_mag": 0.004005613160073509,
+            "epoch_btjd": 2390.7014508109264,
+            "halves": [
+              {
+                "frequency": 19.314921435527257,
+                "power": 0.7193078253267919,
+                "full_amplitude_mag": 0.003941668902986445,
+                "epoch_btjd": 2390.702198696561
+              },
+              {
+                "frequency": 19.314921435527257,
+                "power": 0.7309308588008565,
+                "full_amplitude_mag": 0.004103656602887975,
+                "epoch_btjd": 2405.3526055677844
+              }
+            ],
+            "sap": {
+              "frequency": 19.314921435527257,
+              "power": 0.5993873448605757,
+              "full_amplitude_mag": 0.003753322391698185,
+              "epoch_btjd": 2390.701460266142
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 122834188,
+      "sector": 40,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0001/2283/4188/hlsp_tess-spoc_tess_phot_0000000122834188-s0040_tess_v1_lc.fits",
+      "sha256": "cc8b3eb7d7bb09fa30aa072fda16f066495acd1afa9c0ee80b878b9e70bac1bd",
+      "tess_mag": 12.02009964,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.319311832525962,
+          "passed": false,
+          "screen": {
+            "frequency": 19.319311832525962,
+            "power": 0.03568527618831868,
+            "full_amplitude_mag": 0.000863232417337149,
+            "epoch_btjd": 2390.7049291495614,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.319311832525962,
+          "passed": true,
+          "screen": {
+            "frequency": 19.319311832525962,
+            "power": 0.1459740669588892,
+            "full_amplitude_mag": 0.001855501533468937,
+            "epoch_btjd": 2390.7051319007483,
+            "halves": [
+              {
+                "frequency": 19.319311832525962,
+                "power": 0.15668184608891927,
+                "full_amplitude_mag": 0.0019282667627679019,
+                "epoch_btjd": 2390.7048383649735
+              },
+              {
+                "frequency": 19.319311832525962,
+                "power": 0.13583754094731024,
+                "full_amplitude_mag": 0.0017840638914814128,
+                "epoch_btjd": 2405.354009704022
+              }
+            ],
+            "sap": {
+              "frequency": 19.319311832525962,
+              "power": 0.023861753651206453,
+              "full_amplitude_mag": 0.0016983185720270844,
+              "epoch_btjd": 2390.7051781732266
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.319311832525962,
+          "passed": true,
+          "screen": {
+            "frequency": 19.319311832525962,
+            "power": 0.42154818718425713,
+            "full_amplitude_mag": 0.003840815400723604,
+            "epoch_btjd": 2390.705223029698,
+            "halves": [
+              {
+                "frequency": 19.319311832525962,
+                "power": 0.43486574442112097,
+                "full_amplitude_mag": 0.0039237053524202245,
+                "epoch_btjd": 2390.7046372792656
+              },
+              {
+                "frequency": 19.319311832525962,
+                "power": 0.41266829861998877,
+                "full_amplitude_mag": 0.003777139377312213,
+                "epoch_btjd": 2405.3543959830836
+              }
+            ],
+            "sap": {
+              "frequency": 19.319311832525962,
+              "power": 0.09695908464160742,
+              "full_amplitude_mag": 0.003560576116971476,
+              "epoch_btjd": 2390.7052461767394
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 356369741,
+      "sector": 40,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0003/5636/9741/hlsp_tess-spoc_tess_phot_0000000356369741-s0040_tess_v1_lc.fits",
+      "sha256": "da5b34e074fd091fdb1d9e71f7c950d0feb33c1273dfabfc9f3a06305316a036",
+      "tess_mag": 11.96049976,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.319412720375084,
+          "passed": false,
+          "screen": {
+            "frequency": 19.319412720375084,
+            "power": 0.023096627202190533,
+            "full_amplitude_mag": 0.0009036685773371101,
+            "epoch_btjd": 2390.7045790131247,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.314978092713154,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314978092713154,
+            "power": 0.09428011147070792,
+            "full_amplitude_mag": 0.001896917945708889,
+            "epoch_btjd": 2390.701478290128,
+            "halves": [
+              {
+                "frequency": 19.314978092713154,
+                "power": 0.10514911331279124,
+                "full_amplitude_mag": 0.0019316512311411385,
+                "epoch_btjd": 2390.7023046511977
+              },
+              {
+                "frequency": 19.314978092713154,
+                "power": 0.08663311723305463,
+                "full_amplitude_mag": 0.0018820006334237295,
+                "epoch_btjd": 2405.352457296343
+              }
+            ],
+            "sap": {
+              "frequency": 19.314978092713154,
+              "power": 0.08156151652698927,
+              "full_amplitude_mag": 0.001873827649416725,
+              "epoch_btjd": 2390.7014641065625
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.314978092713154,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314978092713154,
+            "power": 0.303188016188406,
+            "full_amplitude_mag": 0.0038856901443667913,
+            "epoch_btjd": 2390.7015036516796,
+            "halves": [
+              {
+                "frequency": 19.314978092713154,
+                "power": 0.3269154576247823,
+                "full_amplitude_mag": 0.0039290902386170164,
+                "epoch_btjd": 2390.702294308048
+              },
+              {
+                "frequency": 19.314978092713154,
+                "power": 0.2871126997914478,
+                "full_amplitude_mag": 0.003879286063813363,
+                "epoch_btjd": 2405.352531318465
+              }
+            ],
+            "sap": {
+              "frequency": 19.314978092713154,
+              "power": 0.2704588790829786,
+              "full_amplitude_mag": 0.003834845179421331,
+              "epoch_btjd": 2390.701496698413
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 164416252,
+      "sector": 40,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0001/6441/6252/hlsp_tess-spoc_tess_phot_0000000164416252-s0040_tess_v1_lc.fits",
+      "sha256": "022cdd701e9c04616789a43eedbfba9cfffb43b06de742af64919695ebba230e",
+      "tess_mag": 11.5316,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.314791500749063,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314791500749063,
+            "power": 0.07494862093410876,
+            "full_amplitude_mag": 0.0010129812052588655,
+            "epoch_btjd": 2390.7026321234093,
+            "halves": [
+              {
+                "frequency": 19.314791500749063,
+                "power": 0.06937942462012109,
+                "full_amplitude_mag": 0.0009761016199606822,
+                "epoch_btjd": 2390.7034082945083
+              },
+              {
+                "frequency": 19.314791500749063,
+                "power": 0.0821690567402326,
+                "full_amplitude_mag": 0.0010591212994891322,
+                "epoch_btjd": 2405.353888457929
+              }
+            ],
+            "sap": {
+              "frequency": 19.314791500749063,
+              "power": 0.03789864508873129,
+              "full_amplitude_mag": 0.0008953983452891095,
+              "epoch_btjd": 2390.7026504615355
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.314791500749063,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314791500749063,
+            "power": 0.24038935312140758,
+            "full_amplitude_mag": 0.0020046777346027405,
+            "epoch_btjd": 2390.702299864429,
+            "halves": [
+              {
+                "frequency": 19.314791500749063,
+                "power": 0.23350546276746115,
+                "full_amplitude_mag": 0.0019732098602261243,
+                "epoch_btjd": 2390.7030943060354
+              },
+              {
+                "frequency": 19.314791500749063,
+                "power": 0.2519700131793057,
+                "full_amplitude_mag": 0.002055307593234172,
+                "epoch_btjd": 2405.353508218537
+              }
+            ],
+            "sap": {
+              "frequency": 19.314791500749063,
+              "power": 0.13604712912037012,
+              "full_amplitude_mag": 0.0017914947960892716,
+              "epoch_btjd": 2390.702305317443
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.314791500749063,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314791500749063,
+            "power": 0.5535149597155232,
+            "full_amplitude_mag": 0.003990628712349586,
+            "epoch_btjd": 2390.702131213141,
+            "halves": [
+              {
+                "frequency": 19.314791500749063,
+                "power": 0.5517531289333224,
+                "full_amplitude_mag": 0.003969615348552906,
+                "epoch_btjd": 2390.7029399154358
+              },
+              {
+                "frequency": 19.314791500749063,
+                "power": 0.5660952238448194,
+                "full_amplitude_mag": 0.004051189984675773,
+                "epoch_btjd": 2405.35330944964
+              }
+            ],
+            "sap": {
+              "frequency": 19.314791500749063,
+              "power": 0.385471399926001,
+              "full_amplitude_mag": 0.0035861785435095054,
+              "epoch_btjd": 2390.7021329940185
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 122832714,
+      "sector": 40,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0001/2283/2714/hlsp_tess-spoc_tess_phot_0000000122832714-s0040_tess_v1_lc.fits",
+      "sha256": "e37104fa8cdc416faf1925d818157b517c20fbb0d35abe4b363c7716705aef7b",
+      "tess_mag": 9.80259991,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.314871731589506,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314871731589506,
+            "power": 0.2694471728734899,
+            "full_amplitude_mag": 0.0009929992275226104,
+            "epoch_btjd": 2390.7017665482967,
+            "halves": [
+              {
+                "frequency": 19.314871731589506,
+                "power": 0.26365859860704954,
+                "full_amplitude_mag": 0.0009868587384379303,
+                "epoch_btjd": 2390.7026161431427
+              },
+              {
+                "frequency": 19.314871731589506,
+                "power": 0.28172497688755416,
+                "full_amplitude_mag": 0.001009945729990117,
+                "epoch_btjd": 2405.352846716536
+              }
+            ],
+            "sap": {
+              "frequency": 19.314871731589506,
+              "power": 0.13270032988559113,
+              "full_amplitude_mag": 0.0008883783228359904,
+              "epoch_btjd": 2390.701797248638
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.314871731589506,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314871731589506,
+            "power": 0.5928745414516362,
+            "full_amplitude_mag": 0.0019867655301887993,
+            "epoch_btjd": 2390.7018221236294,
+            "halves": [
+              {
+                "frequency": 19.314871731589506,
+                "power": 0.5909295276476592,
+                "full_amplitude_mag": 0.0019854448125737984,
+                "epoch_btjd": 2390.702645213094
+              },
+              {
+                "frequency": 19.314871731589506,
+                "power": 0.607432703629332,
+                "full_amplitude_mag": 0.002008465126990037,
+                "epoch_btjd": 2405.352918514811
+              }
+            ],
+            "sap": {
+              "frequency": 19.314871731589506,
+              "power": 0.3829888457817638,
+              "full_amplitude_mag": 0.001794598168815563,
+              "epoch_btjd": 2390.7018378508706
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.314871731589506,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314871731589506,
+            "power": 0.8467903099472496,
+            "full_amplitude_mag": 0.003974326584606295,
+            "epoch_btjd": 2390.701849895005,
+            "halves": [
+              {
+                "frequency": 19.314871731589506,
+                "power": 0.8516196396120254,
+                "full_amplitude_mag": 0.003982596143446755,
+                "epoch_btjd": 2390.702659619803
+              },
+              {
+                "frequency": 19.314871731589506,
+                "power": 0.858877217976732,
+                "full_amplitude_mag": 0.004005579511753827,
+                "epoch_btjd": 2405.352954720351
+              }
+            ],
+            "sap": {
+              "frequency": 19.314871731589506,
+              "power": 0.7101781568304054,
+              "full_amplitude_mag": 0.003607185399591261,
+              "epoch_btjd": 2390.701857851223
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 298732655,
+      "sector": 40,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0002/9873/2655/hlsp_tess-spoc_tess_phot_0000000298732655-s0040_tess_v1_lc.fits",
+      "sha256": "3fcd5f4bf12858aec44040060e3e2d48920e7fceba7e31e5794ca10618f2e980",
+      "tess_mag": 11.92409992,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.319262353660633,
+          "passed": false,
+          "screen": {
+            "frequency": 19.319262353660633,
+            "power": 0.03711624373880452,
+            "full_amplitude_mag": 0.0009746902968595235,
+            "epoch_btjd": 2390.7039344215787,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.319262353660633,
+          "passed": true,
+          "screen": {
+            "frequency": 19.319262353660633,
+            "power": 0.1355881059344448,
+            "full_amplitude_mag": 0.0019670683531566625,
+            "epoch_btjd": 2390.7041562885197,
+            "halves": [
+              {
+                "frequency": 19.319262353660633,
+                "power": 0.13051761271178747,
+                "full_amplitude_mag": 0.001957478977395325,
+                "epoch_btjd": 2390.7037302145873
+              },
+              {
+                "frequency": 19.319262353660633,
+                "power": 0.1419888382575388,
+                "full_amplitude_mag": 0.0019821127800539505,
+                "epoch_btjd": 2405.3531744939487
+              }
+            ],
+            "sap": {
+              "frequency": 19.319262353660633,
+              "power": 0.09598343621957578,
+              "full_amplitude_mag": 0.0018423550097492287,
+              "epoch_btjd": 2390.704186191827
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.319262353660633,
+          "passed": true,
+          "screen": {
+            "frequency": 19.319262353660633,
+            "power": 0.38655565999021035,
+            "full_amplitude_mag": 0.003952841774580131,
+            "epoch_btjd": 2390.704265691152,
+            "halves": [
+              {
+                "frequency": 19.319262353660633,
+                "power": 0.37903113586219866,
+                "full_amplitude_mag": 0.003953845580535689,
+                "epoch_btjd": 2390.7036278983405
+              },
+              {
+                "frequency": 19.319262353660633,
+                "power": 0.3997017519788808,
+                "full_amplitude_mag": 0.003975824791048612,
+                "epoch_btjd": 2405.353501485332
+              }
+            ],
+            "sap": {
+              "frequency": 19.319262353660633,
+              "power": 0.2998781068033158,
+              "full_amplitude_mag": 0.0037069649899292008,
+              "epoch_btjd": 2390.7042806872055
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 357721439,
+      "sector": 40,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0003/5772/1439/hlsp_tess-spoc_tess_phot_0000000357721439-s0040_tess_v1_lc.fits",
+      "sha256": "580a3855017487e8fc1df4e9884deaeb89edc3131b3040189f1ed8367b1fab8d",
+      "tess_mag": 12.42179966,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.31931683252126,
+          "passed": false,
+          "screen": {
+            "frequency": 19.31931683252126,
+            "power": 0.020504347080933544,
+            "full_amplitude_mag": 0.0009209934548302538,
+            "epoch_btjd": 2390.704984753896,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.31931683252126,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31931683252126,
+            "power": 0.08281498127013955,
+            "full_amplitude_mag": 0.00191373066793333,
+            "epoch_btjd": 2390.70505515516,
+            "halves": [
+              {
+                "frequency": 19.31931683252126,
+                "power": 0.07879928016064175,
+                "full_amplitude_mag": 0.001883931275903019,
+                "epoch_btjd": 2390.7041063344604
+              },
+              {
+                "frequency": 19.31931683252126,
+                "power": 0.08939602206721045,
+                "full_amplitude_mag": 0.001968945172069094,
+                "epoch_btjd": 2405.3545287784987
+              }
+            ],
+            "sap": {
+              "frequency": 19.31931683252126,
+              "power": 0.007866013213202707,
+              "full_amplitude_mag": 0.0015981567992071305,
+              "epoch_btjd": 2390.705027746396
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.314882234555164,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314882234555164,
+            "power": 0.27198221367232556,
+            "full_amplitude_mag": 0.0038997740049802566,
+            "epoch_btjd": 2390.701869644272,
+            "halves": [
+              {
+                "frequency": 19.314882234555164,
+                "power": 0.2675796731682742,
+                "full_amplitude_mag": 0.0038918335879048124,
+                "epoch_btjd": 2390.7026707837476
+              },
+              {
+                "frequency": 19.314882234555164,
+                "power": 0.281989853820469,
+                "full_amplitude_mag": 0.0039454056108161155,
+                "epoch_btjd": 2405.3529827003167
+              }
+            ],
+            "sap": {
+              "frequency": 19.314882234555164,
+              "power": 0.03188791206686231,
+              "full_amplitude_mag": 0.0032576323727523415,
+              "epoch_btjd": 2390.701848283462
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 267667467,
+      "sector": 40,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0002/6766/7467/hlsp_tess-spoc_tess_phot_0000000267667467-s0040_tess_v1_lc.fits",
+      "sha256": "630accf75525e762684176246644371805f043c1139d3099db08d5105f239dd1",
+      "tess_mag": 10.95610046,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.31475985661725,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31475985661725,
+            "power": 0.13466821191146808,
+            "full_amplitude_mag": 0.0010070578285822814,
+            "epoch_btjd": 2390.7020000674934,
+            "halves": [
+              {
+                "frequency": 19.31475985661725,
+                "power": 0.13539471305794476,
+                "full_amplitude_mag": 0.0010221358719440473,
+                "epoch_btjd": 2390.7027852335796
+              },
+              {
+                "frequency": 19.31475985661725,
+                "power": 0.13656860454587869,
+                "full_amplitude_mag": 0.0010014382675983425,
+                "epoch_btjd": 2405.3531929322994
+              }
+            ],
+            "sap": {
+              "frequency": 19.31475985661725,
+              "power": 0.02111101539499242,
+              "full_amplitude_mag": 0.0009224959425385883,
+              "epoch_btjd": 2390.7019892290164
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.31475985661725,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31475985661725,
+            "power": 0.37903733323497063,
+            "full_amplitude_mag": 0.0019997222477581506,
+            "epoch_btjd": 2390.7018142630045,
+            "halves": [
+              {
+                "frequency": 19.31475985661725,
+                "power": 0.3792123053536403,
+                "full_amplitude_mag": 0.0020202292283258106,
+                "epoch_btjd": 2390.7026265165755
+              },
+              {
+                "frequency": 19.31475985661725,
+                "power": 0.3867270528228429,
+                "full_amplitude_mag": 0.0019992931782136093,
+                "epoch_btjd": 2405.3529876102225
+              }
+            ],
+            "sap": {
+              "frequency": 19.31475985661725,
+              "power": 0.08073544544806416,
+              "full_amplitude_mag": 0.001862334946267199,
+              "epoch_btjd": 2390.7018058065114
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.31475985661725,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31475985661725,
+            "power": 0.7033276478146208,
+            "full_amplitude_mag": 0.003985986577947782,
+            "epoch_btjd": 2390.7017203767577,
+            "halves": [
+              {
+                "frequency": 19.31475985661725,
+                "power": 0.7060075342563653,
+                "full_amplitude_mag": 0.004017154062212614,
+                "epoch_btjd": 2390.7025457469044
+              },
+              {
+                "frequency": 19.31475985661725,
+                "power": 0.7153771859334932,
+                "full_amplitude_mag": 0.00399610171411673,
+                "epoch_btjd": 2405.3528847033795
+              }
+            ],
+            "sap": {
+              "frequency": 19.31475985661725,
+              "power": 0.2611779649808234,
+              "full_amplitude_mag": 0.00374296217853066,
+              "epoch_btjd": 2390.7017153932825
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 329349893,
+      "sector": 40,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0003/2934/9893/hlsp_tess-spoc_tess_phot_0000000329349893-s0040_tess_v1_lc.fits",
+      "sha256": "5b6a9871b1461472a65617a7d445f420f2e6a624b2c9b8593b3eefe421ba6c73",
+      "tess_mag": 10.95619965,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.314962540906052,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314962540906052,
+            "power": 0.12112076325893623,
+            "full_amplitude_mag": 0.0009494469136133171,
+            "epoch_btjd": 2390.702106586461,
+            "halves": [
+              {
+                "frequency": 19.314962540906052,
+                "power": 0.13032424858478175,
+                "full_amplitude_mag": 0.0009942869208326905,
+                "epoch_btjd": 2390.7021180820907
+              },
+              {
+                "frequency": 19.314962540906052,
+                "power": 0.1119600964503346,
+                "full_amplitude_mag": 0.0009038455217702074,
+                "epoch_btjd": 2405.353947356961
+              }
+            ],
+            "sap": {
+              "frequency": 19.314962540906052,
+              "power": 0.02157553996006289,
+              "full_amplitude_mag": 0.0008266665802816389,
+              "epoch_btjd": 2390.7020910141423
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.314962540906052,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314962540906052,
+            "power": 0.36514173330925964,
+            "full_amplitude_mag": 0.0019426346746211935,
+            "epoch_btjd": 2390.7018203670877,
+            "halves": [
+              {
+                "frequency": 19.314962540906052,
+                "power": 0.37514202561538385,
+                "full_amplitude_mag": 0.00199285202765806,
+                "epoch_btjd": 2390.7022139283195
+              },
+              {
+                "frequency": 19.314962540906052,
+                "power": 0.35677773494981974,
+                "full_amplitude_mag": 0.0018964453265404267,
+                "epoch_btjd": 2405.353253761937
+              }
+            ],
+            "sap": {
+              "frequency": 19.314962540906052,
+              "power": 0.08596221552928215,
+              "full_amplitude_mag": 0.001707591769852009,
+              "epoch_btjd": 2390.7018102446655
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.314962540906052,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314962540906052,
+            "power": 0.698497101071666,
+            "full_amplitude_mag": 0.0039306394220091564,
+            "epoch_btjd": 2390.701682117965,
+            "halves": [
+              {
+                "frequency": 19.314962540906052,
+                "power": 0.7048717190849377,
+                "full_amplitude_mag": 0.003990113328195364,
+                "epoch_btjd": 2390.7022616941144
+              },
+              {
+                "frequency": 19.314962540906052,
+                "power": 0.6994192929925389,
+                "full_amplitude_mag": 0.0038909457969022255,
+                "epoch_btjd": 2405.352931829048
+              }
+            ],
+            "sap": {
+              "frequency": 19.314962540906052,
+              "power": 0.2792841687891605,
+              "full_amplitude_mag": 0.0034704987829173657,
+              "epoch_btjd": 2390.7016765260596
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 47675947,
+      "sector": 40,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0000/4767/5947/hlsp_tess-spoc_tess_phot_0000000047675947-s0040_tess_v1_lc.fits",
+      "sha256": "c8f49aadd15f45eacef14b08bda94b8162230c9f791d3ac9a77f06fdd91cf894",
+      "tess_mag": 10.77950001,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.314831515492664,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314831515492664,
+            "power": 0.14390092800890922,
+            "full_amplitude_mag": 0.0010187320161246793,
+            "epoch_btjd": 2390.7017441203175,
+            "halves": [
+              {
+                "frequency": 19.314831515492664,
+                "power": 0.15156446702352844,
+                "full_amplitude_mag": 0.001058497728647446,
+                "epoch_btjd": 2390.7023767689807
+              },
+              {
+                "frequency": 19.314831515492664,
+                "power": 0.13801715959328092,
+                "full_amplitude_mag": 0.0009850038658481958,
+                "epoch_btjd": 2405.3530064929214
+              }
+            ],
+            "sap": {
+              "frequency": 19.314831515492664,
+              "power": 0.08860361305563753,
+              "full_amplitude_mag": 0.000923033243219293,
+              "epoch_btjd": 2390.7017429365847
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.314831515492664,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314831515492664,
+            "power": 0.39478320268244077,
+            "full_amplitude_mag": 0.002012124939316215,
+            "epoch_btjd": 2390.701645615054,
+            "halves": [
+              {
+                "frequency": 19.314831515492664,
+                "power": 0.40279466291388816,
+                "full_amplitude_mag": 0.0020570030258179007,
+                "epoch_btjd": 2390.7023666676996
+              },
+              {
+                "frequency": 19.314831515492664,
+                "power": 0.39312844876798503,
+                "full_amplitude_mag": 0.0019831055639459327,
+                "epoch_btjd": 2405.3528387654874
+              }
+            ],
+            "sap": {
+              "frequency": 19.314831515492664,
+              "power": 0.2760691545033867,
+              "full_amplitude_mag": 0.0018309055074905568,
+              "epoch_btjd": 2390.7016445905037
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.314831515492664,
+          "passed": true,
+          "screen": {
+            "frequency": 19.314831515492664,
+            "power": 0.715856283442512,
+            "full_amplitude_mag": 0.003999177801091988,
+            "epoch_btjd": 2390.701595431046,
+            "halves": [
+              {
+                "frequency": 19.314831515492664,
+                "power": 0.7230702676433357,
+                "full_amplitude_mag": 0.004054064865689115,
+                "epoch_btjd": 2390.7023613929728
+              },
+              {
+                "frequency": 19.314831515492664,
+                "power": 0.7216118756054408,
+                "full_amplitude_mag": 0.003979965127235734,
+                "epoch_btjd": 2405.3527557489815
+              }
+            ],
+            "sap": {
+              "frequency": 19.314831515492664,
+              "power": 0.5988969847259457,
+              "full_amplitude_mag": 0.003646880207159565,
+              "epoch_btjd": 2390.701594807283
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 356347577,
+      "sector": 40,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0003/5634/7577/hlsp_tess-spoc_tess_phot_0000000356347577-s0040_tess_v1_lc.fits",
+      "sha256": "d9c75098e42185a7c77c2712626c7460e5533f1674fc36ad57fa86a8dd6262ed",
+      "tess_mag": 12.60079956,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.31943487194785,
+          "passed": false,
+          "screen": {
+            "frequency": 19.31943487194785,
+            "power": 0.02520785903698534,
+            "full_amplitude_mag": 0.0010317922047150196,
+            "epoch_btjd": 2390.7052268108487,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.31943487194785,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31943487194785,
+            "power": 0.09040645646996706,
+            "full_amplitude_mag": 0.0020237559655585085,
+            "epoch_btjd": 2390.705141055637,
+            "halves": [
+              {
+                "frequency": 19.31943487194785,
+                "power": 0.10620907688044105,
+                "full_amplitude_mag": 0.0022301369645221863,
+                "epoch_btjd": 2390.7043522029558
+              },
+              {
+                "frequency": 19.31943487194785,
+                "power": 0.07716008424627548,
+                "full_amplitude_mag": 0.0018368943628807143,
+                "epoch_btjd": 2405.354579095393
+              }
+            ],
+            "sap": {
+              "frequency": 19.31943487194785,
+              "power": 0.0706457581812782,
+              "full_amplitude_mag": 0.0019672234987236177,
+              "epoch_btjd": 2390.7051460937123
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.31500023742572,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31500023742572,
+            "power": 0.27967500968370707,
+            "full_amplitude_mag": 0.00400779440720552,
+            "epoch_btjd": 2390.7019316616756,
+            "halves": [
+              {
+                "frequency": 19.31500023742572,
+                "power": 0.29827353582628663,
+                "full_amplitude_mag": 0.004221628363846329,
+                "epoch_btjd": 2390.7026672468814
+              },
+              {
+                "frequency": 19.31500023742572,
+                "power": 0.2659251659410857,
+                "full_amplitude_mag": 0.0038268470047121608,
+                "epoch_btjd": 2405.35293212492
+              }
+            ],
+            "sap": {
+              "frequency": 19.31500023742572,
+              "power": 0.23112388279905607,
+              "full_amplitude_mag": 0.00391751586322117,
+              "epoch_btjd": 2390.70193271664
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 329272632,
+      "sector": 40,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0040/target/0000/0003/2927/2632/hlsp_tess-spoc_tess_phot_0000000329272632-s0040_tess_v1_lc.fits",
+      "sha256": "0b5dac7acbddd055965c39601d7b9d4be6530660fe0f1b2a6a80033152d38c75",
+      "tess_mag": 10.89799976,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.319418430537272,
+          "passed": true,
+          "screen": {
+            "frequency": 19.319418430537272,
+            "power": 0.1438578429014949,
+            "full_amplitude_mag": 0.0010005961344985857,
+            "epoch_btjd": 2390.704507732159,
+            "halves": [
+              {
+                "frequency": 19.319418430537272,
+                "power": 0.12721063904177202,
+                "full_amplitude_mag": 0.0009618125031844763,
+                "epoch_btjd": 2390.7039678452898
+              },
+              {
+                "frequency": 19.319418430537272,
+                "power": 0.1642644441120432,
+                "full_amplitude_mag": 0.001044068261109088,
+                "epoch_btjd": 2405.353487747821
+              }
+            ],
+            "sap": {
+              "frequency": 19.319418430537272,
+              "power": 0.0747165959782204,
+              "full_amplitude_mag": 0.0009774231874004077,
+              "epoch_btjd": 2390.7045362119875
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.319418430537272,
+          "passed": true,
+          "screen": {
+            "frequency": 19.319418430537272,
+            "power": 0.39827679021742635,
+            "full_amplitude_mag": 0.0019921173325440256,
+            "epoch_btjd": 2390.704716869021,
+            "halves": [
+              {
+                "frequency": 19.319418430537272,
+                "power": 0.3768140648875309,
+                "full_amplitude_mag": 0.0019599952531258276,
+                "epoch_btjd": 2390.7039959221884
+              },
+              {
+                "frequency": 19.319418430537272,
+                "power": 0.427893591646379,
+                "full_amplitude_mag": 0.002039742920605347,
+                "epoch_btjd": 2405.35389490068
+              }
+            ],
+            "sap": {
+              "frequency": 19.319418430537272,
+              "power": 0.24342634828825238,
+              "full_amplitude_mag": 0.0019540632955713363,
+              "epoch_btjd": 2390.704731975102
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.31498380110694,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31498380110694,
+            "power": 0.7196075359562919,
+            "full_amplitude_mag": 0.003976095706279183,
+            "epoch_btjd": 2390.701577218875,
+            "halves": [
+              {
+                "frequency": 19.31498380110694,
+                "power": 0.7095014072762467,
+                "full_amplitude_mag": 0.0039545468888004835,
+                "epoch_btjd": 2390.702442739225
+              },
+              {
+                "frequency": 19.31498380110694,
+                "power": 0.7463861858825876,
+                "full_amplitude_mag": 0.004042627331223986,
+                "epoch_btjd": 2405.352554758431
+              }
+            ],
+            "sap": {
+              "frequency": 19.31498380110694,
+              "power": 0.5596256774089682,
+              "full_amplitude_mag": 0.0039086903651495905,
+              "epoch_btjd": 2390.701588774619
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 353152825,
+      "sector": 54,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0054/target/0000/0003/5315/2825/hlsp_tess-spoc_tess_phot_0000000353152825-s0054_tess_v1_lc.fits",
+      "sha256": "bf6eaf5aaa2968d0b257f87ad1d2a38266eed5e64e148ec478ce8b097a3ae5d5",
+      "tess_mag": 10.54220009,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.319057240016072,
+          "passed": false,
+          "screen": {
+            "frequency": 19.319057240016072,
+            "power": 0.0004769078958864505,
+            "full_amplitude_mag": 0.0011634399200563205,
+            "epoch_btjd": 2769.9503803976977,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.319057240016072,
+          "passed": false,
+          "screen": {
+            "frequency": 19.319057240016072,
+            "power": 0.0016396236045768538,
+            "full_amplitude_mag": 0.0021584782637779614,
+            "epoch_btjd": 2769.9503174331962,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.319057240016072,
+          "passed": false,
+          "screen": {
+            "frequency": 19.319057240016072,
+            "power": 0.0060303149604657765,
+            "full_amplitude_mag": 0.004148675992257123,
+            "epoch_btjd": 2769.950282119187,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 339048097,
+      "sector": 54,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0054/target/0000/0003/3904/8097/hlsp_tess-spoc_tess_phot_0000000339048097-s0054_tess_v1_lc.fits",
+      "sha256": "0618b44064ddcef86328b63b6f25737bf9b848adaea01a48ec9a60b65a08c345",
+      "tess_mag": 9.9052,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.31902596430868,
+          "passed": false,
+          "screen": {
+            "frequency": 19.31902596430868,
+            "power": 0.0002325419464286045,
+            "full_amplitude_mag": 0.0009736739681723424,
+            "epoch_btjd": 2769.9491176136644,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.31902596430868,
+          "passed": false,
+          "screen": {
+            "frequency": 19.31902596430868,
+            "power": 0.0009448720352386702,
+            "full_amplitude_mag": 0.0019632799200699513,
+            "epoch_btjd": 2769.949739152611,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.31902596430868,
+          "passed": false,
+          "screen": {
+            "frequency": 19.31902596430868,
+            "power": 0.0038153249331454534,
+            "full_amplitude_mag": 0.003950503120592656,
+            "epoch_btjd": 2769.9500452708617,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 369412863,
+      "sector": 54,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0054/target/0000/0003/6941/2863/hlsp_tess-spoc_tess_phot_0000000369412863-s0054_tess_v1_lc.fits",
+      "sha256": "9c9cd02c01a066d692d4cd139bc88bd03626005347c5c1cb5f766ee382394faa",
+      "tess_mag": 12.30980015,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.318979895821805,
+          "passed": false,
+          "screen": {
+            "frequency": 19.318979895821805,
+            "power": 0.022575949027965617,
+            "full_amplitude_mag": 0.001054074070340159,
+            "epoch_btjd": 2769.950898499089,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.318979895821805,
+          "passed": true,
+          "screen": {
+            "frequency": 19.318979895821805,
+            "power": 0.0801511676920192,
+            "full_amplitude_mag": 0.002047381242439442,
+            "epoch_btjd": 2769.950544937641,
+            "halves": [
+              {
+                "frequency": 19.318979895821805,
+                "power": 0.0799607837431905,
+                "full_amplitude_mag": 0.0020543620840111185,
+                "epoch_btjd": 2769.950530512085
+              },
+              {
+                "frequency": 19.318979895821805,
+                "power": 0.0804074454641696,
+                "full_amplitude_mag": 0.002040878762419274,
+                "epoch_btjd": 2783.564113515406
+              }
+            ],
+            "sap": {
+              "frequency": 19.318979895821805,
+              "power": 0.028137867432221852,
+              "full_amplitude_mag": 0.0018051452132084292,
+              "epoch_btjd": 2769.950774381125
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.318979895821805,
+          "passed": true,
+          "screen": {
+            "frequency": 19.318979895821805,
+            "power": 0.25281044600716274,
+            "full_amplitude_mag": 0.004036845107262901,
+            "epoch_btjd": 2769.9503603490225,
+            "halves": [
+              {
+                "frequency": 19.318979895821805,
+                "power": 0.25159214814851194,
+                "full_amplitude_mag": 0.004043638916045339,
+                "epoch_btjd": 2769.949999663185
+              },
+              {
+                "frequency": 19.318979895821805,
+                "power": 0.25508511022080443,
+                "full_amplitude_mag": 0.004037974995586605,
+                "epoch_btjd": 2783.5642634773694
+              }
+            ],
+            "sap": {
+              "frequency": 19.318979895821805,
+              "power": 0.10187523224746987,
+              "full_amplitude_mag": 0.003573869709589065,
+              "epoch_btjd": 2769.95047532105
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 355393463,
+      "sector": 54,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0054/target/0000/0003/5539/3463/hlsp_tess-spoc_tess_phot_0000000355393463-s0054_tess_v1_lc.fits",
+      "sha256": "797222ae6a74a6be761a169c775abf2dcdfc10183b031ae0d1d287ff9a8272f1",
+      "tess_mag": 12.1722002,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.31900123110303,
+          "passed": false,
+          "screen": {
+            "frequency": 19.31900123110303,
+            "power": 0.021272996357649832,
+            "full_amplitude_mag": 0.0010125420099573019,
+            "epoch_btjd": 2769.9517392031335,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.31900123110303,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31900123110303,
+            "power": 0.0780583477112468,
+            "full_amplitude_mag": 0.001999026121596393,
+            "epoch_btjd": 2769.9509765818393,
+            "halves": [
+              {
+                "frequency": 19.31900123110303,
+                "power": 0.07054926009931665,
+                "full_amplitude_mag": 0.0018968669027995466,
+                "epoch_btjd": 2769.9500689474453
+              },
+              {
+                "frequency": 19.31900123110303,
+                "power": 0.08771675251990625,
+                "full_amplitude_mag": 0.002123018282140967,
+                "epoch_btjd": 2783.565327707052
+              }
+            ],
+            "sap": {
+              "frequency": 19.31900123110303,
+              "power": 0.03575913730824172,
+              "full_amplitude_mag": 0.001661226580191545,
+              "epoch_btjd": 2769.951249125228
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.31900123110303,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31900123110303,
+            "power": 0.2513177232891321,
+            "full_amplitude_mag": 0.00398527940277499,
+            "epoch_btjd": 2769.9505894662093,
+            "halves": [
+              {
+                "frequency": 19.31900123110303,
+                "power": 0.24212568308790725,
+                "full_amplitude_mag": 0.0038926177482314084,
+                "epoch_btjd": 2769.9497734017145
+              },
+              {
+                "frequency": 19.31900123110303,
+                "power": 0.26538997686066446,
+                "full_amplitude_mag": 0.004115138396436294,
+                "epoch_btjd": 2783.5649018710533
+              }
+            ],
+            "sap": {
+              "frequency": 19.31900123110303,
+              "power": 0.13150737461172432,
+              "full_amplitude_mag": 0.0033586597924046423,
+              "epoch_btjd": 2769.9507181976505
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 284827442,
+      "sector": 54,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0054/target/0000/0002/8482/7442/hlsp_tess-spoc_tess_phot_0000000284827442-s0054_tess_v1_lc.fits",
+      "sha256": "d65e3e94254929e64b8c002b3cfeece3e0e2d6a3428f759f2b12bee0defb1955",
+      "tess_mag": 10.76679993,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.31415847415613,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31415847415613,
+            "power": 0.10790319474552118,
+            "full_amplitude_mag": 0.0010058878889785427,
+            "epoch_btjd": 2769.946772961785,
+            "halves": [
+              {
+                "frequency": 19.31415847415613,
+                "power": 0.10305300581631135,
+                "full_amplitude_mag": 0.0009766810997579596,
+                "epoch_btjd": 2769.9473290386745
+              },
+              {
+                "frequency": 19.31415847415613,
+                "power": 0.11289101069409703,
+                "full_amplitude_mag": 0.0010342786193681033,
+                "epoch_btjd": 2783.563275466264
+              }
+            ],
+            "sap": {
+              "frequency": 19.31415847415613,
+              "power": 0.051664941275171024,
+              "full_amplitude_mag": 0.0008240695308539929,
+              "epoch_btjd": 2769.9471053645398
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.31415847415613,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31415847415613,
+            "power": 0.3212780520703745,
+            "full_amplitude_mag": 0.001995019360132945,
+            "epoch_btjd": 2769.946600418553,
+            "halves": [
+              {
+                "frequency": 19.31415847415613,
+                "power": 0.3191763645251797,
+                "full_amplitude_mag": 0.0019740696015684506,
+                "epoch_btjd": 2769.947440920091
+              },
+              {
+                "frequency": 19.31415847415613,
+                "power": 0.32839702045198477,
+                "full_amplitude_mag": 0.002029140878949112,
+                "epoch_btjd": 2783.562851889412
+              }
+            ],
+            "sap": {
+              "frequency": 19.31415847415613,
+              "power": 0.18088432097309048,
+              "full_amplitude_mag": 0.00166092638038797,
+              "epoch_btjd": 2769.9467622914462
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.318926681509282,
+          "passed": true,
+          "screen": {
+            "frequency": 19.318926681509282,
+            "power": 0.6490175354730521,
+            "full_amplitude_mag": 0.003980963536780014,
+            "epoch_btjd": 2769.9497313529023,
+            "halves": [
+              {
+                "frequency": 19.318926681509282,
+                "power": 0.6539274099821462,
+                "full_amplitude_mag": 0.003971687680055546,
+                "epoch_btjd": 2769.9488087392892
+              },
+              {
+                "frequency": 19.318926681509282,
+                "power": 0.6578616090871372,
+                "full_amplitude_mag": 0.004027897353648354,
+                "epoch_btjd": 2783.5641049200563
+              }
+            ],
+            "sap": {
+              "frequency": 19.318926681509282,
+              "power": 0.4691028563498616,
+              "full_amplitude_mag": 0.003339760136941152,
+              "epoch_btjd": 2769.9498201059773
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 368695243,
+      "sector": 54,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0054/target/0000/0003/6869/5243/hlsp_tess-spoc_tess_phot_0000000368695243-s0054_tess_v1_lc.fits",
+      "sha256": "77ab53b92ededa25c9e5bc7af4e6fc4eabb0c66e0cc03ac5bb8765dc21a04f4d",
+      "tess_mag": 9.64554977,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.31898983856059,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31898983856059,
+            "power": 0.2211985900326884,
+            "full_amplitude_mag": 0.0009586753649014758,
+            "epoch_btjd": 2769.950469397244,
+            "halves": [
+              {
+                "frequency": 19.31898983856059,
+                "power": 0.22816951483884604,
+                "full_amplitude_mag": 0.0009663610490975729,
+                "epoch_btjd": 2769.9498220478995
+              },
+              {
+                "frequency": 19.31898983856059,
+                "power": 0.21725994910649654,
+                "full_amplitude_mag": 0.0009569302196364103,
+                "epoch_btjd": 2783.5646562280704
+              }
+            ],
+            "sap": {
+              "frequency": 19.31898983856059,
+              "power": 0.006963059497004696,
+              "full_amplitude_mag": 0.0007976543303104417,
+              "epoch_btjd": 2769.9506692025802
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.31898983856059,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31898983856059,
+            "power": 0.5391049516629511,
+            "full_amplitude_mag": 0.0019537392325655475,
+            "epoch_btjd": 2769.950335955347,
+            "halves": [
+              {
+                "frequency": 19.31898983856059,
+                "power": 0.5490793671364166,
+                "full_amplitude_mag": 0.0019649628586288323,
+                "epoch_btjd": 2769.949654652095
+              },
+              {
+                "frequency": 19.31898983856059,
+                "power": 0.5366775187717543,
+                "full_amplitude_mag": 0.0019557189182038306,
+                "epoch_btjd": 2783.5645526720127
+              }
+            ],
+            "sap": {
+              "frequency": 19.31898983856059,
+              "power": 0.02871589701701558,
+              "full_amplitude_mag": 0.0016380785510368464,
+              "epoch_btjd": 2769.950432198365
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.31898983856059,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31898983856059,
+            "power": 0.8217432421838406,
+            "full_amplitude_mag": 0.003944126744289792,
+            "epoch_btjd": 2769.950271089805,
+            "halves": [
+              {
+                "frequency": 19.31898983856059,
+                "power": 0.8304101464131913,
+                "full_amplitude_mag": 0.00396264552038743,
+                "epoch_btjd": 2769.9495730142316
+              },
+              {
+                "frequency": 19.31898983856059,
+                "power": 0.8247902727198699,
+                "full_amplitude_mag": 0.003953406428596215,
+                "epoch_btjd": 2783.564502542764
+              }
+            ],
+            "sap": {
+              "frequency": 19.31898983856059,
+              "power": 0.1082060934215145,
+              "full_amplitude_mag": 0.0033199119989500616,
+              "epoch_btjd": 2769.9503183215306
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 380149386,
+      "sector": 54,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0054/target/0000/0003/8014/9386/hlsp_tess-spoc_tess_phot_0000000380149386-s0054_tess_v1_lc.fits",
+      "sha256": "bf88c9ce3448a4c5ba67101c0e773b21eea5b4ccc6c1997e695424be139dd55d",
+      "tess_mag": 9.60342979,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.318925482774453,
+          "passed": true,
+          "screen": {
+            "frequency": 19.318925482774453,
+            "power": 0.27030322010866825,
+            "full_amplitude_mag": 0.0010415961895233804,
+            "epoch_btjd": 2769.949700887927,
+            "halves": [
+              {
+                "frequency": 19.318925482774453,
+                "power": 0.2919425928898464,
+                "full_amplitude_mag": 0.0010896580732736793,
+                "epoch_btjd": 2769.9493334407134
+              },
+              {
+                "frequency": 19.318925482774453,
+                "power": 0.2521588416604247,
+                "full_amplitude_mag": 0.000998870034320308,
+                "epoch_btjd": 2783.5636684122333
+              }
+            ],
+            "sap": {
+              "frequency": 19.318925482774453,
+              "power": 0.14555518708792325,
+              "full_amplitude_mag": 0.000888488232408927,
+              "epoch_btjd": 2769.949928125985
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.318925482774453,
+          "passed": true,
+          "screen": {
+            "frequency": 19.318925482774453,
+            "power": 0.5848393619051506,
+            "full_amplitude_mag": 0.0020370442636475114,
+            "epoch_btjd": 2769.9497166729,
+            "halves": [
+              {
+                "frequency": 19.318925482774453,
+                "power": 0.6020450249981715,
+                "full_amplitude_mag": 0.002088196608525407,
+                "epoch_btjd": 2769.9491821850634
+              },
+              {
+                "frequency": 19.318925482774453,
+                "power": 0.5740492940336357,
+                "full_amplitude_mag": 0.001997381344347352,
+                "epoch_btjd": 2783.563830830247
+              }
+            ],
+            "sap": {
+              "frequency": 19.318925482774453,
+              "power": 0.3989627393705058,
+              "full_amplitude_mag": 0.0017564272980601639,
+              "epoch_btjd": 2769.9498317892594
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.318925482774453,
+          "passed": true,
+          "screen": {
+            "frequency": 19.318925482774453,
+            "power": 0.8424394113385719,
+            "full_amplitude_mag": 0.0040280169491396095,
+            "epoch_btjd": 2769.949724836549,
+            "halves": [
+              {
+                "frequency": 19.318925482774453,
+                "power": 0.8519630776753835,
+                "full_amplitude_mag": 0.0040859091983745915,
+                "epoch_btjd": 2769.9491015120548
+              },
+              {
+                "frequency": 19.318925482774453,
+                "power": 0.8428458435028762,
+                "full_amplitude_mag": 0.003995055924855866,
+                "epoch_btjd": 2783.5639120444102
+              }
+            ],
+            "sap": {
+              "frequency": 19.318925482774453,
+              "power": 0.7211340512551928,
+              "full_amplitude_mag": 0.003492669124684365,
+              "epoch_btjd": 2769.94978277546
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 374756092,
+      "sector": 54,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0054/target/0000/0003/7475/6092/hlsp_tess-spoc_tess_phot_0000000374756092-s0054_tess_v1_lc.fits",
+      "sha256": "ce6a6e7740933f2077896a6f0088f2c690ba83b0b11c82f965e70dc84d86809f",
+      "tess_mag": 11.69279957,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.31892896248882,
+          "passed": false,
+          "screen": {
+            "frequency": 19.31892896248882,
+            "power": 0.017187571990001097,
+            "full_amplitude_mag": 0.0009252982077310428,
+            "epoch_btjd": 2769.950417656933,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.31892896248882,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31892896248882,
+            "power": 0.06999396154013526,
+            "full_amplitude_mag": 0.0019198943015134745,
+            "epoch_btjd": 2769.950165038737,
+            "halves": [
+              {
+                "frequency": 19.31892896248882,
+                "power": 0.10272089389585026,
+                "full_amplitude_mag": 0.0019746166298615694,
+                "epoch_btjd": 2769.9498290805195
+              },
+              {
+                "frequency": 19.31892896248882,
+                "power": 0.055819075552740946,
+                "full_amplitude_mag": 0.0018713214742781378,
+                "epoch_btjd": 2783.564090592664
+              }
+            ],
+            "sap": {
+              "frequency": 19.31892896248882,
+              "power": 0.010576890795698419,
+              "full_amplitude_mag": 0.0015294134328168942,
+              "epoch_btjd": 2769.9504804256526
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.31892896248882,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31892896248882,
+            "power": 0.23759710439201573,
+            "full_amplitude_mag": 0.003910123694891348,
+            "epoch_btjd": 2769.95004550072,
+            "halves": [
+              {
+                "frequency": 19.31892896248882,
+                "power": 0.31606311141836957,
+                "full_amplitude_mag": 0.003969429135938427,
+                "epoch_btjd": 2769.9495192051486
+              },
+              {
+                "frequency": 19.31892896248882,
+                "power": 0.2016506952079567,
+                "full_amplitude_mag": 0.003868800945112956,
+                "epoch_btjd": 2783.564141419039
+              }
+            ],
+            "sap": {
+              "frequency": 19.31892896248882,
+              "power": 0.04348034492214836,
+              "full_amplitude_mag": 0.003154393052408568,
+              "epoch_btjd": 2769.950196851325
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 407863856,
+      "sector": 54,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0054/target/0000/0004/0786/3856/hlsp_tess-spoc_tess_phot_0000000407863856-s0054_tess_v1_lc.fits",
+      "sha256": "a4ac50086c9e4af00b639b93901b1beef623b203e3917c6aa6a0969fc14d41e9",
+      "tess_mag": 9.40439987,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.318861067414414,
+          "passed": true,
+          "screen": {
+            "frequency": 19.318861067414414,
+            "power": 0.3111498447440821,
+            "full_amplitude_mag": 0.0009820315860022077,
+            "epoch_btjd": 2769.949492151424,
+            "halves": [
+              {
+                "frequency": 19.318861067414414,
+                "power": 0.27419011191247017,
+                "full_amplitude_mag": 0.0009623394146549516,
+                "epoch_btjd": 2769.948868566674
+              },
+              {
+                "frequency": 19.318861067414414,
+                "power": 0.35254466706005233,
+                "full_amplitude_mag": 0.001003225786765129,
+                "epoch_btjd": 2783.563648400362
+              }
+            ],
+            "sap": {
+              "frequency": 19.318861067414414,
+              "power": 0.09593899874011466,
+              "full_amplitude_mag": 0.000869414951659339,
+              "epoch_btjd": 2769.9495580737093
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.318861067414414,
+          "passed": true,
+          "screen": {
+            "frequency": 19.318861067414414,
+            "power": 0.6441603669049818,
+            "full_amplitude_mag": 0.0019776055659471033,
+            "epoch_btjd": 2769.9495223646077,
+            "halves": [
+              {
+                "frequency": 19.318861067414414,
+                "power": 0.6100122706872231,
+                "full_amplitude_mag": 0.0019613529746357076,
+                "epoch_btjd": 2769.9488432102553
+              },
+              {
+                "frequency": 19.318861067414414,
+                "power": 0.6835849462699476,
+                "full_amplitude_mag": 0.002002066581465342,
+                "epoch_btjd": 2783.5637364436016
+              }
+            ],
+            "sap": {
+              "frequency": 19.318861067414414,
+              "power": 0.3032433947616188,
+              "full_amplitude_mag": 0.0017634771583282917,
+              "epoch_btjd": 2769.9495550789784
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.318861067414414,
+          "passed": true,
+          "screen": {
+            "frequency": 19.318861067414414,
+            "power": 0.8743138437699766,
+            "full_amplitude_mag": 0.0039687870276067915,
+            "epoch_btjd": 2769.9495373163954,
+            "halves": [
+              {
+                "frequency": 19.318861067414414,
+                "power": 0.8630689890788876,
+                "full_amplitude_mag": 0.003959407271524315,
+                "epoch_btjd": 2769.948830884454
+              },
+              {
+                "frequency": 19.318861067414414,
+                "power": 0.8947804546857899,
+                "full_amplitude_mag": 0.003999934200099233,
+                "epoch_btjd": 2783.5637806072937
+              }
+            ],
+            "sap": {
+              "frequency": 19.318861067414414,
+              "power": 0.635610852994936,
+              "full_amplitude_mag": 0.00355172006166224,
+              "epoch_btjd": 2769.9495536125896
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 68467975,
+      "sector": 54,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0054/target/0000/0000/6846/7975/hlsp_tess-spoc_tess_phot_0000000068467975-s0054_tess_v1_lc.fits",
+      "sha256": "ce188bc6ce6be2a4e42bf5438e20c7f2f934509c8163062a5a08b33cc3ed38bd",
+      "tess_mag": 10.48630047,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.3180336557497,
+          "passed": false,
+          "screen": {
+            "frequency": 19.3180336557497,
+            "power": 0.0025929182523303238,
+            "full_amplitude_mag": 0.0010384256441161896,
+            "epoch_btjd": 2769.949563389429,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.3180336557497,
+          "passed": false,
+          "screen": {
+            "frequency": 19.3180336557497,
+            "power": 0.009905414755099842,
+            "full_amplitude_mag": 0.002037249964508195,
+            "epoch_btjd": 2769.9496492159733,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.3180336557497,
+          "passed": false,
+          "screen": {
+            "frequency": 19.3180336557497,
+            "power": 0.03775976384180871,
+            "full_amplitude_mag": 0.004035422522692751,
+            "epoch_btjd": 2769.9496933938353,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 360407146,
+      "sector": 54,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0054/target/0000/0003/6040/7146/hlsp_tess-spoc_tess_phot_0000000360407146-s0054_tess_v1_lc.fits",
+      "sha256": "f7cdc8b6bb64e5db11def15fee6df56533b4eca1823e276d3a59e9f3f11cb494",
+      "tess_mag": 10.56669998,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.31412917486891,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31412917486891,
+            "power": 0.1365486796291537,
+            "full_amplitude_mag": 0.000979880722785477,
+            "epoch_btjd": 2769.9467896528013,
+            "halves": [
+              {
+                "frequency": 19.31412917486891,
+                "power": 0.13091678844785676,
+                "full_amplitude_mag": 0.000968708072671284,
+                "epoch_btjd": 2769.9474618525196
+              },
+              {
+                "frequency": 19.31412917486891,
+                "power": 0.14428222165606902,
+                "full_amplitude_mag": 0.0009974519740466958,
+                "epoch_btjd": 2783.563110842013
+              }
+            ],
+            "sap": {
+              "frequency": 19.31412917486891,
+              "power": 0.06078345633701065,
+              "full_amplitude_mag": 0.0008266691162718762,
+              "epoch_btjd": 2769.9469919993458
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.31412917486891,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31412917486891,
+            "power": 0.3882352563529247,
+            "full_amplitude_mag": 0.0019701012414300154,
+            "epoch_btjd": 2769.9468316487137,
+            "halves": [
+              {
+                "frequency": 19.31412917486891,
+                "power": 0.3824059768877473,
+                "full_amplitude_mag": 0.001965884901631763,
+                "epoch_btjd": 2769.9476785681177
+              },
+              {
+                "frequency": 19.31412917486891,
+                "power": 0.4024930420556615,
+                "full_amplitude_mag": 0.0019950281190021634,
+                "epoch_btjd": 2783.562970979451
+              }
+            ],
+            "sap": {
+              "frequency": 19.31412917486891,
+              "power": 0.21168385707273807,
+              "full_amplitude_mag": 0.0016864407980137844,
+              "epoch_btjd": 2769.9469314346616
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.31889737246214,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31889737246214,
+            "power": 0.7156256565946647,
+            "full_amplitude_mag": 0.003961691617300522,
+            "epoch_btjd": 2769.9500572540214,
+            "halves": [
+              {
+                "frequency": 19.31889737246214,
+                "power": 0.7154063690125348,
+                "full_amplitude_mag": 0.003966160549969585,
+                "epoch_btjd": 2769.949292943241
+              },
+              {
+                "frequency": 19.31889737246214,
+                "power": 0.728237669889925,
+                "full_amplitude_mag": 0.003991238299329943,
+                "epoch_btjd": 2783.5644307054777
+              }
+            ],
+            "sap": {
+              "frequency": 19.31889737246214,
+              "power": 0.5217280009664178,
+              "full_amplitude_mag": 0.0034145364521783387,
+              "epoch_btjd": 2769.950111695533
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 435662641,
+      "sector": 54,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0054/target/0000/0004/3566/2641/hlsp_tess-spoc_tess_phot_0000000435662641-s0054_tess_v1_lc.fits",
+      "sha256": "31f85abb14918fc68f97fff7e69b340b8b4acf07f0dc4bc071d8685bbaa3df25",
+      "tess_mag": 11.75030041,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.318837975674164,
+          "passed": false,
+          "screen": {
+            "frequency": 19.318837975674164,
+            "power": 0.03993060284143822,
+            "full_amplitude_mag": 0.000985956150610852,
+            "epoch_btjd": 2769.950033413851,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.318837975674164,
+          "passed": true,
+          "screen": {
+            "frequency": 19.318837975674164,
+            "power": 0.14384823073910033,
+            "full_amplitude_mag": 0.001981273593604766,
+            "epoch_btjd": 2769.9498406016146,
+            "halves": [
+              {
+                "frequency": 19.318837975674164,
+                "power": 0.14929795326177528,
+                "full_amplitude_mag": 0.0020579165407119213,
+                "epoch_btjd": 2769.949644213823
+              },
+              {
+                "frequency": 19.318837975674164,
+                "power": 0.13903896776321478,
+                "full_amplitude_mag": 0.0019117024432531839,
+                "epoch_btjd": 2783.563692617999
+              }
+            ],
+            "sap": {
+              "frequency": 19.318837975674164,
+              "power": 0.09526061314045954,
+              "full_amplitude_mag": 0.0018463941781871555,
+              "epoch_btjd": 2769.9500807363816
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.318837975674164,
+          "passed": true,
+          "screen": {
+            "frequency": 19.318837975674164,
+            "power": 0.40285719094156697,
+            "full_amplitude_mag": 0.003972693842049581,
+            "epoch_btjd": 2769.949744902422,
+            "halves": [
+              {
+                "frequency": 19.318837975674164,
+                "power": 0.40501140754315235,
+                "full_amplitude_mag": 0.0040525840360665,
+                "epoch_btjd": 2769.9493091417457
+              },
+              {
+                "frequency": 19.318837975674164,
+                "power": 0.4032603840535806,
+                "full_amplitude_mag": 0.003909287426854625,
+                "epoch_btjd": 2783.5638189387473
+              }
+            ],
+            "sap": {
+              "frequency": 19.318837975674164,
+              "power": 0.3015712530599174,
+              "full_amplitude_mag": 0.0037410819063360824,
+              "epoch_btjd": 2769.949862368718
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 120524219,
+      "sector": 69,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0069/target/0000/0001/2052/4219/hlsp_tess-spoc_tess_phot_0000000120524219-s0069_tess_v1_lc.fits",
+      "sha256": "edcfb23816567af2c6c22321b3b2fe43ad2ec52c9f508a55a6c3b94b8364e8cc",
+      "tess_mag": 12.3416996,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.317191598669766,
+          "passed": false,
+          "screen": {
+            "frequency": 19.317191598669766,
+            "power": 0.011380685964210345,
+            "full_amplitude_mag": 0.0009515134410736285,
+            "epoch_btjd": 3182.399786061427,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.317191598669766,
+          "passed": false,
+          "screen": {
+            "frequency": 19.317191598669766,
+            "power": 0.046160675596752146,
+            "full_amplitude_mag": 0.0019509289978631558,
+            "epoch_btjd": 3182.399994369808,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.317191598669766,
+          "passed": true,
+          "screen": {
+            "frequency": 19.317191598669766,
+            "power": 0.16558680495169376,
+            "full_amplitude_mag": 0.00395062976029179,
+            "epoch_btjd": 3182.4000947067107,
+            "halves": [
+              {
+                "frequency": 19.317191598669766,
+                "power": 0.1625361770027389,
+                "full_amplitude_mag": 0.0039048604008260334,
+                "epoch_btjd": 3182.4000281098374
+              },
+              {
+                "frequency": 19.317191598669766,
+                "power": 0.1684738336933338,
+                "full_amplitude_mag": 0.003993611948272597,
+                "epoch_btjd": 3195.4972978178034
+              }
+            ],
+            "sap": {
+              "frequency": 19.317191598669766,
+              "power": 0.11833704782053016,
+              "full_amplitude_mag": 0.0038791605776547886,
+              "epoch_btjd": 3182.4000776248895
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 156002114,
+      "sector": 69,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0069/target/0000/0001/5600/2114/hlsp_tess-spoc_tess_phot_0000000156002114-s0069_tess_v1_lc.fits",
+      "sha256": "537d7e9ef1d369022bfb3fce075dd949a69a189edaad182ad9f3c2553e7e9d82",
+      "tess_mag": 12.97819996,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.308635424304303,
+          "passed": false,
+          "screen": {
+            "frequency": 19.308635424304303,
+            "power": 0.0041384525097332495,
+            "full_amplitude_mag": 0.0008869640118103786,
+            "epoch_btjd": 3182.3972588870733,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.31386901443755,
+          "passed": false,
+          "screen": {
+            "frequency": 19.31386901443755,
+            "power": 0.017932247147811064,
+            "full_amplitude_mag": 0.0018590374611109572,
+            "epoch_btjd": 3182.398669112365,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.31386901443755,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31386901443755,
+            "power": 0.07188954116006223,
+            "full_amplitude_mag": 0.0038304568322282584,
+            "epoch_btjd": 3182.398119555115,
+            "halves": [
+              {
+                "frequency": 19.31386901443755,
+                "power": 0.08506686117589518,
+                "full_amplitude_mag": 0.004199882482021105,
+                "epoch_btjd": 3182.398798866597
+              },
+              {
+                "frequency": 19.31386901443755,
+                "power": 0.061461485596167,
+                "full_amplitude_mag": 0.003515368133027365,
+                "epoch_btjd": 3195.444977115811
+              }
+            ],
+            "sap": {
+              "frequency": 19.31386901443755,
+              "power": 0.06823616118351229,
+              "full_amplitude_mag": 0.003783199719542706,
+              "epoch_btjd": 3182.3980832229017
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 101964118,
+      "sector": 69,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0069/target/0000/0001/0196/4118/hlsp_tess-spoc_tess_phot_0000000101964118-s0069_tess_v1_lc.fits",
+      "sha256": "30b55d078492079cb9b77b1b38f92b158e9c360baf3f521de09108bf9cfab7f2",
+      "tess_mag": 12.68159962,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.315817149595887,
+          "passed": false,
+          "screen": {
+            "frequency": 19.315817149595887,
+            "power": 0.006913735926168234,
+            "full_amplitude_mag": 0.0008883365357190509,
+            "epoch_btjd": 3182.3994932846167,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.315817149595887,
+          "passed": false,
+          "screen": {
+            "frequency": 19.315817149595887,
+            "power": 0.030390378483627956,
+            "full_amplitude_mag": 0.001884945546262645,
+            "epoch_btjd": 3182.3990969531933,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.315817149595887,
+          "passed": true,
+          "screen": {
+            "frequency": 19.315817149595887,
+            "power": 0.11727873200156168,
+            "full_amplitude_mag": 0.0038810737985654825,
+            "epoch_btjd": 3182.398915579804,
+            "halves": [
+              {
+                "frequency": 19.315817149595887,
+                "power": 0.1307602189680825,
+                "full_amplitude_mag": 0.004114973515204688,
+                "epoch_btjd": 3182.399099579662
+              },
+              {
+                "frequency": 19.315817149595887,
+                "power": 0.10532522038587179,
+                "full_amplitude_mag": 0.003663562300394942,
+                "epoch_btjd": 3195.4450235148056
+              }
+            ],
+            "sap": {
+              "frequency": 19.315817149595887,
+              "power": 0.09077658233791751,
+              "full_amplitude_mag": 0.0038555629738154006,
+              "epoch_btjd": 3182.3989886277295
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 101992870,
+      "sector": 69,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0069/target/0000/0001/0199/2870/hlsp_tess-spoc_tess_phot_0000000101992870-s0069_tess_v1_lc.fits",
+      "sha256": "e8835b92f636d8f597c1c8c703d889645c6f43a639f0f47d204c26c16afad82c",
+      "tess_mag": 12.55290031,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.321114036128936,
+          "passed": false,
+          "screen": {
+            "frequency": 19.321114036128936,
+            "power": 0.010816566722584537,
+            "full_amplitude_mag": 0.001061930062771622,
+            "epoch_btjd": 3182.402181068852,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.321114036128936,
+          "passed": false,
+          "screen": {
+            "frequency": 19.321114036128936,
+            "power": 0.03894801228643939,
+            "full_amplitude_mag": 0.00204443077409022,
+            "epoch_btjd": 3182.402086154225,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.3158158067408,
+          "passed": true,
+          "screen": {
+            "frequency": 19.3158158067408,
+            "power": 0.13464418267740233,
+            "full_amplitude_mag": 0.004010487236707763,
+            "epoch_btjd": 3182.398777109877,
+            "halves": [
+              {
+                "frequency": 19.3158158067408,
+                "power": 0.12995251703770663,
+                "full_amplitude_mag": 0.0039437481610844274,
+                "epoch_btjd": 3182.3995889532493
+              },
+              {
+                "frequency": 19.3158158067408,
+                "power": 0.1416063311163487,
+                "full_amplitude_mag": 0.004106994750474935,
+                "epoch_btjd": 3195.4443461039687
+              }
+            ],
+            "sap": {
+              "frequency": 19.3158158067408,
+              "power": 0.12660486569511487,
+              "full_amplitude_mag": 0.0039651751038167395,
+              "epoch_btjd": 3182.3988153450496
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 80509933,
+      "sector": 69,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0069/target/0000/0000/8050/9933/hlsp_tess-spoc_tess_phot_0000000080509933-s0069_tess_v1_lc.fits",
+      "sha256": "83f3a18b6d5ed12d98e2de44d7923eab97dec95167da8b6ae92460ad7734f822",
+      "tess_mag": 11.18830013,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.31588844885175,
+          "passed": false,
+          "screen": {
+            "frequency": 19.31588844885175,
+            "power": 0.046567440639019464,
+            "full_amplitude_mag": 0.0010020894505253521,
+            "epoch_btjd": 3182.3990779286455,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.31588844885175,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31588844885175,
+            "power": 0.16288967600182816,
+            "full_amplitude_mag": 0.002000547573619541,
+            "epoch_btjd": 3182.398934570401,
+            "halves": [
+              {
+                "frequency": 19.31588844885175,
+                "power": 0.16267375976428647,
+                "full_amplitude_mag": 0.001979966759061637,
+                "epoch_btjd": 3182.399407066328
+              },
+              {
+                "frequency": 19.31588844885175,
+                "power": 0.16406714467193773,
+                "full_amplitude_mag": 0.0020256936874484856,
+                "epoch_btjd": 3195.444753705956
+              }
+            ],
+            "sap": {
+              "frequency": 19.31588844885175,
+              "power": 0.14576410007357338,
+              "full_amplitude_mag": 0.001987266761021637,
+              "epoch_btjd": 3182.398950868679
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.31588844885175,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31588844885175,
+            "power": 0.4369373861741339,
+            "full_amplitude_mag": 0.0039978481857892165,
+            "epoch_btjd": 3182.398862705445,
+            "halves": [
+              {
+                "frequency": 19.31588844885175,
+                "power": 0.4397740328889316,
+                "full_amplitude_mag": 0.003979098665830117,
+                "epoch_btjd": 3182.3992922306497
+              },
+              {
+                "frequency": 19.31588844885175,
+                "power": 0.4365051828949947,
+                "full_amplitude_mag": 0.004025214738883912,
+                "epoch_btjd": 3195.4447169134974
+              }
+            ],
+            "sap": {
+              "frequency": 19.31588844885175,
+              "power": 0.4061710460672726,
+              "full_amplitude_mag": 0.003981408568190359,
+              "epoch_btjd": 3182.3988706591795
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 117875949,
+      "sector": 69,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0069/target/0000/0001/1787/5949/hlsp_tess-spoc_tess_phot_0000000117875949-s0069_tess_v1_lc.fits",
+      "sha256": "7f9dc56ef3fc261a9589151b3786127199f9b9a59b1bb8b0006c159c90c2b451",
+      "tess_mag": 10.41759968,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.317446783165416,
+          "passed": true,
+          "screen": {
+            "frequency": 19.317446783165416,
+            "power": 0.10027746170384849,
+            "full_amplitude_mag": 0.0009808462248111255,
+            "epoch_btjd": 3182.400053434054,
+            "halves": [
+              {
+                "frequency": 19.317446783165416,
+                "power": 0.10225133739527652,
+                "full_amplitude_mag": 0.0009797734908306213,
+                "epoch_btjd": 3182.3999325436434
+              },
+              {
+                "frequency": 19.317446783165416,
+                "power": 0.09857579609445914,
+                "full_amplitude_mag": 0.0009821235620714722,
+                "epoch_btjd": 3195.393601976203
+              }
+            ],
+            "sap": {
+              "frequency": 19.317446783165416,
+              "power": 0.055892684170919193,
+              "full_amplitude_mag": 0.0009698665283417758,
+              "epoch_btjd": 3182.4000851075393
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.317446783165416,
+          "passed": true,
+          "screen": {
+            "frequency": 19.317446783165416,
+            "power": 0.3124182922184407,
+            "full_amplitude_mag": 0.0019805746073590855,
+            "epoch_btjd": 3182.4001134958075,
+            "halves": [
+              {
+                "frequency": 19.317446783165416,
+                "power": 0.3174094928761151,
+                "full_amplitude_mag": 0.0019797040410825203,
+                "epoch_btjd": 3182.399974599941
+              },
+              {
+                "frequency": 19.317446783165416,
+                "power": 0.308113152244111,
+                "full_amplitude_mag": 0.0019819894959840333,
+                "epoch_btjd": 3195.3936791020647
+              }
+            ],
+            "sap": {
+              "frequency": 19.317446783165416,
+              "power": 0.1959422824986471,
+              "full_amplitude_mag": 0.0019678747681469815,
+              "epoch_btjd": 3182.4001293869574
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.317446783165416,
+          "passed": true,
+          "screen": {
+            "frequency": 19.317446783165416,
+            "power": 0.6471204129305826,
+            "full_amplitude_mag": 0.003980114132560416,
+            "epoch_btjd": 3182.4001430982667,
+            "halves": [
+              {
+                "frequency": 19.317446783165416,
+                "power": 0.6526428534999344,
+                "full_amplitude_mag": 0.003979608175066679,
+                "epoch_btjd": 3182.399995308137
+              },
+              {
+                "frequency": 19.317446783165416,
+                "power": 0.6424686951246111,
+                "full_amplitude_mag": 0.003981854837697274,
+                "epoch_btjd": 3195.3937171475586
+              }
+            ],
+            "sap": {
+              "frequency": 19.317446783165416,
+              "power": 0.4970911106701435,
+              "full_amplitude_mag": 0.00396395668279885,
+              "epoch_btjd": 3182.4001510559337
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 322064306,
+      "sector": 69,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0069/target/0000/0003/2206/4306/hlsp_tess-spoc_tess_phot_0000000322064306-s0069_tess_v1_lc.fits",
+      "sha256": "a9f4c45f2501502fb42889cbb12df72abb9bdb4211a2a567daca7827a5512044",
+      "tess_mag": 11.5909996,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.315909925174246,
+          "passed": false,
+          "screen": {
+            "frequency": 19.315909925174246,
+            "power": 0.022881715368751804,
+            "full_amplitude_mag": 0.000871910766249011,
+            "epoch_btjd": 3182.398744603602,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.315909925174246,
+          "passed": true,
+          "screen": {
+            "frequency": 19.315909925174246,
+            "power": 0.09728775793944823,
+            "full_amplitude_mag": 0.001870613829281347,
+            "epoch_btjd": 3182.3986796688196,
+            "halves": [
+              {
+                "frequency": 19.315909925174246,
+                "power": 0.09668853495828088,
+                "full_amplitude_mag": 0.0018526116468528912,
+                "epoch_btjd": 3182.398902119862
+              },
+              {
+                "frequency": 19.315909925174246,
+                "power": 0.09801904194239644,
+                "full_amplitude_mag": 0.0018888033611738895,
+                "epoch_btjd": 3195.4447137832026
+              }
+            ],
+            "sap": {
+              "frequency": 19.315909925174246,
+              "power": 0.08602892243919924,
+              "full_amplitude_mag": 0.0018447989881479822,
+              "epoch_btjd": 3182.398706275507
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.315909925174246,
+          "passed": true,
+          "screen": {
+            "frequency": 19.315909925174246,
+            "power": 0.3152978096794151,
+            "full_amplitude_mag": 0.0038681161884586896,
+            "epoch_btjd": 3182.3986503955657,
+            "halves": [
+              {
+                "frequency": 19.315909925174246,
+                "power": 0.3163231449852906,
+                "full_amplitude_mag": 0.0038520454390842253,
+                "epoch_btjd": 3182.3989546280386
+              },
+              {
+                "frequency": 19.315909925174246,
+                "power": 0.3152294886086034,
+                "full_amplitude_mag": 0.0038880436496073903,
+                "epoch_btjd": 3195.444606137311
+              }
+            ],
+            "sap": {
+              "frequency": 19.315909925174246,
+              "power": 0.28829094111483816,
+              "full_amplitude_mag": 0.003828382304664372,
+              "epoch_btjd": 3182.398663119327
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 165881098,
+      "sector": 69,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0069/target/0000/0001/6588/1098/hlsp_tess-spoc_tess_phot_0000000165881098-s0069_tess_v1_lc.fits",
+      "sha256": "d01f99d321ce8ae59f3186d62d250b671dcf2e8982d6ce53fce8fbbaef52eea3",
+      "tess_mag": 12.49890041,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.31928704544966,
+          "passed": false,
+          "screen": {
+            "frequency": 19.31928704544966,
+            "power": 0.013014616466752879,
+            "full_amplitude_mag": 0.0010877902374985511,
+            "epoch_btjd": 3182.400995800017,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.31928704544966,
+          "passed": false,
+          "screen": {
+            "frequency": 19.31928704544966,
+            "power": 0.046071458810507074,
+            "full_amplitude_mag": 0.0020818791132979353,
+            "epoch_btjd": 3182.401159125851,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.31928704544966,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31928704544966,
+            "power": 0.15574067053618382,
+            "full_amplitude_mag": 0.004070537306168839,
+            "epoch_btjd": 3182.4012464095144,
+            "halves": [
+              {
+                "frequency": 19.31928704544966,
+                "power": 0.16140953943456632,
+                "full_amplitude_mag": 0.00413541366655577,
+                "epoch_btjd": 3182.4007740938964
+              },
+              {
+                "frequency": 19.31928704544966,
+                "power": 0.15147773052651803,
+                "full_amplitude_mag": 0.004021737902420555,
+                "epoch_btjd": 3195.497425667771
+              }
+            ],
+            "sap": {
+              "frequency": 19.31928704544966,
+              "power": 0.10902229126301487,
+              "full_amplitude_mag": 0.004028115893880155,
+              "epoch_btjd": 3182.4012326425163
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 156003986,
+      "sector": 69,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0069/target/0000/0001/5600/3986/hlsp_tess-spoc_tess_phot_0000000156003986-s0069_tess_v1_lc.fits",
+      "sha256": "50294ac9155dbe7a7aaa8b35158975665d0ae817fb0e3cde46f979b51f76108c",
+      "tess_mag": 11.93809986,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.319087772746897,
+          "passed": false,
+          "screen": {
+            "frequency": 19.319087772746897,
+            "power": 0.016511762327004628,
+            "full_amplitude_mag": 0.0008951522475081654,
+            "epoch_btjd": 3182.400965861925,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.319087772746897,
+          "passed": true,
+          "screen": {
+            "frequency": 19.319087772746897,
+            "power": 0.0696519626052438,
+            "full_amplitude_mag": 0.0018906297918574466,
+            "epoch_btjd": 3182.4009155464623,
+            "halves": [
+              {
+                "frequency": 19.319087772746897,
+                "power": 0.06938602808348561,
+                "full_amplitude_mag": 0.0018847598884300801,
+                "epoch_btjd": 3182.4003181189673
+              },
+              {
+                "frequency": 19.319087772746897,
+                "power": 0.07057393196318744,
+                "full_amplitude_mag": 0.0019051433935934276,
+                "epoch_btjd": 3195.445563146189
+              }
+            ],
+            "sap": {
+              "frequency": 19.319087772746897,
+              "power": 0.057592226066302786,
+              "full_amplitude_mag": 0.0018817156770479767,
+              "epoch_btjd": 3182.4009098942415
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.319087772746897,
+          "passed": true,
+          "screen": {
+            "frequency": 19.319087772746897,
+            "power": 0.23955024621071724,
+            "full_amplitude_mag": 0.0038816920374482727,
+            "epoch_btjd": 3182.4008923395077,
+            "halves": [
+              {
+                "frequency": 19.319087772746897,
+                "power": 0.24031231579666942,
+                "full_amplitude_mag": 0.003883168230383517,
+                "epoch_btjd": 3182.4002244336116
+              },
+              {
+                "frequency": 19.319087772746897,
+                "power": 0.24171584050317588,
+                "full_amplitude_mag": 0.0039034611517157684,
+                "epoch_btjd": 3195.445608842723
+              }
+            ],
+            "sap": {
+              "frequency": 19.319087772746897,
+              "power": 0.20519571599948747,
+              "full_amplitude_mag": 0.00387062056157799,
+              "epoch_btjd": 3182.4008895510988
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 80427517,
+      "sector": 69,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0069/target/0000/0000/8042/7517/hlsp_tess-spoc_tess_phot_0000000080427517-s0069_tess_v1_lc.fits",
+      "sha256": "5d4f3c11702ad6c65122ff4bc6247ad9be983f546f68f8698113e036d9658e73",
+      "tess_mag": 12.32120037,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.319933506327132,
+          "passed": false,
+          "screen": {
+            "frequency": 19.319933506327132,
+            "power": 0.014171789372484832,
+            "full_amplitude_mag": 0.001050204557987969,
+            "epoch_btjd": 3182.4014219728247,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.319933506327132,
+          "passed": false,
+          "screen": {
+            "frequency": 19.319933506327132,
+            "power": 0.05148576846219289,
+            "full_amplitude_mag": 0.002041183599011288,
+            "epoch_btjd": 3182.401495664635,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.319933506327132,
+          "passed": true,
+          "screen": {
+            "frequency": 19.319933506327132,
+            "power": 0.17382474216185195,
+            "full_amplitude_mag": 0.004023389849835439,
+            "epoch_btjd": 3182.4015341363925,
+            "halves": [
+              {
+                "frequency": 19.319933506327132,
+                "power": 0.17566131419640452,
+                "full_amplitude_mag": 0.004038566643833522,
+                "epoch_btjd": 3182.400630713468
+              },
+              {
+                "frequency": 19.319933506327132,
+                "power": 0.17590753158496747,
+                "full_amplitude_mag": 0.004052863363984251,
+                "epoch_btjd": 3195.394141022349
+              }
+            ],
+            "sap": {
+              "frequency": 19.319933506327132,
+              "power": 0.16106353919545877,
+              "full_amplitude_mag": 0.004002647791879684,
+              "epoch_btjd": 3182.4015485235877
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 80418634,
+      "sector": 69,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0069/target/0000/0000/8041/8634/hlsp_tess-spoc_tess_phot_0000000080418634-s0069_tess_v1_lc.fits",
+      "sha256": "b4d853864595ae73e0f91788ec7910616e824f8dd4380769972a229341ae690b",
+      "tess_mag": 11.18630028,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.315848783716703,
+          "passed": false,
+          "screen": {
+            "frequency": 19.315848783716703,
+            "power": 0.050532073463816884,
+            "full_amplitude_mag": 0.0010423983407126173,
+            "epoch_btjd": 3182.3988758088694,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.315848783716703,
+          "passed": true,
+          "screen": {
+            "frequency": 19.315848783716703,
+            "power": 0.16935805557177566,
+            "full_amplitude_mag": 0.0020409742158559005,
+            "epoch_btjd": 3182.3988514182133,
+            "halves": [
+              {
+                "frequency": 19.315848783716703,
+                "power": 0.16390606285943873,
+                "full_amplitude_mag": 0.0019968176730979356,
+                "epoch_btjd": 3182.399598089865
+              },
+              {
+                "frequency": 19.315848783716703,
+                "power": 0.1769675879537111,
+                "full_amplitude_mag": 0.002096273538276727,
+                "epoch_btjd": 3195.444465554409
+              }
+            ],
+            "sap": {
+              "frequency": 19.315848783716703,
+              "power": 0.1335571827237591,
+              "full_amplitude_mag": 0.0020317878101289775,
+              "epoch_btjd": 3182.398850294546
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.315848783716703,
+          "passed": true,
+          "screen": {
+            "frequency": 19.315848783716703,
+            "power": 0.44332775956671877,
+            "full_amplitude_mag": 0.004038112916508499,
+            "epoch_btjd": 3182.3988388259604,
+            "halves": [
+              {
+                "frequency": 19.315848783716703,
+                "power": 0.439626733894391,
+                "full_amplitude_mag": 0.003995261526788779,
+                "epoch_btjd": 3182.399413987356
+              },
+              {
+                "frequency": 19.315848783716703,
+                "power": 0.45075377556588553,
+                "full_amplitude_mag": 0.004095184336159106,
+                "epoch_btjd": 3195.4445936032303
+              }
+            ],
+            "sap": {
+              "frequency": 19.315848783716703,
+              "power": 0.3767663338888277,
+              "full_amplitude_mag": 0.004027130803197129,
+              "epoch_btjd": 3182.398838236318
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    },
+    {
+      "tic": 7145437,
+      "sector": 69,
+      "url": "https://archive.stsci.edu/hlsps/tess-spoc/s0069/target/0000/0000/0714/5437/hlsp_tess-spoc_tess_phot_0000000007145437-s0069_tess_v1_lc.fits",
+      "sha256": "02833ed6fa9fb60f5b9c1846c37262f94104369f435b6de9666f87f4696244ae",
+      "tess_mag": 12.99440002,
+      "trials": [
+        {
+          "injected_full_amplitude_mag": 0.001,
+          "detected_frequency": 19.31785170015736,
+          "passed": false,
+          "screen": {
+            "frequency": 19.31785170015736,
+            "power": 0.004636285433145951,
+            "full_amplitude_mag": 0.0009424278184002335,
+            "epoch_btjd": 3182.399397325196,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.002,
+          "detected_frequency": 19.31785170015736,
+          "passed": false,
+          "screen": {
+            "frequency": 19.31785170015736,
+            "power": 0.019325019673536406,
+            "full_amplitude_mag": 0.0019382699409797874,
+            "epoch_btjd": 3182.3999000368844,
+            "status": "screened out",
+            "reason": "weak full record peak"
+          }
+        },
+        {
+          "injected_full_amplitude_mag": 0.004,
+          "detected_frequency": 19.31785170015736,
+          "passed": true,
+          "screen": {
+            "frequency": 19.31785170015736,
+            "power": 0.07512212389700652,
+            "full_amplitude_mag": 0.003935202961210333,
+            "epoch_btjd": 3182.400140702556,
+            "halves": [
+              {
+                "frequency": 19.31785170015736,
+                "power": 0.0714351179159546,
+                "full_amplitude_mag": 0.003883212450201932,
+                "epoch_btjd": 3182.399807934196
+              },
+              {
+                "frequency": 19.31785170015736,
+                "power": 0.07901028644859796,
+                "full_amplitude_mag": 0.003989938124529957,
+                "epoch_btjd": 3195.497139935412
+              }
+            ],
+            "sap": {
+              "frequency": 19.31785170015736,
+              "power": 0.06014914604817615,
+              "full_amplitude_mag": 0.0039145710610354436,
+              "epoch_btjd": 3182.400144258168
+            },
+            "status": "review",
+            "reason": "repeats in both halves and aperture data"
+          }
+        }
+      ]
+    }
+  ]
+}
